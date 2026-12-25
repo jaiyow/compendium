@@ -1,0 +1,1684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stock Trading Compendium — US Catalysts &amp; India Stage 2 Leaders</title>
+<style>
+  :root {
+    --bg: #0b0f17;
+    --surface: #121826;
+    --surface-2: #182132;
+    --surface-3: #0e1420;
+    --border: #263248;
+    --text: #e6edf3;
+    --muted: #8b9bb4;
+    --gold: #facc15;
+    --green: #22c55e;
+    --red: #ef4444;
+    --cyan: #38bdf8;
+    --purple: #c084fc;
+    --amber: #f59e0b;
+    --pink: #f472b6;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+    line-height: 1.5;
+  }
+  .wrap { max-width: 1560px; margin: 0 auto; padding: 20px 20px 72px; }
+
+  /* Top Bar */
+  header {
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+    gap: 14px; border-bottom: 1px solid var(--border); padding-bottom: 16px; margin-bottom: 18px;
+  }
+  .brand h1 { margin: 0; font-size: 1.65rem; letter-spacing: -0.02em; display: flex; align-items: center; gap: 10px; }
+  .sub { color: var(--muted); font-size: 0.88rem; margin-top: 4px; }
+  .header-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+
+  .btn {
+    background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
+    border-radius: 8px; padding: 7px 13px; font-size: 0.84rem; font-weight: 600;
+    cursor: pointer; display: inline-flex; align-items: center; gap: 6px; transition: all 0.14s;
+  }
+  .btn:hover { border-color: var(--cyan); background: #1e2a40; }
+  .btn-primary { background: #1d4ed8; border-color: #3b82f6; color: #fff; }
+  .btn-primary:hover { background: #2563eb; border-color: #60a5fa; }
+  .btn-gold { background: rgba(250,204,21,0.14); border-color: rgba(250,204,21,0.45); color: var(--gold); }
+  .btn-gold:hover { background: rgba(250,204,21,0.24); border-color: var(--gold); }
+  .btn-green { background: rgba(34,197,94,0.14); border-color: rgba(34,197,94,0.45); color: #4ade80; }
+  .btn-green:hover { background: rgba(34,197,94,0.24); border-color: var(--green); }
+  .btn-danger { background: rgba(239,68,68,0.12); border-color: rgba(239,68,68,0.38); color: #f87171; }
+  .btn-danger:hover { background: rgba(239,68,68,0.22); border-color: var(--red); }
+  .btn-sm { padding: 4px 9px; font-size: 0.77rem; }
+
+  /* Market Tabs */
+  .tabs-bar {
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+    gap: 12px; margin-bottom: 18px;
+  }
+  .tab-pills {
+    display: inline-flex; background: var(--surface); border: 1px solid var(--border);
+    border-radius: 11px; padding: 4px; gap: 4px;
+  }
+  .tab-btn {
+    background: transparent; border: none; color: var(--muted); font-size: 0.92rem;
+    font-weight: 700; padding: 8px 18px; border-radius: 8px; cursor: pointer;
+    display: inline-flex; align-items: center; gap: 8px; transition: all 0.15s;
+  }
+  .tab-btn:hover { color: var(--text); background: rgba(255,255,255,0.04); }
+  .tab-btn.active { background: #1e3a5f; color: #fff; box-shadow: 0 2px 8px rgba(0,0,0,0.35); }
+  .tab-count {
+    font-size: 0.75rem; padding: 1px 7px; border-radius: 999px;
+    background: rgba(255,255,255,0.12); color: inherit;
+  }
+  .legend-pills { display: flex; flex-wrap: wrap; gap: 8px; font-size: 0.77rem; }
+  .pill { background: var(--surface); border: 1px solid var(--border); padding: 4px 10px; border-radius: 999px; display: inline-flex; align-items: center; gap: 6px; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+
+  .sync-pill {
+    font-size: 0.76rem; padding: 5px 10px; border-radius: 999px; border: 1px solid var(--border);
+    background: var(--surface); color: var(--muted); display: inline-flex; align-items: center; gap: 6px;
+  }
+  .sync-pill.ok { border-color: rgba(34,197,94,0.4); color: #4ade80; }
+  .sync-pill.gh { border-color: rgba(56,189,248,0.45); color: #7dd3fc; }
+
+  /* KPI Grid */
+  .kpi-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(168px, 1fr)); gap: 11px; margin-bottom: 18px;
+  }
+  .kpi {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 13px 15px;
+  }
+  .kpi-label { color: var(--muted); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.05em; }
+  .kpi-val { font-size: 1.38rem; font-weight: 700; margin-top: 4px; }
+  .pos { color: var(--green); }
+  .neg { color: var(--red); }
+  .gold { color: var(--gold); }
+  .cyan { color: var(--cyan); }
+  .purple { color: var(--purple); }
+
+  /* Summary Table */
+  .summary-box {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+    padding: 12px 15px; margin-bottom: 18px; overflow-x: auto;
+  }
+  .summary-box table { width: 100%; border-collapse: collapse; font-size: 0.84rem; }
+  .summary-box th, .summary-box td { padding: 7px 10px; text-align: right; border-bottom: 1px solid #1d2638; white-space: nowrap; }
+  .summary-box th:first-child, .summary-box td:first-child { text-align: left; }
+  .summary-box th { color: var(--muted); font-weight: 600; font-size: 0.73rem; text-transform: uppercase; }
+
+  /* Controls */
+  .controls {
+    display: flex; flex-wrap: wrap; gap: 9px; align-items: center;
+    background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; margin-bottom: 18px; position: sticky; top: 8px; z-index: 20;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.45);
+  }
+  .controls input[type="text"], .controls select {
+    background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
+    border-radius: 7px; padding: 8px 11px; font-size: 0.85rem; outline: none;
+  }
+  .controls input[type="text"] { flex: 1 1 230px; }
+  .controls input:focus, .controls select:focus { border-color: var(--cyan); }
+  .controls button {
+    background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
+    border-radius: 7px; padding: 8px 12px; font-size: 0.84rem; cursor: pointer; font-weight: 600;
+  }
+  .controls button.active { background: #1e3a5f; border-color: var(--cyan); color: #fff; }
+  .toggle-chip {
+    display: inline-flex; align-items: center; gap: 6px; font-size: 0.82rem; color: var(--muted);
+    background: var(--surface-2); border: 1px solid var(--border); border-radius: 7px;
+    padding: 7px 10px; cursor: pointer; user-select: none;
+  }
+  .toggle-chip.on { border-color: var(--gold); color: var(--gold); background: rgba(250,204,21,0.1); }
+  .result-count { color: var(--muted); font-size: 0.83rem; margin-left: auto; }
+
+  /* Badges */
+  .badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 0.71rem; font-weight: 700; letter-spacing: 0.02em; white-space: nowrap; }
+  .badge-earn { background: rgba(34,197,94,0.16); color: #4ade80; border: 1px solid rgba(34,197,94,0.35); }
+  .badge-bio { background: rgba(192,132,252,0.16); color: #d8b4fe; border: 1px solid rgba(192,132,252,0.35); }
+  .badge-pr { background: rgba(56,189,248,0.16); color: #7dd3fc; border: 1px solid rgba(56,189,248,0.35); }
+  .badge-ath { background: rgba(250,204,21,0.18); color: #fde047; border: 1px solid rgba(250,204,21,0.45); }
+  .badge-52w { background: rgba(56,189,248,0.16); color: #7dd3fc; border: 1px solid rgba(56,189,248,0.4); }
+  .badge-s2 { background: rgba(34,197,94,0.16); color: #4ade80; border: 1px solid rgba(34,197,94,0.35); }
+  .badge-note { background: rgba(244,114,182,0.16); color: #f9a8d4; border: 1px solid rgba(244,114,182,0.4); }
+  .badge-img { background: rgba(245,158,11,0.16); color: #fcd34d; border: 1px solid rgba(245,158,11,0.4); }
+  .badge-rs { background: rgba(192,132,252,0.16); color: #e9d5ff; border: 1px solid rgba(192,132,252,0.35); }
+
+  /* Card Grid */
+  .card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(430px, 1fr)); gap: 16px; }
+  .card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 11px;
+    overflow: hidden; display: flex; flex-direction: column; transition: border-color 0.15s, transform 0.15s;
+    cursor: pointer;
+  }
+  .card:hover { border-color: var(--gold); transform: translateY(-2px); }
+  .card.has-user-data { border-color: rgba(244,114,182,0.45); }
+  .card-head {
+    padding: 10px 13px; display: flex; justify-content: space-between; align-items: center; gap: 8px;
+    border-bottom: 1px solid #1d2638; background: #101623;
+  }
+  .card-title-wrap { min-width: 0; }
+  .card-title { font-weight: 700; font-size: 0.96rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .card-sub-meta { font-size: 0.74rem; color: var(--muted); display: flex; gap: 6px; align-items: center; flex-wrap: wrap; margin-top: 2px; }
+  .card-date { color: var(--gold); font-family: ui-monospace, SFMono-Regular, monospace; font-size: 0.8rem; font-weight: 700; }
+  .card-img-wrap { background: #0d1117; min-height: 215px; display: flex; align-items: center; justify-content: center; position: relative; }
+  .card-img-wrap img { width: 100%; height: auto; display: block; }
+  .card-user-badges {
+    position: absolute; top: 8px; right: 8px; display: flex; gap: 5px; flex-wrap: wrap;
+  }
+  .no-chart { padding: 40px 20px; text-align: center; color: var(--muted); font-size: 0.85rem; }
+  .card-metrics {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; padding: 9px 13px;
+    background: var(--surface-3); border-top: 1px solid #1d2638; border-bottom: 1px solid #1d2638; font-size: 0.78rem;
+  }
+  .cm-lbl { color: var(--muted); font-size: 0.67rem; text-transform: uppercase; }
+  .cm-val { font-weight: 700; }
+  .card-body { padding: 10px 13px 13px; font-size: 0.83rem; flex: 1; display: flex; flex-direction: column; gap: 5px; }
+  .card-hl { font-weight: 600; color: #f1f5f9; }
+  .card-sum { color: var(--muted); font-size: 0.79rem; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .card-note-preview {
+    margin-top: auto; padding: 6px 9px; border-radius: 7px;
+    background: rgba(244,114,182,0.08); border: 1px solid rgba(244,114,182,0.28);
+    font-size: 0.78rem; color: #fbcfe8; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  }
+
+  /* Table View */
+  .table-wrap { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; overflow-x: auto; display: none; }
+  .data-table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
+  .data-table th, .data-table td { padding: 8px 10px; border-bottom: 1px solid #1d2638; text-align: left; vertical-align: middle; }
+  .data-table th { background: #101623; color: var(--muted); font-size: 0.72rem; text-transform: uppercase; position: sticky; top: 0; }
+  .data-table tr:hover { background: #182235; cursor: pointer; }
+  .num { text-align: right !important; font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  /* Modal */
+  .modal-bg {
+    position: fixed; inset: 0; background: rgba(4, 7, 13, 0.88); backdrop-filter: blur(5px);
+    display: none; align-items: center; justify-content: center; z-index: 100; padding: 16px;
+  }
+  .modal-bg.open { display: flex; }
+  .modal {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+    width: min(1260px, 98vw); max-height: 94vh; overflow-y: auto; display: flex; flex-direction: column;
+  }
+  .modal-sm { width: min(640px, 96vw); }
+  .modal-top {
+    display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;
+    padding: 13px 18px; border-bottom: 1px solid var(--border); background: #0f1522; position: sticky; top: 0; z-index: 5;
+  }
+  .modal-nav { display: flex; gap: 7px; align-items: center; }
+  .modal-content { padding: 18px; }
+  .modal-chart { width: 100%; border-radius: 8px; border: 1px solid var(--border); display: block; background: #0d1117; cursor: zoom-in; }
+  .modal-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 9px; margin: 14px 0; }
+  .m-stat { background: var(--surface-3); border: 1px solid #1f2b40; border-radius: 8px; padding: 9px 11px; }
+  .m-stat .lbl { color: var(--muted); font-size: 0.69rem; text-transform: uppercase; }
+  .m-stat .val { font-size: 1.0rem; font-weight: 700; margin-top: 2px; }
+
+  .modal-split { display: grid; grid-template-columns: 1.05fr 1fr; gap: 16px; margin-top: 14px; }
+  @media (max-width: 960px) { .modal-split { grid-template-columns: 1fr; } .card-grid { grid-template-columns: 1fr; } }
+
+  .panel-box {
+    background: var(--surface-3); border: 1px solid #1f2b40; border-radius: 10px; padding: 14px 16px;
+  }
+  .panel-box h3 { margin: 0 0 8px; font-size: 0.98rem; color: var(--gold); display: flex; justify-content: space-between; align-items: center; }
+  .panel-box a { color: var(--cyan); text-decoration: none; }
+  .panel-box a:hover { text-decoration: underline; }
+  .rel-list { margin: 10px 0 0; padding-left: 18px; font-size: 0.83rem; color: var(--muted); }
+  .rel-list li { margin-bottom: 5px; }
+
+  /* Notes & Image Upload UI */
+  .stars { display: inline-flex; gap: 4px; font-size: 1.15rem; cursor: pointer; }
+  .star { color: #3b475e; transition: color 0.1s; }
+  .star.on { color: var(--gold); }
+  .quick-tags { display: flex; flex-wrap: wrap; gap: 5px; margin: 8px 0; }
+  .qtag {
+    font-size: 0.74rem; padding: 3px 9px; border-radius: 999px; cursor: pointer;
+    border: 1px solid var(--border); background: var(--surface); color: var(--muted); user-select: none;
+  }
+  .qtag.on { border-color: var(--cyan); background: rgba(56,189,248,0.16); color: #bae6fd; font-weight: 600; }
+
+  textarea.note-area, input.field-in, select.field-in {
+    width: 100%; background: #0a0f18; color: var(--text); border: 1px solid var(--border);
+    border-radius: 8px; padding: 9px 11px; font-family: inherit; font-size: 0.86rem; outline: none;
+  }
+  textarea.note-area:focus, input.field-in:focus, select.field-in:focus { border-color: var(--cyan); }
+  textarea.note-area { min-height: 120px; resize: vertical; line-height: 1.5; }
+
+  .dropzone {
+    margin-top: 12px; border: 1.5px dashed #334563; border-radius: 10px; padding: 14px;
+    text-align: center; background: rgba(15,23,42,0.55); cursor: pointer; transition: all 0.15s;
+  }
+  .dropzone:hover, .dropzone.drag { border-color: var(--gold); background: rgba(250,204,21,0.06); }
+  .dropzone-hint { font-size: 0.82rem; color: var(--muted); }
+  .dropzone-hint strong { color: var(--text); }
+
+  .upload-gallery {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; margin-top: 12px;
+  }
+  .u-item {
+    background: #0a0f18; border: 1px solid var(--border); border-radius: 8px; overflow: hidden;
+    display: flex; flex-direction: column;
+  }
+  .u-item img { width: 100%; height: 120px; object-fit: cover; cursor: zoom-in; display: block; background: #05080f; }
+  .u-meta { padding: 6px 8px; display: flex; flex-direction: column; gap: 4px; }
+  .u-cap {
+    width: 100%; background: transparent; border: none; border-bottom: 1px solid #1e293b;
+    color: var(--text); font-size: 0.76rem; padding: 2px 0; outline: none;
+  }
+  .u-cap:focus { border-bottom-color: var(--cyan); }
+  .u-foot { display: flex; justify-content: space-between; align-items: center; font-size: 0.7rem; color: var(--muted); }
+
+  /* Fullscreen Image Zoom Lightbox */
+  .zoom-bg {
+    position: fixed; inset: 0; background: rgba(0,0,0,0.94); z-index: 200;
+    display: none; align-items: center; justify-content: center; padding: 20px; cursor: zoom-out;
+  }
+  .zoom-bg.open { display: flex; }
+  .zoom-bg img { max-width: 96vw; max-height: 94vh; border-radius: 8px; border: 1px solid #334155; }
+
+  /* Form grid */
+  .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .form-row { display: flex; flex-direction: column; gap: 4px; margin-bottom: 10px; }
+  .form-row label { font-size: 0.76rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+
+  /* Toast */
+  .toast {
+    position: fixed; bottom: 20px; right: 20px; z-index: 300;
+    background: #162134; border: 1px solid var(--cyan); color: #fff;
+    padding: 10px 16px; border-radius: 9px; font-size: 0.85rem; font-weight: 600;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.55); display: none;
+  }
+  .toast.show { display: block; }
+  .toast.err { border-color: var(--red); background: #2a1215; }
+  .toast.ok { border-color: var(--green); background: #0f2519; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <h1>📈 Stock Trading Compendium <span style="font-size:0.85rem;color:var(--muted);font-weight:500">US Catalysts &amp; India Stage 2 Leaders</span></h1>
+      <div class="sub">±4W Daily OHLCV Model Book • 9 / 21 / 50 EMA • Pinpointed Move Start (T0) • Verified Catalysts • Personal Notes &amp; Chart Uploads</div>
+    </div>
+    <div class="header-actions">
+      <span class="sync-pill" id="syncBadge">💾 Browser Storage</span>
+      <button class="btn btn-gold" id="btnAddStock">＋ Add Stock</button>
+      <button class="btn btn-primary" id="btnGhSync">☁️ GitHub Sync</button>
+      <button class="btn" id="btnBackup">⬇ Export / Import</button>
+    </div>
+  </header>
+
+  <div class="tabs-bar">
+    <div class="tab-pills">
+      <button class="tab-btn active" data-tab="US" id="tabUS">🇺🇸 US Catalysts <span class="tab-count" id="cntUS">0</span></button>
+      <button class="tab-btn" data-tab="IN" id="tabIN">🇮🇳 India Leaders <span class="tab-count" id="cntIN">0</span></button>
+      <button class="tab-btn" data-tab="NOTES" id="tabNOTES">📝 My Notes &amp; Images <span class="tab-count" id="cntNOTES">0</span></button>
+    </div>
+    <div class="legend-pills">
+      <span class="pill"><span class="dot" style="background:#facc15"></span>Move Start (T0)</span>
+      <span class="pill"><span class="dot" style="background:#38bdf8"></span>9 EMA / +4W Peak</span>
+      <span class="pill"><span class="dot" style="background:#f59e0b"></span>21 EMA</span>
+      <span class="pill"><span class="dot" style="background:#c084fc"></span>50 EMA</span>
+    </div>
+  </div>
+
+  <section class="kpi-grid" id="kpiGrid"></section>
+  <section class="summary-box" id="summaryBox"></section>
+
+  <section class="controls">
+    <input type="text" id="q" placeholder="Search ticker, company, date, sector, catalyst, or your notes/tags...">
+    <select id="catFilter"></select>
+    <select id="subFilter"></select>
+    <select id="sortBy"></select>
+    <label class="toggle-chip" id="onlyNotedChip"><input type="checkbox" id="onlyNoted" style="display:none">📝 Noted Only</label>
+    <button id="btnGrid" class="active">Card Grid</button>
+    <button id="btnTable">Table View</button>
+    <span class="result-count" id="resCount">Showing 0</span>
+  </section>
+
+  <section id="cardGrid" class="card-grid"></section>
+
+  <section id="tableWrap" class="table-wrap">
+    <table class="data-table">
+      <thead id="tableHead"></thead>
+      <tbody id="tableBody"></tbody>
+    </table>
+  </section>
+</div>
+
+<!-- Stock Detail + Notes + Image Upload Modal -->
+<div class="modal-bg" id="modalBg">
+  <div class="modal">
+    <div class="modal-top">
+      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+        <strong id="mTitle" style="font-size:1.08rem"></strong>
+        <span id="mBadge"></span>
+        <span id="mScans"></span>
+      </div>
+      <div class="modal-nav">
+        <button class="btn btn-sm" id="mPrev">← Prev</button>
+        <button class="btn btn-sm" id="mNext">Next →</button>
+        <button class="btn btn-sm" id="mClose">✕ Close (Esc)</button>
+      </div>
+    </div>
+    <div class="modal-content" id="mContent"></div>
+  </div>
+</div>
+
+<!-- GitHub Sync Modal -->
+<div class="modal-bg" id="ghModalBg">
+  <div class="modal modal-sm">
+    <div class="modal-top">
+      <strong>☁️ GitHub Repository Sync (Notes &amp; Uploaded Images)</strong>
+      <button class="btn btn-sm" onclick="closeModal('ghModalBg')">✕ Close</button>
+    </div>
+    <div class="modal-content">
+      <div id="localServerBanner" style="display:none;margin-bottom:14px;padding:12px;border-radius:9px;background:rgba(34,197,94,0.12);border:1px solid rgba(34,197,94,0.4)">
+        <strong style="color:#4ade80">🟢 Local Server Detected (server.py)</strong>
+        <div style="font-size:0.83rem;color:var(--muted);margin:4px 0 10px">
+          Your notes and uploaded images are being saved directly to <code>user_data/</code> on disk.
+        </div>
+        <button class="btn btn-green" id="btnLocalGitPush">🚀 Git Commit &amp; Push user_data/ to GitHub</button>
+      </div>
+
+      <p style="margin-top:0;font-size:0.86rem;color:var(--muted)">
+        Sync directly from GitHub Pages (or any browser) to your GitHub repository via the GitHub Contents API.
+        Your token stays strictly in <code>localStorage</code> on this device and is never committed.
+      </p>
+      <div class="form-grid">
+        <div class="form-row">
+          <label>GitHub Owner</label>
+          <input class="field-in" id="ghOwner" value="jaiyow">
+        </div>
+        <div class="form-row">
+          <label>Repository Name</label>
+          <input class="field-in" id="ghRepo" value="compendium">
+        </div>
+      </div>
+      <div class="form-grid">
+        <div class="form-row">
+          <label>Branch</label>
+          <input class="field-in" id="ghBranch" value="main">
+        </div>
+        <div class="form-row">
+          <label>Personal Access Token (Fine-Grained: Contents R/W)</label>
+          <input class="field-in" id="ghToken" type="password" placeholder="github_pat_... or ghp_...">
+        </div>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px">
+        <button class="btn" id="btnGhSaveCfg">💾 Save Settings</button>
+        <button class="btn btn-primary" id="btnGhPush">⬆ Push All Notes &amp; Images to GitHub</button>
+        <button class="btn btn-green" id="btnGhPull">⬇ Pull Latest from GitHub</button>
+      </div>
+      <div id="ghLog" style="margin-top:12px;font-size:0.8rem;color:var(--muted);white-space:pre-wrap"></div>
+    </div>
+  </div>
+</div>
+
+<!-- Add Custom Stock Modal -->
+<div class="modal-bg" id="addModalBg">
+  <div class="modal modal-sm">
+    <div class="modal-top">
+      <strong>＋ Add Stock to Compendium</strong>
+      <button class="btn btn-sm" onclick="closeModal('addModalBg')">✕ Close</button>
+    </div>
+    <div class="modal-content">
+      <div class="form-grid">
+        <div class="form-row">
+          <label>Market Tab</label>
+          <select class="field-in" id="addMarket">
+            <option value="IN">🇮🇳 India (IN)</option>
+            <option value="US">🇺🇸 United States (US)</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label>Ticker Symbol *</label>
+          <input class="field-in" id="addTicker" placeholder="e.g. LAURUSLABS or NVDA">
+        </div>
+      </div>
+      <div class="form-grid">
+        <div class="form-row">
+          <label>Company Name</label>
+          <input class="field-in" id="addCompany" placeholder="Company full name">
+        </div>
+        <div class="form-row">
+          <label>Move Start Date (T0)</label>
+          <input class="field-in" id="addDate" type="date">
+        </div>
+      </div>
+      <div class="form-grid">
+        <div class="form-row">
+          <label>Category</label>
+          <input class="field-in" id="addCat" placeholder="Stage 2 Leader / Earnings / Biotech">
+        </div>
+        <div class="form-row">
+          <label>Sub-type / Catalyst Tag</label>
+          <input class="field-in" id="addSub" placeholder="e.g. Order Win, Earnings Beat, VCP">
+        </div>
+      </div>
+      <div class="form-row">
+        <label>Catalyst / Move Start Headline</label>
+        <input class="field-in" id="addHeadline" placeholder="What news or event triggered the move?">
+      </div>
+      <div class="form-row">
+        <label>Personal Notes</label>
+        <textarea class="note-area" id="addNote" style="min-height:85px" placeholder="Initial thesis, entry/exit observations, base structure..."></textarea>
+      </div>
+      <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:10px">
+        <button class="btn" onclick="closeModal('addModalBg')">Cancel</button>
+        <button class="btn btn-gold" id="btnCreateStock">Add Stock &amp; Open</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Export / Import Backup Modal -->
+<div class="modal-bg" id="bakModalBg">
+  <div class="modal modal-sm">
+    <div class="modal-top">
+      <strong>💾 Backup &amp; Restore Notes + Images</strong>
+      <button class="btn btn-sm" onclick="closeModal('bakModalBg')">✕ Close</button>
+    </div>
+    <div class="modal-content">
+      <p style="margin-top:0;font-size:0.86rem;color:var(--muted)">
+        Download a complete JSON snapshot of all your notes, tags, ratings, custom stocks, and uploaded images — or import a backup file to merge it into this browser.
+      </p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <button class="btn btn-primary" id="btnExportJson">⬇ Download Full Backup (.json)</button>
+        <label class="btn btn-green" style="cursor:pointer">
+          ⬆ Import Backup (.json)
+          <input type="file" id="importJsonInput" accept="application/json" style="display:none">
+        </label>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Fullscreen Image Zoom -->
+<div class="zoom-bg" id="zoomBg" onclick="this.classList.remove('open')">
+  <img id="zoomImg" src="" alt="Zoomed Chart">
+</div>
+
+<div class="toast" id="toast"></div>
+
+<!-- Pre-bundled datasets so file:// opening works with zero CORS issues -->
+<script src="data/compendium_data.js"></script>
+<script>
+/* ============================================================================
+   Stock Trading Compendium — Client Engine
+   Supports:
+   - US Tab (150 Catalysts) + IN Tab (100 Stage 2 / 52WH / ATH Leaders) + My Notes Tab
+   - IndexedDB persistent storage for notes & high-res uploaded images
+   - Optional local Python server (server.py) direct disk save + git push
+   - Direct GitHub Contents API Sync from GitHub Pages (user_data/notes.json + user_data/uploads/)
+============================================================================ */
+
+const QUICK_TAGS = ["A+ Setup", "EP", "VCP", "HTF", "Stage 2", "Earnings", "Order Win", "Watchlist", "Traded", "Revisit"];
+
+const state = {
+  tab: "US",
+  view: "grid",
+  usEvents: Array.isArray(window.US_EVENTS) ? window.US_EVENTS : [],
+  inEvents: Array.isArray(window.IN_EVENTS) ? window.IN_EVENTS : [],
+  customStocks: [],
+  notes: {},          // stockKey -> { text, rating, tags:[], images:[{id, name, caption, dataUrl, repoPath, createdAt}], updatedAt }
+  filtered: [],
+  activeIndex: -1,
+  localServer: false,
+  gh: {
+    owner: localStorage.getItem("comp_gh_owner") || "jaiyow",
+    repo: localStorage.getItem("comp_gh_repo") || "compendium",
+    branch: localStorage.getItem("comp_gh_branch") || "main",
+    token: localStorage.getItem("comp_gh_token") || "",
+  }
+};
+
+/* ---------- IndexedDB Wrapper ---------- */
+const DB_NAME = "StockCompendiumDB_v1";
+const DB_STORE = "kv";
+
+function openDB() {
+  return new Promise((resolve, reject) => {
+    const req = indexedDB.open(DB_NAME, 1);
+    req.onupgradeneeded = () => {
+      if (!req.result.objectStoreNames.contains(DB_STORE)) req.result.createObjectStore(DB_STORE);
+    };
+    req.onsuccess = () => resolve(req.result);
+    req.onerror = () => reject(req.error);
+  });
+}
+
+async function idbGet(key) {
+  const db = await openDB();
+  return new Promise((resolve, reject) => {
+    const tx = db.transaction(DB_STORE, "readonly");
+    const req = tx.objectStore(DB_STORE).get(key);
+    req.onsuccess = () => resolve(req.result);
+    req.onerror = () => reject(req.error);
+  });
+}
+
+async function idbSet(key, val) {
+  const db = await openDB();
+  return new Promise((resolve, reject) => {
+    const tx = db.transaction(DB_STORE, "readwrite");
+    tx.objectStore(DB_STORE).put(val, key);
+    tx.oncomplete = () => resolve();
+    tx.onerror = () => reject(tx.error);
+  });
+}
+
+/* ---------- Helpers ---------- */
+function esc(s) {
+  return String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+}
+function fmtPct(v) {
+  if (v === null || v === undefined || Number.isNaN(Number(v))) return "N/A";
+  const n = Number(v);
+  return (n >= 0 ? "+" : "") + n.toFixed(1) + "%";
+}
+function fmtRvol(v) {
+  if (v === null || v === undefined || Number.isNaN(Number(v))) return "N/A";
+  return Number(v).toFixed(1) + "x";
+}
+function fmtMoney(v, market) {
+  if (v === null || v === undefined || Number.isNaN(Number(v))) return "N/A";
+  const n = Number(v);
+  const sym = market === "IN" ? "₹" : "$";
+  if (n >= 1000) return sym + n.toLocaleString("en-IN", { maximumFractionDigits: 1 });
+  if (n >= 1) return sym + n.toFixed(2);
+  return sym + n.toFixed(4);
+}
+function fmtMcap(v) {
+  if (!v) return "—";
+  return "₹" + Number(v).toLocaleString("en-IN", { maximumFractionDigits: 0 }) + " Cr";
+}
+function clsNum(v) {
+  if (v === null || v === undefined) return "";
+  return Number(v) >= 0 ? "pos" : "neg";
+}
+function median(arr) {
+  const clean = arr.filter(x => x !== null && x !== undefined && !Number.isNaN(Number(x))).map(Number).sort((a,b)=>a-b);
+  if (!clean.length) return null;
+  const mid = Math.floor(clean.length / 2);
+  return clean.length % 2 ? clean[mid] : (clean[mid - 1] + clean[mid]) / 2;
+}
+function badgeFor(ev) {
+  const c = ev.catalyst_type || "";
+  if (ev.market === "US") {
+    if (c === "Earnings") return `<span class="badge badge-earn">Earnings</span>`;
+    if (c === "Biotech") return `<span class="badge badge-bio">Biotech</span>`;
+    return `<span class="badge badge-pr">${esc(c || "PR / Story")}</span>`;
+  } else {
+    if (c === "New ATH") return `<span class="badge badge-ath">New ATH</span>`;
+    if (c === "New 52W High") return `<span class="badge badge-52w">52W High</span>`;
+    return `<span class="badge badge-s2">${esc(c || "Stage 2 Leader")}</span>`;
+  }
+}
+function stockKey(ev) {
+  return ev.key || `${ev.market || "US"}:${String(ev.id).padStart(3,"0")}:${ev.ticker}:${ev.date || ev.actual_trigger_date}`;
+}
+function getNote(key) {
+  return state.notes[key] || { text: "", rating: 0, tags: [], images: [], updatedAt: null };
+}
+function hasUserData(key) {
+  const n = state.notes[key];
+  if (!n) return false;
+  return Boolean((n.text && n.text.trim()) || (n.images && n.images.length) || (n.tags && n.tags.length) || n.rating > 0);
+}
+function toast(msg, kind = "") {
+  const el = document.getElementById("toast");
+  el.textContent = msg;
+  el.className = "toast show " + kind;
+  clearTimeout(el._t);
+  el._t = setTimeout(() => el.classList.remove("show"), 3400);
+}
+function closeModal(id) {
+  document.getElementById(id).classList.remove("open");
+}
+
+/* ---------- Data Loading & Persistence ---------- */
+function allEventsForMarket(mkt) {
+  const base = mkt === "US" ? state.usEvents : state.inEvents;
+  const custom = state.customStocks.filter(s => s.market === mkt);
+  return [...base, ...custom];
+}
+
+function allEventsCombined() {
+  return [...state.usEvents, ...state.inEvents, ...state.customStocks];
+}
+
+async function detectLocalServer() {
+  if (location.protocol === "file:") return false;
+  try {
+    const r = await fetch("/api/health", { cache: "no-store" });
+    if (r.ok) {
+      const j = await r.json();
+      return Boolean(j && j.ok && j.mode === "local_server");
+    }
+  } catch (_) {}
+  return false;
+}
+
+async function loadRemoteOrDiskNotes() {
+  if (location.protocol === "file:") return null;
+  try {
+    const url = state.localServer ? "/api/notes" : "user_data/notes.json?t=" + Date.now();
+    const r = await fetch(url, { cache: "no-store" });
+    if (r.ok) return await r.json();
+  } catch (_) {}
+  return null;
+}
+
+function mergeNoteStores(localStore, remoteStore) {
+  const merged = {
+    version: 1,
+    notes: { ...(remoteStore?.notes || {}) },
+    custom_stocks: [...(remoteStore?.custom_stocks || [])]
+  };
+  const localNotes = localStore?.notes || {};
+  for (const [k, ln] of Object.entries(localNotes)) {
+    const rn = merged.notes[k];
+    if (!rn || (ln.updatedAt || "") >= (rn.updatedAt || "")) {
+      merged.notes[k] = ln;
+    }
+  }
+  const seenKeys = new Set(merged.custom_stocks.map(s => stockKey(s)));
+  for (const cs of (localStore?.custom_stocks || [])) {
+    if (!seenKeys.has(stockKey(cs))) merged.custom_stocks.push(cs);
+  }
+  return merged;
+}
+
+async function persistAll() {
+  const payload = {
+    version: 1,
+    updated_at: new Date().toISOString(),
+    notes: state.notes,
+    custom_stocks: state.customStocks
+  };
+  await idbSet("compendium_user_data", payload);
+
+  if (state.localServer) {
+    // Strip heavy base64 when repoPath already exists on disk
+    const diskPayload = structuredClone(payload);
+    for (const n of Object.values(diskPayload.notes)) {
+      if (Array.isArray(n.images)) {
+        n.images = n.images.map(im => im.repoPath ? { ...im, dataUrl: "" } : im);
+      }
+    }
+    try {
+      await fetch("/api/notes", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(diskPayload)
+      });
+    } catch (err) {
+      console.warn("Disk save failed:", err);
+    }
+  }
+  updateTabCounts();
+}
+
+function updateSyncBadge() {
+  const el = document.getElementById("syncBadge");
+  if (state.localServer) {
+    el.textContent = "🟢 Local Server (Disk)";
+    el.className = "sync-pill ok";
+    document.getElementById("localServerBanner").style.display = "block";
+  } else if (state.gh.token) {
+    el.textContent = `☁️ GitHub Ready (${state.gh.owner}/${state.gh.repo})`;
+    el.className = "sync-pill gh";
+  } else {
+    el.textContent = "💾 Browser IndexedDB";
+    el.className = "sync-pill";
+  }
+}
+
+/* ---------- Image Processing & Upload ---------- */
+function readFileAsDataURL(file, maxWidth = 1800) {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onerror = () => reject(reader.error);
+    reader.onload = () => {
+      const img = new Image();
+      img.onerror = () => resolve(reader.result);
+      img.onload = () => {
+        if (img.width <= maxWidth && file.size < 850000) {
+          return resolve(reader.result);
+        }
+        const scale = Math.min(1, maxWidth / img.width);
+        const canvas = document.createElement("canvas");
+        canvas.width = Math.round(img.width * scale);
+        canvas.height = Math.round(img.height * scale);
+        const ctx = canvas.getContext("2d");
+        ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+        resolve(canvas.toDataURL("image/webp", 0.88));
+      };
+      img.src = reader.result;
+    };
+    reader.readAsDataURL(file);
+  });
+}
+
+async function addImagesToStock(key, files) {
+  if (!files || !files.length) return;
+  const note = structuredClone(getNote(key));
+  note.images = note.images || [];
+  let added = 0;
+
+  for (const file of files) {
+    if (!file.type.startsWith("image/")) continue;
+    const dataUrl = await readFileAsDataURL(file);
+    let repoPath = "";
+    const fname = file.name || `chart_${Date.now()}.png`;
+
+    if (state.localServer) {
+      try {
+        const res = await fetch("/api/upload", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ stock_key: key, filename: fname, data_url: dataUrl })
+        });
+        const j = await res.json();
+        if (j.ok && j.path) repoPath = j.path;
+      } catch (e) {
+        console.warn("Local upload failed, keeping in IndexedDB", e);
+      }
+    }
+
+    note.images.push({
+      id: "img_" + Date.now() + "_" + Math.random().toString(36).slice(2, 7),
+      name: fname,
+      caption: "",
+      dataUrl: repoPath ? "" : dataUrl,
+      repoPath,
+      createdAt: new Date().toISOString()
+    });
+    added++;
+  }
+
+  if (added > 0) {
+    note.updatedAt = new Date().toISOString();
+    state.notes[key] = note;
+    await persistAll();
+    renderModal(state.activeIndex);
+    applyFilters();
+    toast(`Uploaded ${added} image${added > 1 ? "s" : ""}!`, "ok");
+  }
+}
+
+/* ---------- GitHub Contents API Sync ---------- */
+function utf8ToBase64(str) {
+  const bytes = new TextEncoder().encode(str);
+  let bin = "";
+  bytes.forEach(b => bin += String.fromCharCode(b));
+  return btoa(bin);
+}
+function base64ToUtf8(b64) {
+  const bin = atob(b64.replace(/\n/g, ""));
+  const bytes = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+  return new TextDecoder().decode(bytes);
+}
+
+async function ghGetFileSha(path) {
+  const { owner, repo, branch, token } = state.gh;
+  const r = await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/${path}?ref=${encodeURIComponent(branch)}`, {
+    headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json" }
+  });
+  if (r.status === 404) return null;
+  if (!r.ok) throw new Error(`GitHub GET ${path}: HTTP ${r.status}`);
+  return await r.json();
+}
+
+async function ghPutFile(path, contentB64, message) {
+  const { owner, repo, branch, token } = state.gh;
+  const existing = await ghGetFileSha(path);
+  const body = { message, content: contentB64, branch };
+  if (existing && existing.sha) body.sha = existing.sha;
+  const r = await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/${path}`, {
+    method: "PUT",
+    headers: {
+      Authorization: `Bearer ${token}`,
+      Accept: "application/vnd.github+json",
+      "Content-Type": "application/json"
+    },
+    body: JSON.stringify(body)
+  });
+  if (!r.ok) {
+    const txt = await r.text();
+    throw new Error(`GitHub PUT ${path}: HTTP ${r.status} — ${txt.slice(0, 180)}`);
+  }
+  return await r.json();
+}
+
+async function syncPushToGitHub() {
+  const log = document.getElementById("ghLog");
+  if (!state.gh.token) {
+    toast("Enter your GitHub Personal Access Token first.", "err");
+    return;
+  }
+  log.textContent = "⏳ Syncing images & notes to GitHub...";
+  try {
+    let uploadedImgs = 0;
+    const cleanNotes = structuredClone(state.notes);
+
+    for (const [k, note] of Object.entries(cleanNotes)) {
+      if (!Array.isArray(note.images)) continue;
+      for (const im of note.images) {
+        if (!im.repoPath && im.dataUrl && im.dataUrl.includes(",")) {
+          const safeKey = k.replace(/[^A-Za-z0-9._-]+/g, "_").slice(0, 60);
+          const ext = im.dataUrl.includes("image/webp") ? ".webp" : (im.dataUrl.includes("image/jpeg") ? ".jpg" : ".png");
+          const cleanName = (im.name || "chart").replace(/[^A-Za-z0-9._-]+/g, "_").replace(/\.(png|jpg|jpeg|webp|gif)$/i, "") + ext;
+          const relPath = `user_data/uploads/${safeKey}/${im.id}_${cleanName}`;
+          const b64 = im.dataUrl.split(",")[1];
+          log.textContent = `⏳ Uploading ${relPath}...`;
+          await ghPutFile(relPath, b64, `Upload chart image for ${k}`);
+          im.repoPath = relPath;
+          im.dataUrl = "";
+          // Mirror back into state
+          const liveImg = (state.notes[k]?.images || []).find(x => x.id === im.id);
+          if (liveImg) { liveImg.repoPath = relPath; }
+          uploadedImgs++;
+        } else if (im.repoPath) {
+          im.dataUrl = "";
+        }
+      }
+    }
+
+    const payload = {
+      version: 1,
+      updated_at: new Date().toISOString(),
+      notes: cleanNotes,
+      custom_stocks: state.customStocks
+    };
+    log.textContent = "⏳ Committing user_data/notes.json...";
+    await ghPutFile("user_data/notes.json", utf8ToBase64(JSON.stringify(payload, null, 2)), "Update stock compendium notes & uploads");
+    await idbSet("compendium_user_data", { ...payload, notes: state.notes });
+    log.textContent = `✅ Synced to ${state.gh.owner}/${state.gh.repo} (${uploadedImgs} new image(s) uploaded + notes.json updated).`;
+    toast("Synced to GitHub successfully!", "ok");
+  } catch (err) {
+    log.textContent = "❌ Sync failed:\n" + err.message;
+    toast("GitHub sync failed — see log.", "err");
+  }
+}
+
+async function syncPullFromGitHub() {
+  const log = document.getElementById("ghLog");
+  if (!state.gh.token) {
+    toast("Enter your GitHub token (or repo must be public).", "err");
+    return;
+  }
+  log.textContent = "⏳ Pulling user_data/notes.json from GitHub...";
+  try {
+    const file = await ghGetFileSha("user_data/notes.json");
+    if (!file || !file.content) {
+      log.textContent = "ℹ️ No user_data/notes.json found in repository yet.";
+      return;
+    }
+    const remote = JSON.parse(base64ToUtf8(file.content));
+    const merged = mergeNoteStores({ notes: state.notes, custom_stocks: state.customStocks }, remote);
+    state.notes = merged.notes;
+    state.customStocks = merged.custom_stocks;
+    await persistAll();
+    switchTab(state.tab);
+    log.textContent = `✅ Pulled & merged latest notes from GitHub (${Object.keys(state.notes).length} stock note records).`;
+    toast("Pulled latest notes from GitHub!", "ok");
+  } catch (err) {
+    log.textContent = "❌ Pull failed:\n" + err.message;
+    toast("GitHub pull failed.", "err");
+  }
+}
+
+/* ---------- KPI & Summary Rendering ---------- */
+function renderKPIsAndSummary() {
+  const kpiEl = document.getElementById("kpiGrid");
+  const sumEl = document.getElementById("summaryBox");
+
+  if (state.tab === "US") {
+    const evs = allEventsForMarket("US");
+    const withChart = evs.filter(e => e.has_ohlcv).length;
+    const medD0 = median(evs.map(e => e.day0_chg_pct));
+    const medGap = median(evs.map(e => e.gap_pct));
+    const medRvol = median(evs.map(e => e.rvol));
+    const medPk = median(evs.map(e => e.post_4w_peak_vs_prev_pct));
+    const medCl = median(evs.map(e => e.post_4w_close_vs_prev_pct));
+    const medDD = median(evs.map(e => e.max_dd_from_t0_pct));
+    const noted = evs.filter(e => hasUserData(stockKey(e))).length;
+
+    kpiEl.innerHTML = `
+      <div class="kpi"><div class="kpi-label">US Catalyst Setups</div><div class="kpi-val">${evs.length} <span style="font-size:0.8rem;color:var(--muted)">(${withChart} charts)</span></div></div>
+      <div class="kpi"><div class="kpi-label">Median Day-0 Move</div><div class="kpi-val pos">${fmtPct(medD0)}</div></div>
+      <div class="kpi"><div class="kpi-label">Median Opening Gap</div><div class="kpi-val">${fmtPct(medGap)}</div></div>
+      <div class="kpi"><div class="kpi-label">Median Trigger RVOL</div><div class="kpi-val gold">${fmtRvol(medRvol)}</div></div>
+      <div class="kpi"><div class="kpi-label">Median +4W Peak</div><div class="kpi-val pos">${fmtPct(medPk)}</div></div>
+      <div class="kpi"><div class="kpi-label">Median +4W Close</div><div class="kpi-val cyan">${fmtPct(medCl)}</div></div>
+      <div class="kpi"><div class="kpi-label">Median Max DD (T0)</div><div class="kpi-val neg">${fmtPct(medDD)}</div></div>
+      <div class="kpi"><div class="kpi-label">With Notes / Images</div><div class="kpi-val purple">${noted}</div></div>
+    `;
+
+    const cats = ["Earnings", "Biotech", "PR / Story"];
+    const rows = cats.map(c => {
+      const sub = evs.filter(e => e.catalyst_type === c);
+      return `<tr>
+        <td>${badgeFor({ market:"US", catalyst_type: c })}</td>
+        <td>${sub.length}</td>
+        <td class="pos">${fmtPct(median(sub.map(e=>e.day0_chg_pct)))}</td>
+        <td>${fmtPct(median(sub.map(e=>e.gap_pct)))}</td>
+        <td>${fmtRvol(median(sub.map(e=>e.rvol)))}</td>
+        <td class="pos">${fmtPct(median(sub.map(e=>e.post_4w_peak_vs_prev_pct)))}</td>
+        <td class="pos">${fmtPct(median(sub.map(e=>e.post_4w_close_vs_prev_pct)))}</td>
+        <td class="neg">${fmtPct(median(sub.map(e=>e.max_dd_from_t0_pct)))}</td>
+      </tr>`;
+    }).join("");
+
+    sumEl.style.display = "block";
+    sumEl.innerHTML = `<table><thead><tr>
+      <th>US Catalyst Category</th><th>Count</th><th>Med Day-0</th><th>Med Gap</th><th>Med RVOL</th><th>Med +4W Peak</th><th>Med +4W Close</th><th>Med Max DD</th>
+    </tr></thead><tbody>${rows}</tbody></table>`;
+  } else if (state.tab === "IN") {
+    const evs = allEventsForMarket("IN");
+    const medRS = median(evs.map(e => e.rs));
+    const medD0 = median(evs.map(e => e.day0_chg_pct));
+    const medRvol = median(evs.map(e => e.rvol));
+    const medPk = median(evs.map(e => e.post_4w_peak_vs_prev_pct));
+    const medRun = median(evs.map(e => e.move_to_now_pct));
+    const med1Y = median(evs.map(e => e.ret_1y));
+    const noted = evs.filter(e => hasUserData(stockKey(e))).length;
+
+    kpiEl.innerHTML = `
+      <div class="kpi"><div class="kpi-label">India Top Leaders</div><div class="kpi-val">${evs.length} <span style="font-size:0.8rem;color:var(--muted)">(TheWrap)</span></div></div>
+      <div class="kpi"><div class="kpi-label">Median RS Rating</div><div class="kpi-val purple">${medRS ? Math.round(medRS) : "—"}</div></div>
+      <div class="kpi"><div class="kpi-label">Med Move-Start Day-0</div><div class="kpi-val pos">${fmtPct(medD0)}</div></div>
+      <div class="kpi"><div class="kpi-label">Med Ignition RVOL</div><div class="kpi-val gold">${fmtRvol(medRvol)}</div></div>
+      <div class="kpi"><div class="kpi-label">Median +4W Peak</div><div class="kpi-val pos">${fmtPct(medPk)}</div></div>
+      <div class="kpi"><div class="kpi-label">Med Run Since T0</div><div class="kpi-val cyan">${fmtPct(medRun)}</div></div>
+      <div class="kpi"><div class="kpi-label">Median 1Y Return</div><div class="kpi-val pos">${fmtPct(med1Y)}</div></div>
+      <div class="kpi"><div class="kpi-label">With Notes / Images</div><div class="kpi-val purple">${noted}</div></div>
+    `;
+
+    const cats = ["New ATH", "New 52W High", "Stage 2 Leader"];
+    const rows = cats.map(c => {
+      const sub = evs.filter(e => e.catalyst_type === c);
+      return `<tr>
+        <td>${badgeFor({ market:"IN", catalyst_type: c })}</td>
+        <td>${sub.length}</td>
+        <td class="purple">${sub.length ? Math.round(median(sub.map(e=>e.rs)) || 0) : "—"}</td>
+        <td class="pos">${fmtPct(median(sub.map(e=>e.day0_chg_pct)))}</td>
+        <td>${fmtRvol(median(sub.map(e=>e.rvol)))}</td>
+        <td class="pos">${fmtPct(median(sub.map(e=>e.post_4w_peak_vs_prev_pct)))}</td>
+        <td class="cyan">${fmtPct(median(sub.map(e=>e.move_to_now_pct)))}</td>
+        <td class="pos">${fmtPct(median(sub.map(e=>e.ret_1y)))}</td>
+      </tr>`;
+    }).join("");
+
+    sumEl.style.display = "block";
+    sumEl.innerHTML = `<table><thead><tr>
+      <th>TheWrap Scan Tier</th><th>Count</th><th>Med RS</th><th>Med T0 Day-0</th><th>Med T0 RVOL</th><th>Med +4W Peak</th><th>Med Run Since T0</th><th>Med 1Y Ret</th>
+    </tr></thead><tbody>${rows}</tbody></table>`;
+  } else {
+    // NOTES tab
+    const all = allEventsCombined();
+    const notedList = all.filter(e => hasUserData(stockKey(e)));
+    let totalImgs = 0;
+    notedList.forEach(e => { totalImgs += (getNote(stockKey(e)).images || []).length; });
+    const usNoted = notedList.filter(e => e.market === "US").length;
+    const inNoted = notedList.filter(e => e.market === "IN").length;
+    kpiEl.innerHTML = `
+      <div class="kpi"><div class="kpi-label">Stocks With Notes / Images</div><div class="kpi-val purple">${notedList.length}</div></div>
+      <div class="kpi"><div class="kpi-label">Uploaded Chart Images</div><div class="kpi-val gold">${totalImgs}</div></div>
+      <div class="kpi"><div class="kpi-label">US Noted Setups</div><div class="kpi-val cyan">${usNoted}</div></div>
+      <div class="kpi"><div class="kpi-label">India Noted Leaders</div><div class="kpi-val pos">${inNoted}</div></div>
+      <div class="kpi"><div class="kpi-label">Custom Added Stocks</div><div class="kpi-val">${state.customStocks.length}</div></div>
+    `;
+    sumEl.style.display = "none";
+  }
+}
+
+/* ---------- Filters & Sort Options ---------- */
+function populateFilterDropdowns() {
+  const catSel = document.getElementById("catFilter");
+  const subSel = document.getElementById("subFilter");
+  const sortSel = document.getElementById("sortBy");
+
+  const src = state.tab === "NOTES"
+    ? allEventsCombined().filter(e => hasUserData(stockKey(e)))
+    : allEventsForMarket(state.tab);
+
+  const cats = [...new Set(src.map(e => e.catalyst_type).filter(Boolean))].sort();
+  catSel.innerHTML = `<option value="ALL">All Categories (${src.length})</option>` + cats.map(c => `<option value="${esc(c)}">${esc(c)}</option>`).join("");
+
+  const subs = [...new Set(src.map(e => e.sub_type).filter(Boolean))].sort();
+  subSel.innerHTML = `<option value="ALL">All Event / Sub-types</option>` + subs.map(s => `<option value="${esc(s)}">${esc(s)}</option>`).join("");
+
+  if (state.tab === "IN") {
+    sortSel.innerHTML = `
+      <option value="id_asc">Sort: Top Ranked (1→100)</option>
+      <option value="rs_desc">Sort: Highest RS Rating</option>
+      <option value="run_desc">Sort: Biggest Run Since T0</option>
+      <option value="ret1y_desc">Sort: Biggest 1Y Return</option>
+      <option value="day0_desc">Sort: Biggest T0 Day-0 Move</option>
+      <option value="rvol_desc">Sort: Highest T0 RVOL</option>
+      <option value="mcap_desc">Sort: Largest Market Cap</option>
+      <option value="date_desc">Sort: Most Recent Move Start</option>
+    `;
+  } else {
+    sortSel.innerHTML = `
+      <option value="id_asc">Sort: # Chronological</option>
+      <option value="id_desc">Sort: Newest First</option>
+      <option value="day0_desc">Sort: Biggest Day-0 Move</option>
+      <option value="rvol_desc">Sort: Highest RVOL</option>
+      <option value="peak_desc">Sort: Biggest +4W Peak</option>
+      <option value="close_desc">Sort: Best +4W Close</option>
+    `;
+  }
+}
+
+function applyFilters() {
+  const q = document.getElementById("q").value.trim().toLowerCase();
+  const cat = document.getElementById("catFilter").value;
+  const sub = document.getElementById("subFilter").value;
+  const sort = document.getElementById("sortBy").value;
+  const onlyNoted = document.getElementById("onlyNoted").checked;
+
+  let base = state.tab === "NOTES"
+    ? allEventsCombined().filter(e => hasUserData(stockKey(e)))
+    : allEventsForMarket(state.tab);
+
+  state.filtered = base.filter(e => {
+    const k = stockKey(e);
+    const n = getNote(k);
+    if (cat !== "ALL" && e.catalyst_type !== cat) return false;
+    if (sub !== "ALL" && e.sub_type !== sub) return false;
+    if (onlyNoted && !hasUserData(k)) return false;
+    if (q) {
+      const hay = [
+        e.ticker, e.company_name, e.date, e.actual_trigger_date, e.catalyst_type, e.sub_type,
+        e.sector, e.industry, e.trigger_headline, e.trigger_summary, (e.scans || []).join(" "),
+        n.text, (n.tags || []).join(" ")
+      ].join(" ").toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+
+  state.filtered.sort((a, b) => {
+    if (sort === "id_asc") return (a.id || 999) - (b.id || 999);
+    if (sort === "id_desc") return (b.id || 0) - (a.id || 0);
+    if (sort === "rs_desc") return (b.rs ?? -999) - (a.rs ?? -999);
+    if (sort === "run_desc") return (b.move_to_now_pct ?? -999) - (a.move_to_now_pct ?? -999);
+    if (sort === "ret1y_desc") return (b.ret_1y ?? -999) - (a.ret_1y ?? -999);
+    if (sort === "day0_desc") return (b.day0_chg_pct ?? -999) - (a.day0_chg_pct ?? -999);
+    if (sort === "rvol_desc") return (b.rvol ?? -999) - (a.rvol ?? -999);
+    if (sort === "peak_desc") return (b.post_4w_peak_vs_prev_pct ?? -999) - (a.post_4w_peak_vs_prev_pct ?? -999);
+    if (sort === "close_desc") return (b.post_4w_close_vs_prev_pct ?? -999) - (a.post_4w_close_vs_prev_pct ?? -999);
+    if (sort === "mcap_desc") return (b.mcap_cr ?? -999) - (a.mcap_cr ?? -999);
+    if (sort === "date_desc") return String(b.actual_trigger_date || "").localeCompare(String(a.actual_trigger_date || ""));
+    return 0;
+  });
+
+  document.getElementById("resCount").textContent = `Showing ${state.filtered.length} of ${base.length}`;
+  renderCards();
+  renderTable();
+}
+
+/* ---------- Card & Table Rendering ---------- */
+function imgSrc(im) {
+  return im.dataUrl || im.repoPath || "";
+}
+
+function renderCards() {
+  const grid = document.getElementById("cardGrid");
+  if (!state.filtered.length) {
+    grid.innerHTML = `<div style="grid-column:1/-1;text-align:center;padding:60px 20px;color:var(--muted);background:var(--surface);border:1px solid var(--border);border-radius:12px">
+      ${state.tab === "NOTES" ? "No stocks with notes or uploaded images yet. Click any US or India stock card to add notes or upload chart screenshots!" : "No stocks match your current filters."}
+    </div>`;
+    return;
+  }
+
+  grid.innerHTML = state.filtered.map((e, idx) => {
+    const k = stockKey(e);
+    const n = getNote(k);
+    const imgCount = (n.images || []).length;
+    const hasNote = Boolean(n.text && n.text.trim());
+    const hasU = hasUserData(k);
+
+    const previewSrc = e.chart_file || (imgCount > 0 ? imgSrc(n.images[0]) : "");
+    const chartHtml = previewSrc
+      ? `<img loading="lazy" src="${esc(previewSrc)}" alt="${esc(e.ticker)} chart">`
+      : `<div class="no-chart">No pre-generated chart<br><span style="font-size:0.78rem">Click to upload your own chart image</span></div>`;
+
+    const userBadges = [
+      n.rating ? `<span class="badge badge-ath">${"★".repeat(n.rating)}</span>` : "",
+      hasNote ? `<span class="badge badge-note">📝 Note</span>` : "",
+      imgCount ? `<span class="badge badge-img">🖼️ ${imgCount}</span>` : ""
+    ].filter(Boolean).join("");
+
+    const m4Label = e.market === "IN" ? "Since T0" : "+4W Close";
+    const m4Val = e.market === "IN" ? e.move_to_now_pct : e.post_4w_close_vs_prev_pct;
+
+    const subMeta = e.market === "IN"
+      ? `<span>${badgeFor(e)}</span>
+         ${e.rs ? `<span class="badge badge-rs">RS ${Math.round(e.rs)}</span>` : ""}
+         <span>${fmtMcap(e.mcap_cr)}</span>
+         ${e.ret_1y != null ? `<span class="pos">1Y ${fmtPct(e.ret_1y)}</span>` : ""}`
+      : `<span>${badgeFor(e)}</span><span>${esc(e.sub_type || "")}</span>`;
+
+    return `
+    <article class="card ${hasU ? "has-user-data" : ""}" onclick="openModal(${idx})">
+      <div class="card-head">
+        <div class="card-title-wrap">
+          <div class="card-title">${state.tab === "NOTES" ? (e.market === "IN" ? "🇮🇳 " : "🇺🇸 ") : ""}#${String(e.id).padStart(3,"0")} ${esc(e.ticker)} <span style="font-weight:400;color:var(--muted);font-size:0.84rem">${esc(e.company_name || "")}</span></div>
+          <div class="card-sub-meta">${subMeta}</div>
+        </div>
+        <div style="text-align:right;flex-shrink:0">
+          <div class="card-date">T0 ${esc(e.actual_trigger_date || e.date)}</div>
+        </div>
+      </div>
+      <div class="card-img-wrap">
+        ${chartHtml}
+        ${userBadges ? `<div class="card-user-badges">${userBadges}</div>` : ""}
+      </div>
+      <div class="card-metrics">
+        <div><div class="cm-lbl">T0 Day-0</div><div class="cm-val ${clsNum(e.day0_chg_pct)}">${fmtPct(e.day0_chg_pct)}</div></div>
+        <div><div class="cm-lbl">T0 RVOL</div><div class="cm-val gold">${fmtRvol(e.rvol)}</div></div>
+        <div><div class="cm-lbl">+4W Peak</div><div class="cm-val ${clsNum(e.post_4w_peak_vs_prev_pct)}">${fmtPct(e.post_4w_peak_vs_prev_pct)}</div></div>
+        <div><div class="cm-lbl">${m4Label}</div><div class="cm-val ${clsNum(m4Val)}">${fmtPct(m4Val)}</div></div>
+      </div>
+      <div class="card-body">
+        <div class="card-hl">${esc(e.trigger_headline || e.sub_type || "Stage 2 Move Start")}</div>
+        <div class="card-sum">${esc(e.trigger_summary || "")}</div>
+        ${hasNote ? `<div class="card-note-preview">📝 ${esc(n.text)}</div>` : ""}
+      </div>
+    </article>`;
+  }).join("");
+}
+
+function renderTable() {
+  const head = document.getElementById("tableHead");
+  const body = document.getElementById("tableBody");
+  const isIN = state.tab === "IN";
+
+  head.innerHTML = isIN
+    ? `<tr><th>#</th><th>Ticker</th><th>Move Start (T0)</th><th>Scan Tier</th><th class="num">RS</th><th class="num">Mcap</th><th class="num">T0 Day-0</th><th class="num">RVOL</th><th class="num">+4W Peak</th><th class="num">Since T0</th><th>Catalyst / Event Around Move Start</th><th>Notes</th></tr>`
+    : `<tr><th>#</th><th>Ticker</th><th>Trigger (T0)</th><th>Category / Sub-type</th><th class="num">Day-0</th><th class="num">Gap</th><th class="num">RVOL</th><th class="num">+4W Peak</th><th class="num">+4W Close</th><th>Catalyst Trigger</th><th>Notes</th></tr>`;
+
+  body.innerHTML = state.filtered.map((e, idx) => {
+    const k = stockKey(e);
+    const n = getNote(k);
+    const noteInd = [n.text?.trim() ? "📝" : "", (n.images?.length) ? `🖼️${n.images.length}` : "", n.rating ? `★${n.rating}` : ""].filter(Boolean).join(" ");
+
+    if (isIN) {
+      return `<tr onclick="openModal(${idx})">
+        <td>${e.id}</td>
+        <td><strong>${esc(e.ticker)}</strong><br><span style="color:var(--muted);font-size:0.74rem">${esc(e.company_name || "")}</span></td>
+        <td style="font-family:monospace;color:var(--gold);white-space:nowrap">${esc(e.actual_trigger_date || e.date)}</td>
+        <td>${badgeFor(e)}</td>
+        <td class="num purple"><strong>${e.rs ? Math.round(e.rs) : "—"}</strong></td>
+        <td class="num">${fmtMcap(e.mcap_cr)}</td>
+        <td class="num ${clsNum(e.day0_chg_pct)}"><strong>${fmtPct(e.day0_chg_pct)}</strong></td>
+        <td class="num gold">${fmtRvol(e.rvol)}</td>
+        <td class="num ${clsNum(e.post_4w_peak_vs_prev_pct)}">${fmtPct(e.post_4w_peak_vs_prev_pct)}</td>
+        <td class="num ${clsNum(e.move_to_now_pct)}"><strong>${fmtPct(e.move_to_now_pct)}</strong></td>
+        <td style="max-width:340px">${esc(e.trigger_headline || "")}</td>
+        <td style="white-space:nowrap">${noteInd || "<span style='color:#475569'>—</span>"}</td>
+      </tr>`;
+    }
+    return `<tr onclick="openModal(${idx})">
+      <td>${e.id}</td>
+      <td><strong>${esc(e.ticker)}</strong><br><span style="color:var(--muted);font-size:0.74rem">${esc(e.company_name || "")}</span></td>
+      <td style="font-family:monospace;color:var(--gold);white-space:nowrap">${esc(e.actual_trigger_date || e.date)}</td>
+      <td>${badgeFor(e)} <span style="color:var(--muted);font-size:0.76rem">${esc(e.sub_type || "")}</span></td>
+      <td class="num ${clsNum(e.day0_chg_pct)}"><strong>${fmtPct(e.day0_chg_pct)}</strong></td>
+      <td class="num ${clsNum(e.gap_pct)}">${fmtPct(e.gap_pct)}</td>
+      <td class="num gold">${fmtRvol(e.rvol)}</td>
+      <td class="num ${clsNum(e.post_4w_peak_vs_prev_pct)}">${fmtPct(e.post_4w_peak_vs_prev_pct)}</td>
+      <td class="num ${clsNum(e.post_4w_close_vs_prev_pct)}">${fmtPct(e.post_4w_close_vs_prev_pct)}</td>
+      <td style="max-width:340px">${esc(e.trigger_headline || "")}</td>
+      <td style="white-space:nowrap">${noteInd || "<span style='color:#475569'>—</span>"}</td>
+    </tr>`;
+  }).join("");
+}
+
+/* ---------- Detail Modal + Notes + Image Upload ---------- */
+function openModal(idx) {
+  state.activeIndex = idx;
+  renderModal(idx);
+  document.getElementById("modalBg").classList.add("open");
+}
+
+function zoomImage(src) {
+  if (!src) return;
+  document.getElementById("zoomImg").src = src;
+  document.getElementById("zoomBg").classList.add("open");
+}
+
+function renderModal(idx) {
+  const e = state.filtered[idx];
+  if (!e) return;
+  const k = stockKey(e);
+  const n = getNote(k);
+  const isIN = e.market === "IN";
+
+  document.getElementById("mTitle").textContent = `${isIN ? "🇮🇳" : "🇺🇸"} #${String(e.id).padStart(3,"0")} ${e.ticker} (${e.company_name || e.ticker}) — T0 ${e.actual_trigger_date || e.date}`;
+  document.getElementById("mBadge").innerHTML = `${badgeFor(e)} <span style="color:var(--muted);font-size:0.84rem;margin-left:4px">${esc(e.sub_type || "")}</span>`;
+  document.getElementById("mScans").innerHTML = isIN && e.scans
+    ? e.scans.map(s => `<span class="badge badge-rs" style="margin-left:4px">${esc(s)}</span>`).join("")
+    : "";
+
+  const chartHtml = e.chart_file
+    ? `<img class="modal-chart" src="${esc(e.chart_file)}" alt="${esc(e.ticker)} chart" onclick="zoomImage('${esc(e.chart_file)}')">`
+    : `<div class="no-chart" style="border:1px solid var(--border);border-radius:8px;margin-bottom:10px">No auto-generated chart for this entry. Upload your own chart below!</div>`;
+
+  const extraInStats = isIN ? `
+    <div class="m-stat"><div class="lbl">RS Rating / Stage</div><div class="val purple">${e.rs ? Math.round(e.rs) : "—"} / ${esc(e.stage || "S2")}</div></div>
+    <div class="m-stat"><div class="lbl">Market Cap</div><div class="val">${fmtMcap(e.mcap_cr)}</div></div>
+    <div class="m-stat"><div class="lbl">1Y Return</div><div class="val ${clsNum(e.ret_1y)}">${fmtPct(e.ret_1y)}</div></div>
+    <div class="m-stat"><div class="lbl">Run Since T0 (${esc(e.current_date || "")})</div><div class="val cyan">${fmtPct(e.move_to_now_pct)} (${fmtMoney(e.current_price, "IN")})</div></div>
+    <div class="m-stat"><div class="lbl">Sales / Profit 4Q</div><div class="val" style="font-size:0.86rem">${esc(e.sales_growth || "—")} / ${esc(e.profit_growth || "—")}</div></div>
+  ` : "";
+
+  const rel = (e.related_articles || []).length
+    ? `<div style="margin-top:12px;font-size:0.8rem;color:var(--muted);font-weight:700;text-transform:uppercase">Events / Filings / Coverage Around T0:</div>
+       <ul class="rel-list">${e.related_articles.map(a => `<li>${a.date ? `<span style="color:var(--gold);font-family:monospace">${esc(a.date)}</span> — ` : ""}${a.url ? `<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title)}</a>` : `<strong>${esc(a.title)}</strong>`} <span style="color:#64748b">(${esc(a.source || "")})</span></li>`).join("")}</ul>`
+    : "";
+
+  const starsHtml = [1,2,3,4,5].map(v => `<span class="star ${(n.rating || 0) >= v ? "on" : ""}" onclick="setStockRating('${esc(k)}', ${v})">★</span>`).join("");
+  const activeTags = new Set(n.tags || []);
+  const qtagsHtml = QUICK_TAGS.map(t => `<span class="qtag ${activeTags.has(t) ? "on" : ""}" onclick="toggleStockTag('${esc(k)}', '${esc(t)}')">${esc(t)}</span>`).join("");
+
+  const galleryHtml = (n.images || []).length
+    ? `<div class="upload-gallery">${n.images.map(im => {
+        const src = imgSrc(im);
+        return `<div class="u-item">
+          <img src="${esc(src)}" alt="${esc(im.name)}" onclick="zoomImage('${esc(src)}')">
+          <div class="u-meta">
+            <input class="u-cap" value="${esc(im.caption || "")}" placeholder="Add caption..." onchange="updateImgCaption('${esc(k)}', '${esc(im.id)}', this.value)">
+            <div class="u-foot">
+              <span title="${esc(im.repoPath || "Stored in Browser")}">${im.repoPath ? "📁 Repo" : "💾 Local"}</span>
+              <button class="btn btn-danger btn-sm" style="padding:2px 6px;font-size:0.7rem" onclick="deleteStockImage('${esc(k)}', '${esc(im.id)}')">Delete</button>
+            </div>
+          </div>
+        </div>`;
+      }).join("")}</div>`
+    : `<div style="margin-top:10px;font-size:0.8rem;color:#64748b">No images uploaded yet for ${esc(e.ticker)}.</div>`;
+
+  document.getElementById("mContent").innerHTML = `
+    ${chartHtml}
+    <div class="modal-grid">
+      <div class="m-stat"><div class="lbl">T0 Day-0 Move</div><div class="val ${clsNum(e.day0_chg_pct)}">${fmtPct(e.day0_chg_pct)}</div></div>
+      <div class="m-stat"><div class="lbl">Opening Gap</div><div class="val ${clsNum(e.gap_pct)}">${fmtPct(e.gap_pct)}</div></div>
+      <div class="m-stat"><div class="lbl">Trigger RVOL</div><div class="val gold">${fmtRvol(e.rvol)}</div></div>
+      <div class="m-stat"><div class="lbl">T0 Close</div><div class="val">${fmtMoney(e.t0_close, e.market)}</div></div>
+      <div class="m-stat"><div class="lbl">+4W Peak (vs Prev)</div><div class="val ${clsNum(e.post_4w_peak_vs_prev_pct)}">${fmtPct(e.post_4w_peak_vs_prev_pct)}</div></div>
+      <div class="m-stat"><div class="lbl">+4W Close (vs Prev)</div><div class="val ${clsNum(e.post_4w_close_vs_prev_pct)}">${fmtPct(e.post_4w_close_vs_prev_pct)}</div></div>
+      <div class="m-stat"><div class="lbl">Max DD vs T0</div><div class="val neg">${fmtPct(e.max_dd_from_t0_pct)}</div></div>
+      <div class="m-stat"><div class="lbl">Pre-4W Return</div><div class="val">${fmtPct(e.pre_4w_return_pct)}</div></div>
+      ${extraInStats}
+    </div>
+
+    <div class="modal-split">
+      <div class="panel-box">
+        <h3><span>📰 Catalyst &amp; Events Around Move Start</span></h3>
+        <div style="font-weight:700;font-size:0.95rem;margin-bottom:6px">${esc(e.trigger_headline || "Stage 2 Move Start")}</div>
+        <p style="margin:0 0 10px;color:#cbd5e1;font-size:0.87rem">${esc(e.trigger_summary || "")}</p>
+        <div style="font-size:0.81rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:12px">
+          ${e.trigger_url ? `<span>Source: <a href="${esc(e.trigger_url)}" target="_blank" rel="noopener">${esc(e.trigger_source || "Reference")} ↗</a></span>` : ""}
+          ${e.thewrap_url ? `<span>TheWrap: <a href="${esc(e.thewrap_url)}" target="_blank" rel="noopener">Open ${esc(e.ticker)} on TheWrap ↗</a></span>` : ""}
+          ${e.sector ? `<span>Sector: <strong style="color:var(--text)">${esc(e.sector)}</strong>${e.industry ? " · " + esc(e.industry) : ""}</span>` : ""}
+        </div>
+        ${rel}
+      </div>
+
+      <div class="panel-box" style="border-color:rgba(244,114,182,0.35)">
+        <h3>
+          <span>📝 My Notes &amp; Chart Uploads</span>
+          <span class="stars" title="Setup Rating">${starsHtml}</span>
+        </h3>
+        <div class="quick-tags">${qtagsHtml}</div>
+        <textarea class="note-area" id="stockNoteInput" placeholder="Write your setup notes, entry rules, volume/base observations, mistakes, or thesis for ${esc(e.ticker)}...">${esc(n.text || "")}</textarea>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px;gap:8px;flex-wrap:wrap">
+          <span style="font-size:0.75rem;color:var(--muted)" id="noteSavedStamp">${n.updatedAt ? "Last saved: " + new Date(n.updatedAt).toLocaleString() : "Not saved yet"}</span>
+          <div style="display:flex;gap:6px">
+            <button class="btn btn-green btn-sm" onclick="saveCurrentStockNote('${esc(k)}')">💾 Save Note</button>
+          </div>
+        </div>
+
+        <div class="dropzone" id="imgDropzone" onclick="document.getElementById('imgFileInput').click()">
+          <input type="file" id="imgFileInput" accept="image/*" multiple style="display:none">
+          <div class="dropzone-hint">
+            <strong>📎 Click to upload images</strong>, drag &amp; drop here, or press <strong>Ctrl+V</strong> to paste a screenshot
+          </div>
+        </div>
+        ${galleryHtml}
+      </div>
+    </div>
+  `;
+
+  // Bind upload input & drag-drop
+  const fileIn = document.getElementById("imgFileInput");
+  fileIn.onchange = () => addImagesToStock(k, fileIn.files);
+  const dz = document.getElementById("imgDropzone");
+  dz.ondragover = ev => { ev.preventDefault(); dz.classList.add("drag"); };
+  dz.ondragleave = () => dz.classList.remove("drag");
+  dz.ondrop = ev => {
+    ev.preventDefault();
+    dz.classList.remove("drag");
+    addImagesToStock(k, ev.dataTransfer.files);
+  };
+}
+
+async function saveCurrentStockNote(key) {
+  const txt = document.getElementById("stockNoteInput").value;
+  const note = structuredClone(getNote(key));
+  note.text = txt;
+  note.updatedAt = new Date().toISOString();
+  state.notes[key] = note;
+  await persistAll();
+  const stamp = document.getElementById("noteSavedStamp");
+  if (stamp) stamp.textContent = "Last saved: " + new Date(note.updatedAt).toLocaleString();
+  applyFilters();
+  renderKPIsAndSummary();
+  toast("Note saved!", "ok");
+}
+
+async function setStockRating(key, rating) {
+  const note = structuredClone(getNote(key));
+  note.rating = note.rating === rating ? 0 : rating;
+  note.updatedAt = new Date().toISOString();
+  state.notes[key] = note;
+  await persistAll();
+  renderModal(state.activeIndex);
+  applyFilters();
+}
+
+async function toggleStockTag(key, tag) {
+  const note = structuredClone(getNote(key));
+  const set = new Set(note.tags || []);
+  if (set.has(tag)) set.delete(tag); else set.add(tag);
+  note.tags = [...set];
+  note.updatedAt = new Date().toISOString();
+  state.notes[key] = note;
+  await persistAll();
+  renderModal(state.activeIndex);
+  applyFilters();
+}
+
+async function updateImgCaption(key, imgId, caption) {
+  const note = structuredClone(getNote(key));
+  const im = (note.images || []).find(x => x.id === imgId);
+  if (im) {
+    im.caption = caption;
+    note.updatedAt = new Date().toISOString();
+    state.notes[key] = note;
+    await persistAll();
+  }
+}
+
+async function deleteStockImage(key, imgId) {
+  const note = structuredClone(getNote(key));
+  const im = (note.images || []).find(x => x.id === imgId);
+  if (im && im.repoPath && state.localServer) {
+    try {
+      await fetch("/api/delete-upload", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ path: im.repoPath })
+      });
+    } catch (_) {}
+  }
+  note.images = (note.images || []).filter(x => x.id !== imgId);
+  note.updatedAt = new Date().toISOString();
+  state.notes[key] = note;
+  await persistAll();
+  renderModal(state.activeIndex);
+  applyFilters();
+  toast("Image removed.");
+}
+
+/* ---------- Tabs & Initialization ---------- */
+function updateTabCounts() {
+  document.getElementById("cntUS").textContent = allEventsForMarket("US").length;
+  document.getElementById("cntIN").textContent = allEventsForMarket("IN").length;
+  const notedCnt = allEventsCombined().filter(e => hasUserData(stockKey(e))).length;
+  document.getElementById("cntNOTES").textContent = notedCnt;
+}
+
+function switchTab(tab) {
+  state.tab = tab;
+  document.querySelectorAll(".tab-btn").forEach(b => b.classList.toggle("active", b.dataset.tab === tab));
+  document.getElementById("onlyNotedChip").style.display = tab === "NOTES" ? "none" : "inline-flex";
+  if (tab === "NOTES") {
+    document.getElementById("onlyNoted").checked = false;
+    document.getElementById("onlyNotedChip").classList.remove("on");
+  }
+  renderKPIsAndSummary();
+  populateFilterDropdowns();
+  applyFilters();
+}
+
+/* ---------- Event Listeners ---------- */
+document.querySelectorAll(".tab-btn").forEach(b => b.onclick = () => switchTab(b.dataset.tab));
+["q", "catFilter", "subFilter", "sortBy"].forEach(id => {
+  document.getElementById(id).addEventListener("input", applyFilters);
+  document.getElementById(id).addEventListener("change", applyFilters);
+});
+document.getElementById("onlyNoted").addEventListener("change", e => {
+  document.getElementById("onlyNotedChip").classList.toggle("on", e.target.checked);
+  applyFilters();
+});
+
+document.getElementById("btnGrid").onclick = () => {
+  state.view = "grid";
+  document.getElementById("cardGrid").style.display = "grid";
+  document.getElementById("tableWrap").style.display = "none";
+  document.getElementById("btnGrid").classList.add("active");
+  document.getElementById("btnTable").classList.remove("active");
+};
+document.getElementById("btnTable").onclick = () => {
+  state.view = "table";
+  document.getElementById("cardGrid").style.display = "none";
+  document.getElementById("tableWrap").style.display = "block";
+  document.getElementById("btnTable").classList.add("active");
+  document.getElementById("btnGrid").classList.remove("active");
+};
+
+document.getElementById("mClose").onclick = () => closeModal("modalBg");
+document.getElementById("modalBg").onclick = e => { if (e.target.id === "modalBg") closeModal("modalBg"); };
+document.getElementById("mPrev").onclick = () => {
+  if (state.activeIndex > 0) { state.activeIndex--; renderModal(state.activeIndex); }
+};
+document.getElementById("mNext").onclick = () => {
+  if (state.activeIndex < state.filtered.length - 1) { state.activeIndex++; renderModal(state.activeIndex); }
+};
+
+document.addEventListener("keydown", e => {
+  const tag = (document.activeElement?.tagName || "").toUpperCase();
+  const typing = tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT";
+  if (e.key === "Escape") {
+    if (document.getElementById("zoomBg").classList.contains("open")) {
+      document.getElementById("zoomBg").classList.remove("open");
+    } else {
+      ["modalBg", "ghModalBg", "addModalBg", "bakModalBg"].forEach(closeModal);
+    }
+    return;
+  }
+  if (typing || !document.getElementById("modalBg").classList.contains("open")) return;
+  if (e.key === "ArrowLeft") document.getElementById("mPrev").click();
+  if (e.key === "ArrowRight") document.getElementById("mNext").click();
+});
+
+// Global clipboard paste (Ctrl+V) for screenshots when a stock modal is open!
+document.addEventListener("paste", e => {
+  if (!document.getElementById("modalBg").classList.contains("open")) return;
+  const items = e.clipboardData?.items || [];
+  const files = [];
+  for (const it of items) {
+    if (it.type && it.type.startsWith("image/")) {
+      const f = it.getAsFile();
+      if (f) files.push(f);
+    }
+  }
+  if (files.length && state.activeIndex >= 0 && state.filtered[state.activeIndex]) {
+    e.preventDefault();
+    addImagesToStock(stockKey(state.filtered[state.activeIndex]), files);
+  }
+});
+
+// GitHub Sync Modal controls
+document.getElementById("btnGhSync").onclick = () => {
+  document.getElementById("ghOwner").value = state.gh.owner;
+  document.getElementById("ghRepo").value = state.gh.repo;
+  document.getElementById("ghBranch").value = state.gh.branch;
+  document.getElementById("ghToken").value = state.gh.token;
+  document.getElementById("ghModalBg").classList.add("open");
+};
+document.getElementById("btnGhSaveCfg").onclick = () => {
+  state.gh.owner = document.getElementById("ghOwner").value.trim() || "jaiyow";
+  state.gh.repo = document.getElementById("ghRepo").value.trim() || "compendium";
+  state.gh.branch = document.getElementById("ghBranch").value.trim() || "main";
+  state.gh.token = document.getElementById("ghToken").value.trim();
+  localStorage.setItem("comp_gh_owner", state.gh.owner);
+  localStorage.setItem("comp_gh_repo", state.gh.repo);
+  localStorage.setItem("comp_gh_branch", state.gh.branch);
+  localStorage.setItem("comp_gh_token", state.gh.token);
+  updateSyncBadge();
+  toast("GitHub settings saved locally!", "ok");
+};
+document.getElementById("btnGhPush").onclick = () => {
+  document.getElementById("btnGhSaveCfg").click();
+  syncPushToGitHub();
+};
+document.getElementById("btnGhPull").onclick = () => {
+  document.getElementById("btnGhSaveCfg").click();
+  syncPullFromGitHub();
+};
+document.getElementById("btnLocalGitPush").onclick = async () => {
+  const log = document.getElementById("ghLog");
+  log.textContent = "⏳ Running git add / commit / push via local server...";
+  try {
+    const r = await fetch("/api/git-sync", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ message: "Update stock compendium notes & uploaded images" })
+    });
+    const j = await r.json();
+    if (j.ok) {
+      log.textContent = "✅ " + (j.status || "Pushed to GitHub!");
+      toast("Pushed to GitHub!", "ok");
+    } else {
+      log.textContent = "❌ " + (j.error || "Git sync failed");
+      toast("Git push failed.", "err");
+    }
+  } catch (err) {
+    log.textContent = "❌ " + err.message;
+  }
+};
+
+// Add Custom Stock Modal
+document.getElementById("btnAddStock").onclick = () => {
+  document.getElementById("addMarket").value = state.tab === "US" ? "US" : "IN";
+  document.getElementById("addDate").value = new Date().toISOString().slice(0, 10);
+  document.getElementById("addModalBg").classList.add("open");
+};
+document.getElementById("btnCreateStock").onclick = async () => {
+  const ticker = document.getElementById("addTicker").value.trim().toUpperCase();
+  if (!ticker) { toast("Ticker symbol is required.", "err"); return; }
+  const market = document.getElementById("addMarket").value;
+  const dt = document.getElementById("addDate").value || new Date().toISOString().slice(0, 10);
+  const existingMax = Math.max(0, ...allEventsForMarket(market).map(e => Number(e.id) || 0));
+  const newEv = {
+    id: existingMax + 1,
+    market,
+    key: `${market}:CUSTOM:${ticker}:${dt}:${Date.now()}`,
+    ticker,
+    company_name: document.getElementById("addCompany").value.trim() || ticker,
+    date: dt,
+    actual_trigger_date: dt,
+    catalyst_type: document.getElementById("addCat").value.trim() || (market === "IN" ? "Stage 2 Leader" : "PR / Story"),
+    sub_type: document.getElementById("addSub").value.trim() || "Custom Watch",
+    has_ohlcv: false,
+    chart_file: "",
+    trigger_headline: document.getElementById("addHeadline").value.trim() || `${ticker} Custom Setup`,
+    trigger_summary: "",
+    related_articles: []
+  };
+  state.customStocks.push(newEv);
+  const initNote = document.getElementById("addNote").value.trim();
+  if (initNote) {
+    state.notes[newEv.key] = { text: initNote, rating: 0, tags: ["Watchlist"], images: [], updatedAt: new Date().toISOString() };
+  }
+  await persistAll();
+  closeModal("addModalBg");
+  ["addTicker", "addCompany", "addCat", "addSub", "addHeadline", "addNote"].forEach(id => document.getElementById(id).value = "");
+  switchTab(market);
+  const idx = state.filtered.findIndex(x => stockKey(x) === newEv.key);
+  if (idx >= 0) openModal(idx);
+  toast(`Added ${ticker} to ${market} tab!`, "ok");
+};
+
+// Backup Export / Import
+document.getElementById("btnBackup").onclick = () => document.getElementById("bakModalBg").classList.add("open");
+document.getElementById("btnExportJson").onclick = () => {
+  const blob = new Blob([JSON.stringify({
+    version: 1,
+    exported_at: new Date().toISOString(),
+    notes: state.notes,
+    custom_stocks: state.customStocks
+  }, null, 2)], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = `compendium_backup_${new Date().toISOString().slice(0,10)}.json`;
+  a.click();
+  toast("Backup downloaded!", "ok");
+};
+document.getElementById("importJsonInput").onchange = async ev => {
+  const f = ev.target.files?.[0];
+  if (!f) return;
+  try {
+    const parsed = JSON.parse(await f.text());
+    const merged = mergeNoteStores({ notes: state.notes, custom_stocks: state.customStocks }, parsed);
+    state.notes = merged.notes;
+    state.customStocks = merged.custom_stocks;
+    await persistAll();
+    closeModal("bakModalBg");
+    switchTab(state.tab);
+    toast("Backup imported & merged!", "ok");
+  } catch (err) {
+    toast("Invalid backup JSON: " + err.message, "err");
+  }
+};
+
+/* ---------- Boot ---------- */
+async function boot() {
+  state.localServer = await detectLocalServer();
+  updateSyncBadge();
+
+  // If JSON wasn't bundled, fetch over HTTP
+  if (!state.usEvents.length && location.protocol !== "file:") {
+    try { state.usEvents = await (await fetch("data/us_events.json")).json(); } catch (_) {}
+  }
+  if (!state.inEvents.length && location.protocol !== "file:") {
+    try { state.inEvents = await (await fetch("data/in_events.json")).json(); } catch (_) {}
+  }
+
+  const localStore = await idbGet("compendium_user_data");
+  const remoteStore = await loadRemoteOrDiskNotes();
+  const merged = mergeNoteStores(localStore, remoteStore);
+  state.notes = merged.notes || {};
+  state.customStocks = merged.custom_stocks || [];
+
+  updateTabCounts();
+  switchTab("US");
+}
+
+boot();
+</script>
+</body>
+</html>

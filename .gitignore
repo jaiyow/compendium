@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+data/us_events_raw.json
+data/in_shortlist_125.json
+data/in_ohlcv_100.json
+data/in_catalysts_raw.json

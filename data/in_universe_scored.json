@@ -1,0 +1,5152 @@
+[
+  {
+    "ticker": "ACUTAAS",
+    "mcap_cr": 37169.0,
+    "stage": "S2",
+    "rs": 96.0,
+    "ret_1y": 174.6,
+    "sales_g": "+45.2%",
+    "profit_g": "+96.1%",
+    "in_s2_since": "2026-12-21",
+    "thewrap_url": "https://thewrap.in/india-data/company/ACUTAAS",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders",
+      "New 52-week high today",
+      "New all-time high"
+    ],
+    "most_scans_count": 43,
+    "composite_score": 123.17
+  },
+  {
+    "ticker": "LAURUSLABS",
+    "mcap_cr": 157555.0,
+    "stage": "S2",
+    "rs": 98.0,
+    "ret_1y": 168.8,
+    "sales_g": "+23.0%",
+    "profit_g": "+95.9%",
+    "in_s2_since": "\u2014",
+    "thewrap_url": "https://thewrap.in/india-data/company/LAURUSLABS",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders",
+      "New 52-week high today",
+      "New all-time high"
+    ],
+    "most_scans_count": 43,
+    "composite_score": 122.6
+  },
+  {
+    "ticker": "HIIL",
+    "mcap_cr": 3449.0,
+    "stage": "S2",
+    "rs": 100.0,
+    "ret_1y": 974.5,
+    "sales_g": "+71.8%",
+    "profit_g": "turned to profit",
+    "in_s2_since": "\u2014",
+    "thewrap_url": "https://thewrap.in/india-data/company/539984",
+    "bse_code": "539984",
+    "scans": [
+      "Stage 2 leaders",
+      "New 52-week high today",
+      "New all-time high"
+    ],
+    "most_scans_count": 35,
+    "composite_score": 117.6
+  },
+  {
+    "ticker": "LUMAXTECH",
+    "mcap_cr": 17686.0,
+    "stage": "S2",
+    "rs": 95.0,
+    "ret_1y": 67.1,
+    "sales_g": "+32.8%",
+    "profit_g": "+67.3%",
+    "in_s2_since": "2026-11-09",
+    "thewrap_url": "https://thewrap.in/india-data/company/LUMAXTECH",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders",
+      "New 52-week high today",
+      "New all-time high"
+    ],
+    "most_scans_count": 40,
+    "composite_score": 110.97
+  },
+  {
+    "ticker": "KMEW",
+    "mcap_cr": 9664.0,
+    "stage": "S2",
+    "rs": 94.0,
+    "ret_1y": 109.6,
+    "sales_g": "+68.8%",
+    "profit_g": "+179.0%",
+    "in_s2_since": "2026-11-06",
+    "thewrap_url": "https://thewrap.in/india-data/company/KMEW",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders",
+      "New 52-week high today",
+      "New all-time high"
+    ],
+    "most_scans_count": 37,
+    "composite_score": 110.77
+  },
+  {
+    "ticker": "AETHER",
+    "mcap_cr": 27671.0,
+    "stage": "S2",
+    "rs": 95.0,
+    "ret_1y": 149.1,
+    "sales_g": "+30.1%",
+    "profit_g": "+28.0%",
+    "in_s2_since": "2026-11-30",
+    "thewrap_url": "https://thewrap.in/india-data/company/AETHER",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders",
+      "New 52-week high today",
+      "New all-time high"
+    ],
+    "most_scans_count": 35,
+    "composite_score": 110.53
+  },
+  {
+    "ticker": "DIVISLAB",
+    "mcap_cr": 343224.0,
+    "stage": "S2",
+    "rs": 96.0,
+    "ret_1y": 99.0,
+    "sales_g": "+21.6%",
+    "profit_g": "+35.3%",
+    "in_s2_since": "2026-11-09",
+    "thewrap_url": "https://thewrap.in/india-data/company/DIVISLAB",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders",
+      "New 52-week high today",
+      "New all-time high"
+    ],
+    "most_scans_count": 41,
+    "composite_score": 110.02
+  },
+  {
+    "ticker": "INDUSFINL",
+    "mcap_cr": 563.0,
+    "stage": "S2",
+    "rs": 100.0,
+    "ret_1y": 1084.7,
+    "sales_g": "+110.4%",
+    "profit_g": "+499.5%",
+    "in_s2_since": "\u2014",
+    "thewrap_url": "https://thewrap.in/india-data/company/531841",
+    "bse_code": "531841",
+    "scans": [
+      "Stage 2 leaders",
+      "New 52-week high today",
+      "New all-time high"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 110.0
+  },
+  {
+    "ticker": "AEGISLOG",
+    "mcap_cr": 59899.0,
+    "stage": "S2",
+    "rs": 94.0,
+    "ret_1y": 117.2,
+    "sales_g": "+19.7%",
+    "profit_g": "+85.8%",
+    "in_s2_since": "2026-12-17",
+    "thewrap_url": "https://thewrap.in/india-data/company/AEGISLOG",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders",
+      "New 52-week high today",
+      "New all-time high"
+    ],
+    "most_scans_count": 38,
+    "composite_score": 109.68
+  },
+  {
+    "ticker": "SHAILY",
+    "mcap_cr": 17792.0,
+    "stage": "S2",
+    "rs": 94.0,
+    "ret_1y": 65.8,
+    "sales_g": "+18.4%",
+    "profit_g": "+27.8%",
+    "in_s2_since": "2026-12-17",
+    "thewrap_url": "https://thewrap.in/india-data/company/SHAILY",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders",
+      "New 52-week high today",
+      "New all-time high"
+    ],
+    "most_scans_count": 43,
+    "composite_score": 106.56
+  },
+  {
+    "ticker": "SCPL",
+    "mcap_cr": 854.0,
+    "stage": "S2",
+    "rs": 96.0,
+    "ret_1y": 157.0,
+    "sales_g": "+26.1%",
+    "profit_g": "+62.1%",
+    "in_s2_since": "2026-11-30",
+    "thewrap_url": "https://thewrap.in/india-data/company/SCPL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders",
+      "New 52-week high today",
+      "New all-time high"
+    ],
+    "most_scans_count": 32,
+    "composite_score": 106.46
+  },
+  {
+    "ticker": "SAILIFE",
+    "mcap_cr": 47801.0,
+    "stage": "S2",
+    "rs": 98.0,
+    "ret_1y": 149.9,
+    "sales_g": "+15.5%",
+    "profit_g": "+31.4%",
+    "in_s2_since": "2026-11-23",
+    "thewrap_url": "https://thewrap.in/india-data/company/SAILIFE",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders",
+      "New 52-week high today",
+      "New all-time high"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 106.09
+  },
+  {
+    "ticker": "GALAPREC",
+    "mcap_cr": 1807.0,
+    "stage": "S2",
+    "rs": 96.0,
+    "ret_1y": 77.8,
+    "sales_g": "+30.2%",
+    "profit_g": "+30.1%",
+    "in_s2_since": "2026-12-08",
+    "thewrap_url": "https://thewrap.in/india-data/company/GALAPREC",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders",
+      "New 52-week high today",
+      "New all-time high"
+    ],
+    "most_scans_count": 37,
+    "composite_score": 105.62
+  },
+  {
+    "ticker": "GLOBAL",
+    "mcap_cr": 933.0,
+    "stage": "S2",
+    "rs": 98.0,
+    "ret_1y": 100.0,
+    "sales_g": "+29.2%",
+    "profit_g": "+78.7%",
+    "in_s2_since": "2026-12-09",
+    "thewrap_url": "https://thewrap.in/india-data/company/GLOBAL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders",
+      "New 52-week high today",
+      "New all-time high"
+    ],
+    "most_scans_count": 32,
+    "composite_score": 104.3
+  },
+  {
+    "ticker": "ASTRAMICRO",
+    "mcap_cr": 17968.0,
+    "stage": "S2",
+    "rs": 91.0,
+    "ret_1y": 95.0,
+    "sales_g": "+9.9%",
+    "profit_g": "+34.0%",
+    "in_s2_since": "2026-12-16",
+    "thewrap_url": "https://thewrap.in/india-data/company/ASTRAMICRO",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders",
+      "New 52-week high today",
+      "New all-time high"
+    ],
+    "most_scans_count": 39,
+    "composite_score": 99.6
+  },
+  {
+    "ticker": "ENGINERSIN",
+    "mcap_cr": 18753.0,
+    "stage": "S2",
+    "rs": 93.0,
+    "ret_1y": 65.9,
+    "sales_g": "+6.0%",
+    "profit_g": "+67.0%",
+    "in_s2_since": "2026-11-30",
+    "thewrap_url": "https://thewrap.in/india-data/company/ENGINERSIN",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders",
+      "New 52-week high today",
+      "New all-time high"
+    ],
+    "most_scans_count": 33,
+    "composite_score": 97.87
+  },
+  {
+    "ticker": "SOBME",
+    "mcap_cr": 2589.0,
+    "stage": "S2",
+    "rs": 100.0,
+    "ret_1y": 183.0,
+    "sales_g": "+5.3%",
+    "profit_g": "-1.9%",
+    "in_s2_since": "2026-11-08",
+    "thewrap_url": "https://thewrap.in/india-data/company/512014",
+    "bse_code": "512014",
+    "scans": [
+      "Stage 2 leaders",
+      "New 52-week high today",
+      "New all-time high"
+    ],
+    "most_scans_count": 34,
+    "composite_score": 97.44
+  },
+  {
+    "ticker": "FINEORG",
+    "mcap_cr": 22294.0,
+    "stage": "S2",
+    "rs": 98.0,
+    "ret_1y": 73.8,
+    "sales_g": "+12.9%",
+    "profit_g": "+18.8%",
+    "in_s2_since": "2026-12-03",
+    "thewrap_url": "https://thewrap.in/india-data/company/FINEORG",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders",
+      "New 52-week high today",
+      "New all-time high"
+    ],
+    "most_scans_count": 32,
+    "composite_score": 97.2
+  },
+  {
+    "ticker": "SANCODE",
+    "mcap_cr": 1273.0,
+    "stage": "S2",
+    "rs": 100.0,
+    "ret_1y": 1045.6,
+    "sales_g": "+4.2%",
+    "profit_g": "-56.9%",
+    "in_s2_since": "\u2014",
+    "thewrap_url": "https://thewrap.in/india-data/company/543897",
+    "bse_code": "543897",
+    "scans": [
+      "Stage 2 leaders",
+      "New 52-week high today",
+      "New all-time high"
+    ],
+    "most_scans_count": 32,
+    "composite_score": 95.2
+  },
+  {
+    "ticker": "AUDROC",
+    "mcap_cr": 1431.0,
+    "stage": "S2",
+    "rs": 100.0,
+    "ret_1y": null,
+    "sales_g": "too small a year-ago figure to compare",
+    "profit_g": "turned to profit",
+    "in_s2_since": "\u2014",
+    "thewrap_url": "https://thewrap.in/india-data/company/530889",
+    "bse_code": "530889",
+    "scans": [
+      "Stage 2 leaders",
+      "New 52-week high today",
+      "New all-time high"
+    ],
+    "most_scans_count": 33,
+    "composite_score": 91.0
+  },
+  {
+    "ticker": "BELRISE",
+    "mcap_cr": 28496.0,
+    "stage": "S2",
+    "rs": 96.0,
+    "ret_1y": 70.5,
+    "sales_g": "no comparable year-ago figure",
+    "profit_g": "no comparable year-ago figure",
+    "in_s2_since": "2026-12-21",
+    "thewrap_url": "https://thewrap.in/india-data/company/BELRISE",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders",
+      "New 52-week high today",
+      "New all-time high"
+    ],
+    "most_scans_count": 32,
+    "composite_score": 90.04
+  },
+  {
+    "ticker": "TCPLPACK",
+    "mcap_cr": 4401.0,
+    "stage": "S2",
+    "rs": 92.0,
+    "ret_1y": 59.2,
+    "sales_g": "+10.8%",
+    "profit_g": "+4.2%",
+    "in_s2_since": "2026-12-23",
+    "thewrap_url": "https://thewrap.in/india-data/company/TCPLPACK",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders",
+      "New 52-week high today",
+      "New all-time high"
+    ],
+    "most_scans_count": 34,
+    "composite_score": 88.44
+  },
+  {
+    "ticker": "AJAXENGG",
+    "mcap_cr": 8617.0,
+    "stage": "S2",
+    "rs": 97.0,
+    "ret_1y": 26.1,
+    "sales_g": "-2.8%",
+    "profit_g": "-4.5%",
+    "in_s2_since": "2026-12-14",
+    "thewrap_url": "https://thewrap.in/india-data/company/AJAXENGG",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders",
+      "New 52-week high today",
+      "New all-time high"
+    ],
+    "most_scans_count": 31,
+    "composite_score": 86.89
+  },
+  {
+    "ticker": "SETL",
+    "mcap_cr": 11163.0,
+    "stage": "S2",
+    "rs": 99.0,
+    "ret_1y": 276.5,
+    "sales_g": "+45.3%",
+    "profit_g": "+30.6%",
+    "in_s2_since": "2026-12-07",
+    "thewrap_url": "https://thewrap.in/india-data/company/SETL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 35,
+    "composite_score": 77.4
+  },
+  {
+    "ticker": "UNIVPHOTO",
+    "mcap_cr": 726.0,
+    "stage": "S2",
+    "rs": 98.0,
+    "ret_1y": 182.9,
+    "sales_g": "-17.2%",
+    "profit_g": "turned to profit",
+    "in_s2_since": "2026-12-07",
+    "thewrap_url": "https://thewrap.in/india-data/company/UNIVPHOTO",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders",
+      "New 52-week high today"
+    ],
+    "most_scans_count": 32,
+    "composite_score": 75.43
+  },
+  {
+    "ticker": "MENONBE",
+    "mcap_cr": 2082.0,
+    "stage": "S2",
+    "rs": 95.0,
+    "ret_1y": 246.2,
+    "sales_g": "+40.6%",
+    "profit_g": "+90.1%",
+    "in_s2_since": "2026-11-30",
+    "thewrap_url": "https://thewrap.in/india-data/company/MENONBE",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 35,
+    "composite_score": 73.3
+  },
+  {
+    "ticker": "NINSYS",
+    "mcap_cr": 2625.0,
+    "stage": "S2",
+    "rs": 99.0,
+    "ret_1y": 248.8,
+    "sales_g": "+19.6%",
+    "profit_g": "+22.5%",
+    "in_s2_since": "\u2014",
+    "thewrap_url": "https://thewrap.in/india-data/company/NINSYS",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 35,
+    "composite_score": 72.8
+  },
+  {
+    "ticker": "PANACHE",
+    "mcap_cr": 1440.0,
+    "stage": "S2",
+    "rs": 98.0,
+    "ret_1y": 173.8,
+    "sales_g": "+137.3%",
+    "profit_g": "+290.9%",
+    "in_s2_since": "\u2014",
+    "thewrap_url": "https://thewrap.in/india-data/company/PANACHE",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 39,
+    "composite_score": 72.3
+  },
+  {
+    "ticker": "SANSERA",
+    "mcap_cr": 33655.0,
+    "stage": "S2",
+    "rs": 95.0,
+    "ret_1y": 217.3,
+    "sales_g": "+29.6%",
+    "profit_g": "+54.8%",
+    "in_s2_since": "2026-11-16",
+    "thewrap_url": "https://thewrap.in/india-data/company/SANSERA",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 36,
+    "composite_score": 71.28
+  },
+  {
+    "ticker": "NRL",
+    "mcap_cr": 1424.0,
+    "stage": "S2",
+    "rs": 97.0,
+    "ret_1y": 261.7,
+    "sales_g": "+79.3%",
+    "profit_g": "+74.7%",
+    "in_s2_since": "\u2014",
+    "thewrap_url": "https://thewrap.in/india-data/company/NRL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 31,
+    "composite_score": 70.8
+  },
+  {
+    "ticker": "NAVINFLUOR",
+    "mcap_cr": 61576.0,
+    "stage": "S2",
+    "rs": 97.0,
+    "ret_1y": 104.4,
+    "sales_g": "+45.7%",
+    "profit_g": "+105.0%",
+    "in_s2_since": "2026-11-06",
+    "thewrap_url": "https://thewrap.in/india-data/company/NAVINFLUOR",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 40,
+    "composite_score": 70.35
+  },
+  {
+    "ticker": "CUPID",
+    "mcap_cr": 54506.0,
+    "stage": "S2",
+    "rs": 94.0,
+    "ret_1y": 329.0,
+    "sales_g": "+125.0%",
+    "profit_g": "+175.7%",
+    "in_s2_since": "2026-11-27",
+    "thewrap_url": "https://thewrap.in/india-data/company/CUPID",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 68.8
+  },
+  {
+    "ticker": "GRANDOAK",
+    "mcap_cr": 3732.0,
+    "stage": "S2",
+    "rs": 100.0,
+    "ret_1y": 68.7,
+    "sales_g": "+343416.0%",
+    "profit_g": "-95.1%",
+    "in_s2_since": "2026-12-21",
+    "thewrap_url": "https://thewrap.in/india-data/company/GRANDOAK",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders",
+      "New 52-week high today"
+    ],
+    "most_scans_count": 32,
+    "composite_score": 67.7
+  },
+  {
+    "ticker": "MTARTECH",
+    "mcap_cr": 22659.0,
+    "stage": "S2",
+    "rs": 85.0,
+    "ret_1y": 200.6,
+    "sales_g": "+108.0%",
+    "profit_g": "+310.0%",
+    "in_s2_since": "2026-12-21",
+    "thewrap_url": "https://thewrap.in/india-data/company/MTARTECH",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 45,
+    "composite_score": 67.65
+  },
+  {
+    "ticker": "MANAKSTEEL",
+    "mcap_cr": 1061.0,
+    "stage": "S2",
+    "rs": 98.0,
+    "ret_1y": 110.4,
+    "sales_g": "+65.5%",
+    "profit_g": "+320.6%",
+    "in_s2_since": "\u2014",
+    "thewrap_url": "https://thewrap.in/india-data/company/MANAKSTEEL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 39,
+    "composite_score": 67.23
+  },
+  {
+    "ticker": "SBC",
+    "mcap_cr": 3778.0,
+    "stage": "S2",
+    "rs": 97.0,
+    "ret_1y": 179.3,
+    "sales_g": "+63.3%",
+    "profit_g": "+80.2%",
+    "in_s2_since": "\u2014",
+    "thewrap_url": "https://thewrap.in/india-data/company/SBC",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 31,
+    "composite_score": 67.14
+  },
+  {
+    "ticker": "BAFNAPH",
+    "mcap_cr": 1501.0,
+    "stage": "S2",
+    "rs": 99.0,
+    "ret_1y": 268.5,
+    "sales_g": "+8.7%",
+    "profit_g": "+31.2%",
+    "in_s2_since": "\u2014",
+    "thewrap_url": "https://thewrap.in/india-data/company/BAFNAPH",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 64.8
+  },
+  {
+    "ticker": "ICIL",
+    "mcap_cr": 13504.0,
+    "stage": "S2",
+    "rs": 98.0,
+    "ret_1y": 154.7,
+    "sales_g": "+19.2%",
+    "profit_g": "+49.1%",
+    "in_s2_since": "2026-11-09",
+    "thewrap_url": "https://thewrap.in/india-data/company/ICIL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 33,
+    "composite_score": 64.48
+  },
+  {
+    "ticker": "AVALON",
+    "mcap_cr": 15888.0,
+    "stage": "S2",
+    "rs": 90.0,
+    "ret_1y": 170.2,
+    "sales_g": "+43.5%",
+    "profit_g": "+69.7%",
+    "in_s2_since": "2026-12-21",
+    "thewrap_url": "https://thewrap.in/india-data/company/AVALON",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 35,
+    "composite_score": 63.22
+  },
+  {
+    "ticker": "HPTL",
+    "mcap_cr": 851.0,
+    "stage": "S2",
+    "rs": 99.0,
+    "ret_1y": 155.0,
+    "sales_g": "+62.8%",
+    "profit_g": "+189.6%",
+    "in_s2_since": "\u2014",
+    "thewrap_url": "https://thewrap.in/india-data/company/HPTL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 63.2
+  },
+  {
+    "ticker": "PGIL",
+    "mcap_cr": 15979.0,
+    "stage": "S2",
+    "rs": 97.0,
+    "ret_1y": 113.4,
+    "sales_g": "+21.3%",
+    "profit_g": "+36.6%",
+    "in_s2_since": "2026-11-17",
+    "thewrap_url": "https://thewrap.in/india-data/company/PGIL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 37,
+    "composite_score": 63.17
+  },
+  {
+    "ticker": "BLISSGVS",
+    "mcap_cr": 7944.0,
+    "stage": "S2",
+    "rs": 91.0,
+    "ret_1y": 324.9,
+    "sales_g": "+24.9%",
+    "profit_g": "+47.0%",
+    "in_s2_since": "2026-12-21",
+    "thewrap_url": "https://thewrap.in/india-data/company/BLISSGVS",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 32,
+    "composite_score": 62.9
+  },
+  {
+    "ticker": "MODMA",
+    "mcap_cr": 856.0,
+    "stage": "S2",
+    "rs": 99.0,
+    "ret_1y": 1205.2,
+    "sales_g": "+92.6%",
+    "profit_g": "+96.3%",
+    "in_s2_since": "2026-12-14",
+    "thewrap_url": "https://thewrap.in/india-data/company/517336",
+    "bse_code": "517336",
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 62.8
+  },
+  {
+    "ticker": "HARSHA",
+    "mcap_cr": 4641.0,
+    "stage": "S2",
+    "rs": 92.0,
+    "ret_1y": 35.1,
+    "sales_g": "+22.3%",
+    "profit_g": "+65.4%",
+    "in_s2_since": "2026-12-22",
+    "thewrap_url": "https://thewrap.in/india-data/company/HARSHA",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders",
+      "New 52-week high today"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 62.71
+  },
+  {
+    "ticker": "SYNCOMF",
+    "mcap_cr": 2850.0,
+    "stage": "S2",
+    "rs": 98.0,
+    "ret_1y": 107.0,
+    "sales_g": "+0.6%",
+    "profit_g": "+51.6%",
+    "in_s2_since": "2026-11-30",
+    "thewrap_url": "https://thewrap.in/india-data/company/SYNCOMF",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 36,
+    "composite_score": 61.56
+  },
+  {
+    "ticker": "ROSSTECH",
+    "mcap_cr": 6735.0,
+    "stage": "S2",
+    "rs": 94.0,
+    "ret_1y": 163.6,
+    "sales_g": "+62.8%",
+    "profit_g": "+41.4%",
+    "in_s2_since": "2026-12-07",
+    "thewrap_url": "https://thewrap.in/india-data/company/ROSSTECH",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 31,
+    "composite_score": 61.29
+  },
+  {
+    "ticker": "CENTUM",
+    "mcap_cr": 7888.0,
+    "stage": "S2",
+    "rs": 97.0,
+    "ret_1y": 122.8,
+    "sales_g": "-2.1%",
+    "profit_g": "+531.6%",
+    "in_s2_since": "2026-12-08",
+    "thewrap_url": "https://thewrap.in/india-data/company/CENTUM",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 35,
+    "composite_score": 60.82
+  },
+  {
+    "ticker": "KPL",
+    "mcap_cr": 4132.0,
+    "stage": "S2",
+    "rs": 86.0,
+    "ret_1y": 242.8,
+    "sales_g": "+47.7%",
+    "profit_g": "+95.6%",
+    "in_s2_since": "\u2014",
+    "thewrap_url": "https://thewrap.in/india-data/company/KPL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 33,
+    "composite_score": 60.62
+  },
+  {
+    "ticker": "CFF",
+    "mcap_cr": 2813.0,
+    "stage": "S2",
+    "rs": 96.0,
+    "ret_1y": 145.9,
+    "sales_g": "+34.3%",
+    "profit_g": "+59.8%",
+    "in_s2_since": "2026-12-03",
+    "thewrap_url": "https://thewrap.in/india-data/company/543920",
+    "bse_code": "543920",
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 37,
+    "composite_score": 60.07
+  },
+  {
+    "ticker": "ONEPOINT",
+    "mcap_cr": 2495.0,
+    "stage": "S2",
+    "rs": 97.0,
+    "ret_1y": 65.2,
+    "sales_g": "+85.9%",
+    "profit_g": "+47.3%",
+    "in_s2_since": "2026-12-07",
+    "thewrap_url": "https://thewrap.in/india-data/company/ONEPOINT",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 37,
+    "composite_score": 59.82
+  },
+  {
+    "ticker": "COSPOWER",
+    "mcap_cr": 628.0,
+    "stage": "S2",
+    "rs": 96.0,
+    "ret_1y": 272.1,
+    "sales_g": "+154.8%",
+    "profit_g": "+370.0%",
+    "in_s2_since": "2026-12-16",
+    "thewrap_url": "https://thewrap.in/india-data/company/543172",
+    "bse_code": "543172",
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 59.2
+  },
+  {
+    "ticker": "BSE",
+    "mcap_cr": 173392.0,
+    "stage": "S2",
+    "rs": 94.0,
+    "ret_1y": 59.2,
+    "sales_g": "+59.2%",
+    "profit_g": "+70.1%",
+    "in_s2_since": "2026-11-09",
+    "thewrap_url": "https://thewrap.in/india-data/company/BSE",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 35,
+    "composite_score": 59.14
+  },
+  {
+    "ticker": "DIACABS",
+    "mcap_cr": 23797.0,
+    "stage": "S2",
+    "rs": 87.0,
+    "ret_1y": 182.0,
+    "sales_g": "+109.3%",
+    "profit_g": "+347.9%",
+    "in_s2_since": "2026-12-08",
+    "thewrap_url": "https://thewrap.in/india-data/company/DIACABS",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 33,
+    "composite_score": 58.96
+  },
+  {
+    "ticker": "FORCEMOT",
+    "mcap_cr": 34570.0,
+    "stage": "S2",
+    "rs": 98.0,
+    "ret_1y": 44.4,
+    "sales_g": "+16.5%",
+    "profit_g": "+11.0%",
+    "in_s2_since": "2026-12-14",
+    "thewrap_url": "https://thewrap.in/india-data/company/FORCEMOT",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 41,
+    "composite_score": 58.55
+  },
+  {
+    "ticker": "MACPOWER",
+    "mcap_cr": 2412.0,
+    "stage": "S2",
+    "rs": 92.0,
+    "ret_1y": 135.4,
+    "sales_g": "+40.1%",
+    "profit_g": "+59.2%",
+    "in_s2_since": "2026-12-23",
+    "thewrap_url": "https://thewrap.in/india-data/company/MACPOWER",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 32,
+    "composite_score": 58.43
+  },
+  {
+    "ticker": "QPOWER",
+    "mcap_cr": 13124.0,
+    "stage": "S2",
+    "rs": 91.0,
+    "ret_1y": 132.8,
+    "sales_g": "+89.9%",
+    "profit_g": "+85.3%",
+    "in_s2_since": "2026-11-30",
+    "thewrap_url": "https://thewrap.in/india-data/company/QPOWER",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 31,
+    "composite_score": 58.22
+  },
+  {
+    "ticker": "PARAS",
+    "mcap_cr": 12709.0,
+    "stage": "S2",
+    "rs": 92.0,
+    "ret_1y": 135.1,
+    "sales_g": "+41.7%",
+    "profit_g": "+48.2%",
+    "in_s2_since": "2026-12-07",
+    "thewrap_url": "https://thewrap.in/india-data/company/PARAS",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 33,
+    "composite_score": 58.21
+  },
+  {
+    "ticker": "INOXINDIA",
+    "mcap_cr": 24429.0,
+    "stage": "S2",
+    "rs": 96.0,
+    "ret_1y": 142.9,
+    "sales_g": "+22.5%",
+    "profit_g": "+6.0%",
+    "in_s2_since": "2026-11-30",
+    "thewrap_url": "https://thewrap.in/india-data/company/INOXINDIA",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 31,
+    "composite_score": 56.03
+  },
+  {
+    "ticker": "MCX",
+    "mcap_cr": 100467.0,
+    "stage": "S2",
+    "rs": 91.0,
+    "ret_1y": 82.0,
+    "sales_g": "+128.1%",
+    "profit_g": "+116.7%",
+    "in_s2_since": "2026-11-09",
+    "thewrap_url": "https://thewrap.in/india-data/company/MCX",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 33,
+    "composite_score": 55.76
+  },
+  {
+    "ticker": "BPLPHARMA",
+    "mcap_cr": 1740.0,
+    "stage": "S2",
+    "rs": 98.0,
+    "ret_1y": 106.6,
+    "sales_g": "+10.6%",
+    "profit_g": "turned to profit",
+    "in_s2_since": "2026-11-13",
+    "thewrap_url": "https://thewrap.in/india-data/company/BPLPHARMA",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 55.13
+  },
+  {
+    "ticker": "MINDACORP",
+    "mcap_cr": 19506.0,
+    "stage": "S2",
+    "rs": 92.0,
+    "ret_1y": 38.9,
+    "sales_g": "+32.8%",
+    "profit_g": "+109.7%",
+    "in_s2_since": "2026-12-14",
+    "thewrap_url": "https://thewrap.in/india-data/company/MINDACORP",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 35,
+    "composite_score": 55.11
+  },
+  {
+    "ticker": "RPEL",
+    "mcap_cr": 9163.0,
+    "stage": "S2",
+    "rs": 89.0,
+    "ret_1y": 101.6,
+    "sales_g": "+38.2%",
+    "profit_g": "+55.0%",
+    "in_s2_since": "2026-12-23",
+    "thewrap_url": "https://thewrap.in/india-data/company/RPEL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 33,
+    "composite_score": 54.93
+  },
+  {
+    "ticker": "NELCAST",
+    "mcap_cr": 1791.0,
+    "stage": "S2",
+    "rs": 99.0,
+    "ret_1y": 94.4,
+    "sales_g": "+15.4%",
+    "profit_g": "+42.8%",
+    "in_s2_since": "2026-11-30",
+    "thewrap_url": "https://thewrap.in/india-data/company/NELCAST",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 54.85
+  },
+  {
+    "ticker": "CRAFTSMAN",
+    "mcap_cr": 34676.0,
+    "stage": "S2",
+    "rs": 93.0,
+    "ret_1y": 87.9,
+    "sales_g": "+35.9%",
+    "profit_g": "+119.6%",
+    "in_s2_since": "2026-11-23",
+    "thewrap_url": "https://thewrap.in/india-data/company/CRAFTSMAN",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 54.63
+  },
+  {
+    "ticker": "KALYANKJIL",
+    "mcap_cr": 74079.0,
+    "stage": "S2",
+    "rs": 93.0,
+    "ret_1y": 47.2,
+    "sales_g": "+45.2%",
+    "profit_g": "+72.0%",
+    "in_s2_since": "2026-11-16",
+    "thewrap_url": "https://thewrap.in/india-data/company/KALYANKJIL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 32,
+    "composite_score": 54.58
+  },
+  {
+    "ticker": "HMAAGRO",
+    "mcap_cr": 1920.0,
+    "stage": "S2",
+    "rs": 98.0,
+    "ret_1y": 33.3,
+    "sales_g": "+36.8%",
+    "profit_g": "+84.7%",
+    "in_s2_since": "2026-11-30",
+    "thewrap_url": "https://thewrap.in/india-data/company/HMAAGRO",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 54.26
+  },
+  {
+    "ticker": "MRUTR",
+    "mcap_cr": 10421.0,
+    "stage": "S2",
+    "rs": 98.0,
+    "ret_1y": 2616.6,
+    "sales_g": "+21.1%",
+    "profit_g": "loss narrowed",
+    "in_s2_since": "2026-11-16",
+    "thewrap_url": "https://thewrap.in/india-data/company/512065",
+    "bse_code": "512065",
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 54.1
+  },
+  {
+    "ticker": "SCAGRO",
+    "mcap_cr": 559.0,
+    "stage": "S2",
+    "rs": 99.0,
+    "ret_1y": 140.8,
+    "sales_g": "+2193.3%",
+    "profit_g": "+5433.6%",
+    "in_s2_since": "\u2014",
+    "thewrap_url": "https://thewrap.in/india-data/company/526081",
+    "bse_code": "526081",
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 54.06
+  },
+  {
+    "ticker": "KRISHNADEF",
+    "mcap_cr": 2237.0,
+    "stage": "S2",
+    "rs": 96.0,
+    "ret_1y": 91.1,
+    "sales_g": "+18.1%",
+    "profit_g": "+66.9%",
+    "in_s2_since": "2026-11-30",
+    "thewrap_url": "https://thewrap.in/india-data/company/KRISHNADEF",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 53.99
+  },
+  {
+    "ticker": "JOJO",
+    "mcap_cr": 1814.0,
+    "stage": "S2",
+    "rs": 93.0,
+    "ret_1y": 163.1,
+    "sales_g": "+330.9%",
+    "profit_g": "+739.5%",
+    "in_s2_since": "2026-12-11",
+    "thewrap_url": "https://thewrap.in/india-data/company/531910",
+    "bse_code": "531910",
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 32,
+    "composite_score": 53.85
+  },
+  {
+    "ticker": "HONASA",
+    "mcap_cr": 18758.0,
+    "stage": "S2",
+    "rs": 93.0,
+    "ret_1y": 109.1,
+    "sales_g": "+25.7%",
+    "profit_g": "+114.9%",
+    "in_s2_since": "2026-11-16",
+    "thewrap_url": "https://thewrap.in/india-data/company/HONASA",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 53.83
+  },
+  {
+    "ticker": "FAZE3Q",
+    "mcap_cr": 1649.0,
+    "stage": "S2",
+    "rs": 98.0,
+    "ret_1y": 51.5,
+    "sales_g": "+23.6%",
+    "profit_g": "+50.9%",
+    "in_s2_since": "2026-11-23",
+    "thewrap_url": "https://thewrap.in/india-data/company/FAZE3Q",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 53.22
+  },
+  {
+    "ticker": "HALDYNGL",
+    "mcap_cr": 921.0,
+    "stage": "S2",
+    "rs": 94.0,
+    "ret_1y": 84.8,
+    "sales_g": "+21.9%",
+    "profit_g": "+72.2%",
+    "in_s2_since": "2026-12-01",
+    "thewrap_url": "https://thewrap.in/india-data/company/HALDYNGL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 33,
+    "composite_score": 53.08
+  },
+  {
+    "ticker": "SYRMA",
+    "mcap_cr": 32453.0,
+    "stage": "S2",
+    "rs": 84.0,
+    "ret_1y": 129.3,
+    "sales_g": "+62.4%",
+    "profit_g": "+87.6%",
+    "in_s2_since": "2026-12-21",
+    "thewrap_url": "https://thewrap.in/india-data/company/SYRMA",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 35,
+    "composite_score": 52.74
+  },
+  {
+    "ticker": "INVPRECQ",
+    "mcap_cr": 1507.0,
+    "stage": "S2",
+    "rs": 86.0,
+    "ret_1y": 208.7,
+    "sales_g": "+22.0%",
+    "profit_g": "+132.2%",
+    "in_s2_since": "2026-12-21",
+    "thewrap_url": "https://thewrap.in/india-data/company/INVPRECQ",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 51.4
+  },
+  {
+    "ticker": "ATHERENERG",
+    "mcap_cr": 85586.0,
+    "stage": "S2",
+    "rs": 96.0,
+    "ret_1y": 199.4,
+    "sales_g": "no comparable year-ago figure",
+    "profit_g": "no comparable year-ago figure",
+    "in_s2_since": "2026-11-16",
+    "thewrap_url": "https://thewrap.in/india-data/company/ATHERENERG",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 51.15
+  },
+  {
+    "ticker": "ETERNAL",
+    "mcap_cr": 392914.0,
+    "stage": "S2",
+    "rs": 93.0,
+    "ret_1y": 42.9,
+    "sales_g": "+143.7%",
+    "profit_g": "+162.2%",
+    "in_s2_since": "2026-11-09",
+    "thewrap_url": "https://thewrap.in/india-data/company/ETERNAL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 51.03
+  },
+  {
+    "ticker": "MONOLITH",
+    "mcap_cr": 3668.0,
+    "stage": "S2",
+    "rs": 96.0,
+    "ret_1y": 222.0,
+    "sales_g": "\u2014",
+    "profit_g": "\u2014",
+    "in_s2_since": "2026-11-09",
+    "thewrap_url": "https://thewrap.in/india-data/company/MONOLITH",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 50.96
+  },
+  {
+    "ticker": "BBOX",
+    "mcap_cr": 18149.0,
+    "stage": "S2",
+    "rs": 94.0,
+    "ret_1y": 91.8,
+    "sales_g": "+16.4%",
+    "profit_g": "+10.7%",
+    "in_s2_since": "2026-12-07",
+    "thewrap_url": "https://thewrap.in/india-data/company/BBOX",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 32,
+    "composite_score": 50.34
+  },
+  {
+    "ticker": "ASTERDM",
+    "mcap_cr": 76276.0,
+    "stage": "S2",
+    "rs": 92.0,
+    "ret_1y": 46.5,
+    "sales_g": "+50.5%",
+    "profit_g": "+42.1%",
+    "in_s2_since": "2026-12-14",
+    "thewrap_url": "https://thewrap.in/india-data/company/ASTERDM",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 32,
+    "composite_score": 50.32
+  },
+  {
+    "ticker": "SONACOMS",
+    "mcap_cr": 60787.0,
+    "stage": "S2",
+    "rs": 91.0,
+    "ret_1y": 101.2,
+    "sales_g": "+43.1%",
+    "profit_g": "+21.0%",
+    "in_s2_since": "\u2014",
+    "thewrap_url": "https://thewrap.in/india-data/company/SONACOMS",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 50.3
+  },
+  {
+    "ticker": "UNIMECH",
+    "mcap_cr": 10189.0,
+    "stage": "S2",
+    "rs": 93.0,
+    "ret_1y": 114.7,
+    "sales_g": "+40.0%",
+    "profit_g": "+10.8%",
+    "in_s2_since": "2026-12-02",
+    "thewrap_url": "https://thewrap.in/india-data/company/UNIMECH",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 50.28
+  },
+  {
+    "ticker": "SANGAMIND",
+    "mcap_cr": 3613.0,
+    "stage": "S2",
+    "rs": 91.0,
+    "ret_1y": 59.5,
+    "sales_g": "+16.3%",
+    "profit_g": "+307.7%",
+    "in_s2_since": "2026-11-18",
+    "thewrap_url": "https://thewrap.in/india-data/company/SANGAMIND",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 34,
+    "composite_score": 50.26
+  },
+  {
+    "ticker": "AKUMS",
+    "mcap_cr": 15122.0,
+    "stage": "S2",
+    "rs": 95.0,
+    "ret_1y": 115.3,
+    "sales_g": "+17.5%",
+    "profit_g": "+14.7%",
+    "in_s2_since": "2026-12-07",
+    "thewrap_url": "https://thewrap.in/india-data/company/AKUMS",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 50.22
+  },
+  {
+    "ticker": "HEGAM",
+    "mcap_cr": 10661.0,
+    "stage": "S2",
+    "rs": 95.0,
+    "ret_1y": 64.5,
+    "sales_g": "+1.4%",
+    "profit_g": "+102.5%",
+    "in_s2_since": "2026-11-09",
+    "thewrap_url": "https://thewrap.in/india-data/company/HEGAM",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 50.16
+  },
+  {
+    "ticker": "PERVASIVE",
+    "mcap_cr": 2997.0,
+    "stage": "S2",
+    "rs": 100.0,
+    "ret_1y": null,
+    "sales_g": "+111.3%",
+    "profit_g": "turned to profit",
+    "in_s2_since": "2026-12-14",
+    "thewrap_url": "https://thewrap.in/india-data/company/517172",
+    "bse_code": "517172",
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 50.0
+  },
+  {
+    "ticker": "APLLTD",
+    "mcap_cr": 23116.0,
+    "stage": "S2",
+    "rs": 97.0,
+    "ret_1y": 37.2,
+    "sales_g": "+19.7%",
+    "profit_g": "+33.0%",
+    "in_s2_since": "2026-11-09",
+    "thewrap_url": "https://thewrap.in/india-data/company/APLLTD",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 49.88
+  },
+  {
+    "ticker": "AEROFLEX",
+    "mcap_cr": 7028.0,
+    "stage": "S2",
+    "rs": 81.0,
+    "ret_1y": 158.2,
+    "sales_g": "+55.0%",
+    "profit_g": "+87.0%",
+    "in_s2_since": "2026-12-24",
+    "thewrap_url": "https://thewrap.in/india-data/company/AEROFLEX",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 33,
+    "composite_score": 49.86
+  },
+  {
+    "ticker": "IDEAFORGE",
+    "mcap_cr": 4496.0,
+    "stage": "S2",
+    "rs": 94.0,
+    "ret_1y": 88.4,
+    "sales_g": "+263.5%",
+    "profit_g": "\u2014",
+    "in_s2_since": "2026-12-11",
+    "thewrap_url": "https://thewrap.in/india-data/company/IDEAFORGE",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 34,
+    "composite_score": 49.67
+  },
+  {
+    "ticker": "RUBICON",
+    "mcap_cr": 34740.0,
+    "stage": "S2",
+    "rs": 94.0,
+    "ret_1y": 209.9,
+    "sales_g": "no comparable year-ago figure",
+    "profit_g": "no comparable year-ago figure",
+    "in_s2_since": "2026-11-26",
+    "thewrap_url": "https://thewrap.in/india-data/company/RUBICON",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 49.59
+  },
+  {
+    "ticker": "STYLEBAAZA",
+    "mcap_cr": 4889.0,
+    "stage": "S2",
+    "rs": 99.0,
+    "ret_1y": 132.8,
+    "sales_g": "+13.8%",
+    "profit_g": "turned to loss",
+    "in_s2_since": "2026-11-16",
+    "thewrap_url": "https://thewrap.in/india-data/company/STYLEBAAZA",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 49.42
+  },
+  {
+    "ticker": "CARRARO",
+    "mcap_cr": 3637.0,
+    "stage": "S2",
+    "rs": 95.0,
+    "ret_1y": 16.9,
+    "sales_g": "+58.7%",
+    "profit_g": "+61.1%",
+    "in_s2_since": "2026-12-11",
+    "thewrap_url": "https://thewrap.in/india-data/company/CARRARO",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 49.35
+  },
+  {
+    "ticker": "STARHEALTH",
+    "mcap_cr": 37657.0,
+    "stage": "S2",
+    "rs": 90.0,
+    "ret_1y": 41.1,
+    "sales_g": "no comparable year-ago figure",
+    "profit_g": "no comparable year-ago figure",
+    "in_s2_since": "2026-12-07",
+    "thewrap_url": "https://thewrap.in/india-data/company/STARHEALTH",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders",
+      "New 52-week high today"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 49.29
+  },
+  {
+    "ticker": "SHETHJI",
+    "mcap_cr": 683.0,
+    "stage": "S2",
+    "rs": 99.0,
+    "ret_1y": 180.5,
+    "sales_g": "\u2014",
+    "profit_g": "\u2014",
+    "in_s2_since": "2026-11-17",
+    "thewrap_url": "https://thewrap.in/india-data/company/SHETHJI",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 49.24
+  },
+  {
+    "ticker": "GCSL",
+    "mcap_cr": 2123.0,
+    "stage": "S2",
+    "rs": 95.0,
+    "ret_1y": 139.5,
+    "sales_g": "-16.3%",
+    "profit_g": "turned to profit",
+    "in_s2_since": "\u2014",
+    "thewrap_url": "https://thewrap.in/india-data/company/GCSL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 49.16
+  },
+  {
+    "ticker": "SASKEN",
+    "mcap_cr": 3296.0,
+    "stage": "S2",
+    "rs": 93.0,
+    "ret_1y": 44.2,
+    "sales_g": "+51.5%",
+    "profit_g": "+114.2%",
+    "in_s2_since": "2026-11-30",
+    "thewrap_url": "https://thewrap.in/india-data/company/SASKEN",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 49.14
+  },
+  {
+    "ticker": "TAURIAN",
+    "mcap_cr": 668.0,
+    "stage": "S2",
+    "rs": 96.0,
+    "ret_1y": 222.5,
+    "sales_g": "\u2014",
+    "profit_g": "\u2014",
+    "in_s2_since": "\u2014",
+    "thewrap_url": "https://thewrap.in/india-data/company/TAURIAN",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 49.0
+  },
+  {
+    "ticker": "KSHINTL",
+    "mcap_cr": 7930.0,
+    "stage": "S2",
+    "rs": 91.0,
+    "ret_1y": 247.3,
+    "sales_g": "\u2014",
+    "profit_g": "\u2014",
+    "in_s2_since": "2026-12-21",
+    "thewrap_url": "https://thewrap.in/india-data/company/KSHINTL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 48.98
+  },
+  {
+    "ticker": "NITINSPIN",
+    "mcap_cr": 4140.0,
+    "stage": "S2",
+    "rs": 91.0,
+    "ret_1y": 130.7,
+    "sales_g": "+8.9%",
+    "profit_g": "+59.2%",
+    "in_s2_since": "\u2014",
+    "thewrap_url": "https://thewrap.in/india-data/company/NITINSPIN",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 48.66
+  },
+  {
+    "ticker": "KMCSHIL",
+    "mcap_cr": 2869.0,
+    "stage": "S2",
+    "rs": 87.0,
+    "ret_1y": 127.9,
+    "sales_g": "+32.3%",
+    "profit_g": "+101.1%",
+    "in_s2_since": "2026-11-17",
+    "thewrap_url": "https://thewrap.in/india-data/company/KMCSHIL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 48.63
+  },
+  {
+    "ticker": "AERPACE",
+    "mcap_cr": 1120.0,
+    "stage": "S2",
+    "rs": 99.0,
+    "ret_1y": 180.1,
+    "sales_g": "+33.4%",
+    "profit_g": "\u2014",
+    "in_s2_since": "2026-11-09",
+    "thewrap_url": "https://thewrap.in/india-data/company/534733",
+    "bse_code": "534733",
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 48.21
+  },
+  {
+    "ticker": "MOTILALOFS",
+    "mcap_cr": 77748.0,
+    "stage": "S2",
+    "rs": 93.0,
+    "ret_1y": 44.3,
+    "sales_g": "+44.4%",
+    "profit_g": "+33.3%",
+    "in_s2_since": "2026-11-05",
+    "thewrap_url": "https://thewrap.in/india-data/company/MOTILALOFS",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 48.14
+  },
+  {
+    "ticker": "IGIL",
+    "mcap_cr": 20098.0,
+    "stage": "S2",
+    "rs": 95.0,
+    "ret_1y": 41.4,
+    "sales_g": "+24.1%",
+    "profit_g": "+30.3%",
+    "in_s2_since": "2026-11-09",
+    "thewrap_url": "https://thewrap.in/india-data/company/IGIL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 47.81
+  },
+  {
+    "ticker": "COFORGE",
+    "mcap_cr": 96569.0,
+    "stage": "S2",
+    "rs": 88.0,
+    "ret_1y": 25.4,
+    "sales_g": "+41.2%",
+    "profit_g": "+68.3%",
+    "in_s2_since": "\u2014",
+    "thewrap_url": "https://thewrap.in/india-data/company/COFORGE",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 33,
+    "composite_score": 47.63
+  },
+  {
+    "ticker": "NEULANDLAB",
+    "mcap_cr": 30375.0,
+    "stage": "S2",
+    "rs": 87.0,
+    "ret_1y": 56.9,
+    "sales_g": "+50.5%",
+    "profit_g": "+88.4%",
+    "in_s2_since": "2026-12-14",
+    "thewrap_url": "https://thewrap.in/india-data/company/NEULANDLAB",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 31,
+    "composite_score": 47.35
+  },
+  {
+    "ticker": "SBCL",
+    "mcap_cr": 6660.0,
+    "stage": "S2",
+    "rs": 86.0,
+    "ret_1y": 167.2,
+    "sales_g": "+27.8%",
+    "profit_g": "+33.4%",
+    "in_s2_since": "2026-12-01",
+    "thewrap_url": "https://thewrap.in/india-data/company/SBCL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 47.08
+  },
+  {
+    "ticker": "TRISHAKT",
+    "mcap_cr": 572.0,
+    "stage": "S2",
+    "rs": 94.0,
+    "ret_1y": 127.8,
+    "sales_g": "+227.8%",
+    "profit_g": "+283.2%",
+    "in_s2_since": "\u2014",
+    "thewrap_url": "https://thewrap.in/india-data/company/531279",
+    "bse_code": "531279",
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 47.02
+  },
+  {
+    "ticker": "DYNAMATECH",
+    "mcap_cr": 10023.0,
+    "stage": "S2",
+    "rs": 91.0,
+    "ret_1y": 52.6,
+    "sales_g": "+18.9%",
+    "profit_g": "+82.7%",
+    "in_s2_since": "2026-11-30",
+    "thewrap_url": "https://thewrap.in/india-data/company/DYNAMATECH",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 46.91
+  },
+  {
+    "ticker": "BEEZAASAN",
+    "mcap_cr": 1607.0,
+    "stage": "S2",
+    "rs": 99.0,
+    "ret_1y": 375.4,
+    "sales_g": "+11.3%",
+    "profit_g": "-37.4%",
+    "in_s2_since": "2026-12-04",
+    "thewrap_url": "https://thewrap.in/india-data/company/544369",
+    "bse_code": "544369",
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 46.8
+  },
+  {
+    "ticker": "PURPLEWAVE",
+    "mcap_cr": 675.0,
+    "stage": "S2",
+    "rs": 99.0,
+    "ret_1y": 505.9,
+    "sales_g": "\u2014",
+    "profit_g": "\u2014",
+    "in_s2_since": "2026-12-14",
+    "thewrap_url": "https://thewrap.in/india-data/company/544627",
+    "bse_code": "544627",
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 46.8
+  },
+  {
+    "ticker": "DHANBANK",
+    "mcap_cr": 1585.0,
+    "stage": "S2",
+    "rs": 92.0,
+    "ret_1y": 61.2,
+    "sales_g": "+23.3%",
+    "profit_g": "+67.2%",
+    "in_s2_since": "2026-11-12",
+    "thewrap_url": "https://thewrap.in/india-data/company/DHANBANK",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 46.8
+  },
+  {
+    "ticker": "MODIS",
+    "mcap_cr": 929.0,
+    "stage": "S2",
+    "rs": 93.0,
+    "ret_1y": 38.8,
+    "sales_g": "+81.9%",
+    "profit_g": "+93.2%",
+    "in_s2_since": "2026-12-18",
+    "thewrap_url": "https://thewrap.in/india-data/company/MODIS",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 46.7
+  },
+  {
+    "ticker": "KOVAI",
+    "mcap_cr": 8090.0,
+    "stage": "S2",
+    "rs": 93.0,
+    "ret_1y": 27.3,
+    "sales_g": "+16.7%",
+    "profit_g": "+20.1%",
+    "in_s2_since": "2026-12-07",
+    "thewrap_url": "https://thewrap.in/india-data/company/KOVAI",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 31,
+    "composite_score": 46.68
+  },
+  {
+    "ticker": "MMFL",
+    "mcap_cr": 3340.0,
+    "stage": "S2",
+    "rs": 90.0,
+    "ret_1y": 89.1,
+    "sales_g": "+20.1%",
+    "profit_g": "+103.4%",
+    "in_s2_since": "2026-12-01",
+    "thewrap_url": "https://thewrap.in/india-data/company/MMFL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 46.63
+  },
+  {
+    "ticker": "SWARAJ",
+    "mcap_cr": 1091.0,
+    "stage": "S2",
+    "rs": 91.0,
+    "ret_1y": 66.6,
+    "sales_g": "+68.9%",
+    "profit_g": "+67.6%",
+    "in_s2_since": "2026-11-26",
+    "thewrap_url": "https://thewrap.in/india-data/company/SWARAJ",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 46.53
+  },
+  {
+    "ticker": "GREAVESCOT",
+    "mcap_cr": 8646.0,
+    "stage": "S2",
+    "rs": 99.0,
+    "ret_1y": 94.8,
+    "sales_g": "no comparable year-ago figure",
+    "profit_g": "no comparable year-ago figure",
+    "in_s2_since": "2026-11-17",
+    "thewrap_url": "https://thewrap.in/india-data/company/GREAVESCOT",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 46.38
+  },
+  {
+    "ticker": "EIMCOELECO",
+    "mcap_cr": 1676.0,
+    "stage": "S2",
+    "rs": 95.0,
+    "ret_1y": 91.9,
+    "sales_g": "+25.3%",
+    "profit_g": "+2.9%",
+    "in_s2_since": "\u2014",
+    "thewrap_url": "https://thewrap.in/india-data/company/EIMCOELECO",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 46.35
+  },
+  {
+    "ticker": "PRIVISCL",
+    "mcap_cr": 16080.0,
+    "stage": "S2",
+    "rs": 93.0,
+    "ret_1y": 22.5,
+    "sales_g": "+17.5%",
+    "profit_g": "+43.3%",
+    "in_s2_since": "2026-12-02",
+    "thewrap_url": "https://thewrap.in/india-data/company/PRIVISCL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 31,
+    "composite_score": 46.3
+  },
+  {
+    "ticker": "GLAND",
+    "mcap_cr": 55478.0,
+    "stage": "S2",
+    "rs": 87.0,
+    "ret_1y": 103.8,
+    "sales_g": "+21.9%",
+    "profit_g": "+56.4%",
+    "in_s2_since": "2026-12-21",
+    "thewrap_url": "https://thewrap.in/india-data/company/GLAND",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 46.2
+  },
+  {
+    "ticker": "UNITEDPOLY",
+    "mcap_cr": 1322.0,
+    "stage": "S2",
+    "rs": 94.0,
+    "ret_1y": 117.4,
+    "sales_g": "+12.7%",
+    "profit_g": "+44.2%",
+    "in_s2_since": "2026-12-21",
+    "thewrap_url": "https://thewrap.in/india-data/company/UNITEDPOLY",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 46.19
+  },
+  {
+    "ticker": "MANCREDIT",
+    "mcap_cr": 578.0,
+    "stage": "S2",
+    "rs": 91.0,
+    "ret_1y": 60.8,
+    "sales_g": "+47.3%",
+    "profit_g": "+57.7%",
+    "in_s2_since": "2026-11-05",
+    "thewrap_url": "https://thewrap.in/india-data/company/MANCREDIT",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 46.06
+  },
+  {
+    "ticker": "ANGELONE",
+    "mcap_cr": 34336.0,
+    "stage": "S2",
+    "rs": 93.0,
+    "ret_1y": 48.8,
+    "sales_g": "+21.3%",
+    "profit_g": "+47.7%",
+    "in_s2_since": "2026-12-11",
+    "thewrap_url": "https://thewrap.in/india-data/company/ANGELONE",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 46.0
+  },
+  {
+    "ticker": "KAPSTON",
+    "mcap_cr": 1850.0,
+    "stage": "S2",
+    "rs": 86.0,
+    "ret_1y": 206.9,
+    "sales_g": "+13.9%",
+    "profit_g": "+33.3%",
+    "in_s2_since": "2026-12-10",
+    "thewrap_url": "https://thewrap.in/india-data/company/KAPSTON",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 45.75
+  },
+  {
+    "ticker": "AARTIPHARM",
+    "mcap_cr": 11023.0,
+    "stage": "S2",
+    "rs": 97.0,
+    "ret_1y": 60.0,
+    "sales_g": "+13.4%",
+    "profit_g": "+5.7%",
+    "in_s2_since": "2026-11-23",
+    "thewrap_url": "https://thewrap.in/india-data/company/AARTIPHARM",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 45.7
+  },
+  {
+    "ticker": "ZIMLAB",
+    "mcap_cr": 927.0,
+    "stage": "S2",
+    "rs": 96.0,
+    "ret_1y": 145.4,
+    "sales_g": "+13.1%",
+    "profit_g": "-68.5%",
+    "in_s2_since": "2026-12-17",
+    "thewrap_url": "https://thewrap.in/india-data/company/ZIMLAB",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 34,
+    "composite_score": 45.63
+  },
+  {
+    "ticker": "DATAPATTNS",
+    "mcap_cr": 29255.0,
+    "stage": "S2",
+    "rs": 94.0,
+    "ret_1y": 95.5,
+    "sales_g": "-16.6%",
+    "profit_g": "+3.1%",
+    "in_s2_since": "2026-12-11",
+    "thewrap_url": "https://thewrap.in/india-data/company/DATAPATTNS",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 35,
+    "composite_score": 45.54
+  },
+  {
+    "ticker": "AVTNPL",
+    "mcap_cr": 1604.0,
+    "stage": "S2",
+    "rs": 89.0,
+    "ret_1y": 58.3,
+    "sales_g": "+41.2%",
+    "profit_g": "+65.2%",
+    "in_s2_since": "2026-12-04",
+    "thewrap_url": "https://thewrap.in/india-data/company/AVTNPL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 45.46
+  },
+  {
+    "ticker": "DBOL",
+    "mcap_cr": 1050.0,
+    "stage": "S2",
+    "rs": 93.0,
+    "ret_1y": 109.9,
+    "sales_g": "not given: some quarters' sales include excise duty",
+    "profit_g": "turned to profit",
+    "in_s2_since": "2026-11-27",
+    "thewrap_url": "https://thewrap.in/india-data/company/DBOL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 45.39
+  },
+  {
+    "ticker": "PTCIL",
+    "mcap_cr": 40355.0,
+    "stage": "S2",
+    "rs": 85.0,
+    "ret_1y": 39.2,
+    "sales_g": "+94.1%",
+    "profit_g": "+126.6%",
+    "in_s2_since": "2026-12-18",
+    "thewrap_url": "https://thewrap.in/india-data/company/PTCIL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 33,
+    "composite_score": 45.14
+  },
+  {
+    "ticker": "GOKEX",
+    "mcap_cr": 6847.0,
+    "stage": "S2",
+    "rs": 96.0,
+    "ret_1y": 19.1,
+    "sales_g": "+9.4%",
+    "profit_g": "-10.9%",
+    "in_s2_since": "2026-12-21",
+    "thewrap_url": "https://thewrap.in/india-data/company/GOKEX",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 36,
+    "composite_score": 45.13
+  },
+  {
+    "ticker": "POONAWALLA",
+    "mcap_cr": 46864.0,
+    "stage": "S2",
+    "rs": 90.0,
+    "ret_1y": 13.4,
+    "sales_g": "+75.1%",
+    "profit_g": "+399.2%",
+    "in_s2_since": "2026-12-10",
+    "thewrap_url": "https://thewrap.in/india-data/company/POONAWALLA",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 45.07
+  },
+  {
+    "ticker": "WELSPUNLIV",
+    "mcap_cr": 25215.0,
+    "stage": "S2",
+    "rs": 91.0,
+    "ret_1y": 97.7,
+    "sales_g": "+5.0%",
+    "profit_g": "+22.8%",
+    "in_s2_since": "2026-11-17",
+    "thewrap_url": "https://thewrap.in/india-data/company/WELSPUNLIV",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 45.02
+  },
+  {
+    "ticker": "SUDEEPPHRM",
+    "mcap_cr": 16836.0,
+    "stage": "S2",
+    "rs": 95.0,
+    "ret_1y": 137.1,
+    "sales_g": "no comparable year-ago figure",
+    "profit_g": "no comparable year-ago figure",
+    "in_s2_since": "2026-12-04",
+    "thewrap_url": "https://thewrap.in/india-data/company/SUDEEPPHRM",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 44.97
+  },
+  {
+    "ticker": "SHREEJISPG",
+    "mcap_cr": 15287.0,
+    "stage": "S2",
+    "rs": 93.0,
+    "ret_1y": 166.2,
+    "sales_g": "no comparable year-ago figure",
+    "profit_g": "no comparable year-ago figure",
+    "in_s2_since": "2026-12-18",
+    "thewrap_url": "https://thewrap.in/india-data/company/SHREEJISPG",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 44.9
+  },
+  {
+    "ticker": "DIFFNKG",
+    "mcap_cr": 1849.0,
+    "stage": "S2",
+    "rs": 91.0,
+    "ret_1y": 48.8,
+    "sales_g": "+38.3%",
+    "profit_g": "+35.1%",
+    "in_s2_since": "2026-12-14",
+    "thewrap_url": "https://thewrap.in/india-data/company/DIFFNKG",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 44.1
+  },
+  {
+    "ticker": "NYKAA",
+    "mcap_cr": 107626.0,
+    "stage": "S2",
+    "rs": 87.0,
+    "ret_1y": 45.7,
+    "sales_g": "+28.1%",
+    "profit_g": "+209.7%",
+    "in_s2_since": "2026-12-18",
+    "thewrap_url": "https://thewrap.in/india-data/company/NYKAA",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 31,
+    "composite_score": 43.96
+  },
+  {
+    "ticker": "GLENMARK",
+    "mcap_cr": 92931.0,
+    "stage": "S2",
+    "rs": 97.0,
+    "ret_1y": 63.0,
+    "sales_g": "-0.7%",
+    "profit_g": "+13.9%",
+    "in_s2_since": "2026-11-16",
+    "thewrap_url": "https://thewrap.in/india-data/company/GLENMARK",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 43.94
+  },
+  {
+    "ticker": "GMMPFAUDLR",
+    "mcap_cr": 7231.0,
+    "stage": "S2",
+    "rs": 96.0,
+    "ret_1y": 50.9,
+    "sales_g": "+15.5%",
+    "profit_g": "-1.1%",
+    "in_s2_since": "2026-12-07",
+    "thewrap_url": "https://thewrap.in/india-data/company/GMMPFAUDLR",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 43.77
+  },
+  {
+    "ticker": "SHARDAMOTR",
+    "mcap_cr": 6447.0,
+    "stage": "S2",
+    "rs": 94.0,
+    "ret_1y": 18.0,
+    "sales_g": "+36.6%",
+    "profit_g": "+6.8%",
+    "in_s2_since": "2026-12-21",
+    "thewrap_url": "https://thewrap.in/india-data/company/SHARDAMOTR",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 43.74
+  },
+  {
+    "ticker": "MARINE",
+    "mcap_cr": 6080.0,
+    "stage": "S2",
+    "rs": 80.0,
+    "ret_1y": 105.7,
+    "sales_g": "+38.1%",
+    "profit_g": "+71.4%",
+    "in_s2_since": "2026-12-24",
+    "thewrap_url": "https://thewrap.in/india-data/company/MARINE",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 32,
+    "composite_score": 43.66
+  },
+  {
+    "ticker": "SOLARA",
+    "mcap_cr": 3658.0,
+    "stage": "S2",
+    "rs": 91.0,
+    "ret_1y": 36.3,
+    "sales_g": "+27.3%",
+    "profit_g": "+476.3%",
+    "in_s2_since": "2026-12-21",
+    "thewrap_url": "https://thewrap.in/india-data/company/SOLARA",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 43.6
+  },
+  {
+    "ticker": "XPROINDIA",
+    "mcap_cr": 3193.0,
+    "stage": "S2",
+    "rs": 93.0,
+    "ret_1y": 36.4,
+    "sales_g": "+12.2%",
+    "profit_g": "+160.5%",
+    "in_s2_since": "2026-12-21",
+    "thewrap_url": "https://thewrap.in/india-data/company/XPROINDIA",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 43.51
+  },
+  {
+    "ticker": "SHUKRAMED",
+    "mcap_cr": 4521.0,
+    "stage": "S2",
+    "rs": 99.0,
+    "ret_1y": 83.7,
+    "sales_g": "\u2014",
+    "profit_g": "\u2014",
+    "in_s2_since": "\u2014",
+    "thewrap_url": "https://thewrap.in/india-data/company/SHUKRAMED",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 43.5
+  },
+  {
+    "ticker": "HMVL",
+    "mcap_cr": 756.0,
+    "stage": "S2",
+    "rs": 94.0,
+    "ret_1y": 46.3,
+    "sales_g": "+5.5%",
+    "profit_g": "+57.2%",
+    "in_s2_since": "2026-11-23",
+    "thewrap_url": "https://thewrap.in/india-data/company/HMVL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 43.5
+  },
+  {
+    "ticker": "JAYKAY",
+    "mcap_cr": 2737.0,
+    "stage": "S2",
+    "rs": 90.0,
+    "ret_1y": 18.7,
+    "sales_g": "+91.1%",
+    "profit_g": "+612.8%",
+    "in_s2_since": "2026-12-16",
+    "thewrap_url": "https://thewrap.in/india-data/company/JAYKAY",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 43.5
+  },
+  {
+    "ticker": "BLSE",
+    "mcap_cr": 3310.0,
+    "stage": "S2",
+    "rs": 92.0,
+    "ret_1y": 69.8,
+    "sales_g": "+51.3%",
+    "profit_g": "+7.4%",
+    "in_s2_since": "2026-12-21",
+    "thewrap_url": "https://thewrap.in/india-data/company/BLSE",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 43.48
+  },
+  {
+    "ticker": "PPLPHARMA",
+    "mcap_cr": 36107.0,
+    "stage": "S2",
+    "rs": 95.0,
+    "ret_1y": 53.0,
+    "sales_g": "+9.4%",
+    "profit_g": "loss widened",
+    "in_s2_since": "2026-11-23",
+    "thewrap_url": "https://thewrap.in/india-data/company/PPLPHARMA",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 32,
+    "composite_score": 43.44
+  },
+  {
+    "ticker": "CPPLUS",
+    "mcap_cr": 51979.0,
+    "stage": "S2",
+    "rs": 90.0,
+    "ret_1y": 186.9,
+    "sales_g": "no comparable year-ago figure",
+    "profit_g": "no comparable year-ago figure",
+    "in_s2_since": "2026-12-23",
+    "thewrap_url": "https://thewrap.in/india-data/company/CPPLUS",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 42.95
+  },
+  {
+    "ticker": "ASAHIINDIA",
+    "mcap_cr": 29138.0,
+    "stage": "S2",
+    "rs": 90.0,
+    "ret_1y": 17.9,
+    "sales_g": "+19.7%",
+    "profit_g": "+76.6%",
+    "in_s2_since": "2026-11-09",
+    "thewrap_url": "https://thewrap.in/india-data/company/ASAHIINDIA",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 42.93
+  },
+  {
+    "ticker": "RKFORGE",
+    "mcap_cr": 16003.0,
+    "stage": "S2",
+    "rs": 94.0,
+    "ret_1y": 70.0,
+    "sales_g": "+25.2%",
+    "profit_g": "-16.2%",
+    "in_s2_since": "2026-11-16",
+    "thewrap_url": "https://thewrap.in/india-data/company/RKFORGE",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 42.9
+  },
+  {
+    "ticker": "AGARWALEYE",
+    "mcap_cr": 18391.0,
+    "stage": "S2",
+    "rs": 90.0,
+    "ret_1y": 14.6,
+    "sales_g": "+25.9%",
+    "profit_g": "+51.3%",
+    "in_s2_since": "2026-11-30",
+    "thewrap_url": "https://thewrap.in/india-data/company/AGARWALEYE",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 42.67
+  },
+  {
+    "ticker": "MGEL",
+    "mcap_cr": 673.0,
+    "stage": "S2",
+    "rs": 95.0,
+    "ret_1y": 38.5,
+    "sales_g": "+44.2%",
+    "profit_g": "+8.2%",
+    "in_s2_since": "\u2014",
+    "thewrap_url": "https://thewrap.in/india-data/company/MGEL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 42.58
+  },
+  {
+    "ticker": "MODINSU",
+    "mcap_cr": 2918.0,
+    "stage": "S2",
+    "rs": 95.0,
+    "ret_1y": 231.4,
+    "sales_g": "no comparable year-ago figure",
+    "profit_g": "no comparable year-ago figure",
+    "in_s2_since": "2026-11-30",
+    "thewrap_url": "https://thewrap.in/india-data/company/515008",
+    "bse_code": "515008",
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 42.51
+  },
+  {
+    "ticker": "PHOENIXLTD",
+    "mcap_cr": 82155.0,
+    "stage": "S2",
+    "rs": 91.0,
+    "ret_1y": 23.9,
+    "sales_g": "+12.9%",
+    "profit_g": "+20.7%",
+    "in_s2_since": "2026-11-09",
+    "thewrap_url": "https://thewrap.in/india-data/company/PHOENIXLTD",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 32,
+    "composite_score": 42.31
+  },
+  {
+    "ticker": "BHATIA",
+    "mcap_cr": 612.0,
+    "stage": "S2",
+    "rs": 93.0,
+    "ret_1y": 83.2,
+    "sales_g": "+55.2%",
+    "profit_g": "+72.0%",
+    "in_s2_since": "2026-12-02",
+    "thewrap_url": "https://thewrap.in/india-data/company/540956",
+    "bse_code": "540956",
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 42.26
+  },
+  {
+    "ticker": "FREDUN",
+    "mcap_cr": 2817.0,
+    "stage": "S2",
+    "rs": 90.0,
+    "ret_1y": 203.1,
+    "sales_g": "no comparable year-ago figure",
+    "profit_g": "no comparable year-ago figure",
+    "in_s2_since": "\u2014",
+    "thewrap_url": "https://thewrap.in/india-data/company/FREDUN",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 42.25
+  },
+  {
+    "ticker": "PANORAMA",
+    "mcap_cr": 1738.0,
+    "stage": "S2",
+    "rs": 93.0,
+    "ret_1y": 70.0,
+    "sales_g": "+46.5%",
+    "profit_g": "-18.6%",
+    "in_s2_since": "2026-12-14",
+    "thewrap_url": "https://thewrap.in/india-data/company/PANORAMA",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 42.2
+  },
+  {
+    "ticker": "VSSL",
+    "mcap_cr": 4107.0,
+    "stage": "S2",
+    "rs": 91.0,
+    "ret_1y": 48.9,
+    "sales_g": "+14.7%",
+    "profit_g": "+68.6%",
+    "in_s2_since": "2026-12-15",
+    "thewrap_url": "https://thewrap.in/india-data/company/VSSL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 42.11
+  },
+  {
+    "ticker": "ARIS",
+    "mcap_cr": 1709.0,
+    "stage": "S2",
+    "rs": 98.0,
+    "ret_1y": 51.3,
+    "sales_g": "no comparable year-ago figure",
+    "profit_g": "no comparable year-ago figure",
+    "in_s2_since": "2026-11-16",
+    "thewrap_url": "https://thewrap.in/india-data/company/ARIS",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 31,
+    "composite_score": 42.1
+  },
+  {
+    "ticker": "KOPRAN",
+    "mcap_cr": 1343.0,
+    "stage": "S2",
+    "rs": 86.0,
+    "ret_1y": 85.9,
+    "sales_g": "+34.1%",
+    "profit_g": "+123.3%",
+    "in_s2_since": "2026-12-02",
+    "thewrap_url": "https://thewrap.in/india-data/company/KOPRAN",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 42.07
+  },
+  {
+    "ticker": "LGHL",
+    "mcap_cr": 1502.0,
+    "stage": "S2",
+    "rs": 97.0,
+    "ret_1y": 7.8,
+    "sales_g": "+34.0%",
+    "profit_g": "turned to loss",
+    "in_s2_since": "2026-12-07",
+    "thewrap_url": "https://thewrap.in/india-data/company/LGHL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 42.02
+  },
+  {
+    "ticker": "KABRAEXTRU",
+    "mcap_cr": 2706.0,
+    "stage": "S2",
+    "rs": 86.0,
+    "ret_1y": 248.6,
+    "sales_g": "+19.7%",
+    "profit_g": "-60.8%",
+    "in_s2_since": "2026-12-24",
+    "thewrap_url": "https://thewrap.in/india-data/company/KABRAEXTRU",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 41.59
+  },
+  {
+    "ticker": "TPLPLASTEH",
+    "mcap_cr": 653.0,
+    "stage": "S2",
+    "rs": 92.0,
+    "ret_1y": 26.1,
+    "sales_g": "+31.2%",
+    "profit_g": "+21.3%",
+    "in_s2_since": "2026-12-07",
+    "thewrap_url": "https://thewrap.in/india-data/company/TPLPLASTEH",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 41.49
+  },
+  {
+    "ticker": "SAHANA",
+    "mcap_cr": 1129.0,
+    "stage": "S2",
+    "rs": 91.0,
+    "ret_1y": 38.0,
+    "sales_g": "+86.8%",
+    "profit_g": "+30.9%",
+    "in_s2_since": "2026-12-24",
+    "thewrap_url": "https://thewrap.in/india-data/company/SAHANA",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 41.24
+  },
+  {
+    "ticker": "DPABHUSHAN",
+    "mcap_cr": 4581.0,
+    "stage": "S2",
+    "rs": 89.0,
+    "ret_1y": 34.2,
+    "sales_g": "+26.0%",
+    "profit_g": "+51.7%",
+    "in_s2_since": "2026-12-22",
+    "thewrap_url": "https://thewrap.in/india-data/company/DPABHUSHAN",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 41.04
+  },
+  {
+    "ticker": "ALICON",
+    "mcap_cr": 1701.0,
+    "stage": "S2",
+    "rs": 95.0,
+    "ret_1y": 24.8,
+    "sales_g": "+29.5%",
+    "profit_g": "+17.1%",
+    "in_s2_since": "2026-11-16",
+    "thewrap_url": "https://thewrap.in/india-data/company/ALICON",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 40.98
+  },
+  {
+    "ticker": "BOSCHLTD",
+    "mcap_cr": 171077.0,
+    "stage": "S2",
+    "rs": 93.0,
+    "ret_1y": 60.2,
+    "sales_g": "+26.3%",
+    "profit_g": "-1.3%",
+    "in_s2_since": "2026-12-23",
+    "thewrap_url": "https://thewrap.in/india-data/company/BOSCHLTD",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 40.92
+  },
+  {
+    "ticker": "CEMPRO",
+    "mcap_cr": 25557.0,
+    "stage": "S2",
+    "rs": 87.0,
+    "ret_1y": 70.5,
+    "sales_g": "+13.9%",
+    "profit_g": "+40.2%",
+    "in_s2_since": "2026-12-18",
+    "thewrap_url": "https://thewrap.in/india-data/company/CEMPRO",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 31,
+    "composite_score": 40.44
+  },
+  {
+    "ticker": "INDOMIM",
+    "mcap_cr": 77134.0,
+    "stage": "S2",
+    "rs": 97.0,
+    "ret_1y": null,
+    "sales_g": "\u2014",
+    "profit_g": "\u2014",
+    "in_s2_since": "2026-12-14",
+    "thewrap_url": "https://thewrap.in/india-data/company/INDOMIM",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 40.4
+  },
+  {
+    "ticker": "FLUOROCHEM",
+    "mcap_cr": 60958.0,
+    "stage": "S2",
+    "rs": 93.0,
+    "ret_1y": 52.6,
+    "sales_g": "+20.3%",
+    "profit_g": "-0.1%",
+    "in_s2_since": "2026-12-07",
+    "thewrap_url": "https://thewrap.in/india-data/company/FLUOROCHEM",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 40.31
+  },
+  {
+    "ticker": "ROTO",
+    "mcap_cr": 1481.0,
+    "stage": "S2",
+    "rs": 94.0,
+    "ret_1y": 11.6,
+    "sales_g": "+15.1%",
+    "profit_g": "+47.7%",
+    "in_s2_since": "2026-12-07",
+    "thewrap_url": "https://thewrap.in/india-data/company/ROTO",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 40.23
+  },
+  {
+    "ticker": "KDDL",
+    "mcap_cr": 5313.0,
+    "stage": "S2",
+    "rs": 84.0,
+    "ret_1y": 79.6,
+    "sales_g": "+33.0%",
+    "profit_g": "+20.5%",
+    "in_s2_since": "2026-11-17",
+    "thewrap_url": "https://thewrap.in/india-data/company/KDDL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 40.17
+  },
+  {
+    "ticker": "AARTIDRUGS",
+    "mcap_cr": 4924.0,
+    "stage": "S2",
+    "rs": 94.0,
+    "ret_1y": 27.8,
+    "sales_g": "+15.1%",
+    "profit_g": "+14.9%",
+    "in_s2_since": "2026-11-23",
+    "thewrap_url": "https://thewrap.in/india-data/company/AARTIDRUGS",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 40.02
+  },
+  {
+    "ticker": "METROPOLIS",
+    "mcap_cr": 13103.0,
+    "stage": "S2",
+    "rs": 89.0,
+    "ret_1y": 33.9,
+    "sales_g": "+19.8%",
+    "profit_g": "+41.8%",
+    "in_s2_since": "2026-12-01",
+    "thewrap_url": "https://thewrap.in/india-data/company/METROPOLIS",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 40.01
+  },
+  {
+    "ticker": "ANANDRATHI",
+    "mcap_cr": 41178.0,
+    "stage": "S2",
+    "rs": 87.0,
+    "ret_1y": 62.0,
+    "sales_g": "+20.7%",
+    "profit_g": "+32.4%",
+    "in_s2_since": "2026-12-17",
+    "thewrap_url": "https://thewrap.in/india-data/company/ANANDRATHI",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 39.86
+  },
+  {
+    "ticker": "URBANCO",
+    "mcap_cr": 34163.0,
+    "stage": "S2",
+    "rs": 94.0,
+    "ret_1y": 58.1,
+    "sales_g": "\u2014",
+    "profit_g": "\u2014",
+    "in_s2_since": "2026-12-11",
+    "thewrap_url": "https://thewrap.in/india-data/company/URBANCO",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 31,
+    "composite_score": 39.85
+  },
+  {
+    "ticker": "ASMTEC",
+    "mcap_cr": 10778.0,
+    "stage": "S2",
+    "rs": 89.0,
+    "ret_1y": 99.0,
+    "sales_g": "+39.5%",
+    "profit_g": "+25.6%",
+    "in_s2_since": "2026-12-17",
+    "thewrap_url": "https://thewrap.in/india-data/company/526433",
+    "bse_code": "526433",
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 39.72
+  },
+  {
+    "ticker": "MARICO",
+    "mcap_cr": 123518.0,
+    "stage": "S2",
+    "rs": 89.0,
+    "ret_1y": 29.3,
+    "sales_g": "+20.0%",
+    "profit_g": "+21.1%",
+    "in_s2_since": "2026-11-09",
+    "thewrap_url": "https://thewrap.in/india-data/company/MARICO",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 39.64
+  },
+  {
+    "ticker": "RACLGEAR",
+    "mcap_cr": 2012.0,
+    "stage": "S2",
+    "rs": 86.0,
+    "ret_1y": 59.4,
+    "sales_g": "+27.8%",
+    "profit_g": "+65.4%",
+    "in_s2_since": "2026-11-30",
+    "thewrap_url": "https://thewrap.in/india-data/company/RACLGEAR",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 39.45
+  },
+  {
+    "ticker": "SANATHAN",
+    "mcap_cr": 5266.0,
+    "stage": "S2",
+    "rs": 94.0,
+    "ret_1y": 44.0,
+    "sales_g": "+77.3%",
+    "profit_g": "-26.4%",
+    "in_s2_since": "2026-12-07",
+    "thewrap_url": "https://thewrap.in/india-data/company/SANATHAN",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 39.32
+  },
+  {
+    "ticker": "HAL",
+    "mcap_cr": 379730.0,
+    "stage": "S2",
+    "rs": 91.0,
+    "ret_1y": 28.4,
+    "sales_g": "+8.3%",
+    "profit_g": "+13.2%",
+    "in_s2_since": "2026-12-07",
+    "thewrap_url": "https://thewrap.in/india-data/company/HAL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 32,
+    "composite_score": 39.17
+  },
+  {
+    "ticker": "CORONA",
+    "mcap_cr": 15981.0,
+    "stage": "S2",
+    "rs": 93.0,
+    "ret_1y": 93.9,
+    "sales_g": "no comparable year-ago figure",
+    "profit_g": "no comparable year-ago figure",
+    "in_s2_since": "2026-12-14",
+    "thewrap_url": "https://thewrap.in/india-data/company/CORONA",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 39.11
+  },
+  {
+    "ticker": "ACE",
+    "mcap_cr": 15757.0,
+    "stage": "S2",
+    "rs": 90.0,
+    "ret_1y": 37.7,
+    "sales_g": "+10.0%",
+    "profit_g": "+22.3%",
+    "in_s2_since": "2026-12-07",
+    "thewrap_url": "https://thewrap.in/india-data/company/ACE",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 39.02
+  },
+  {
+    "ticker": "INDGN",
+    "mcap_cr": 17016.0,
+    "stage": "S2",
+    "rs": 91.0,
+    "ret_1y": 34.9,
+    "sales_g": "+35.8%",
+    "profit_g": "-7.8%",
+    "in_s2_since": "2026-11-12",
+    "thewrap_url": "https://thewrap.in/india-data/company/INDGN",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 38.99
+  },
+  {
+    "ticker": "THELEELA",
+    "mcap_cr": 24903.0,
+    "stage": "S2",
+    "rs": 94.0,
+    "ret_1y": 77.2,
+    "sales_g": "\u2014",
+    "profit_g": "\u2014",
+    "in_s2_since": "\u2014",
+    "thewrap_url": "https://thewrap.in/india-data/company/THELEELA",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 38.98
+  },
+  {
+    "ticker": "SHRIAHIMSA",
+    "mcap_cr": 1157.0,
+    "stage": "S2",
+    "rs": 90.0,
+    "ret_1y": 99.1,
+    "sales_g": "+23.6%",
+    "profit_g": "+13.8%",
+    "in_s2_since": "2026-12-11",
+    "thewrap_url": "https://thewrap.in/india-data/company/SHRIAHIMSA",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 38.93
+  },
+  {
+    "ticker": "CYIENTDLM",
+    "mcap_cr": 7392.0,
+    "stage": "S2",
+    "rs": 89.0,
+    "ret_1y": 118.7,
+    "sales_g": "-1.5%",
+    "profit_g": "+2.9%",
+    "in_s2_since": "2026-12-22",
+    "thewrap_url": "https://thewrap.in/india-data/company/CYIENTDLM",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 38.8
+  },
+  {
+    "ticker": "NRBBEARING",
+    "mcap_cr": 4972.0,
+    "stage": "S2",
+    "rs": 84.0,
+    "ret_1y": 81.1,
+    "sales_g": "+17.1%",
+    "profit_g": "+54.7%",
+    "in_s2_since": "2026-12-14",
+    "thewrap_url": "https://thewrap.in/india-data/company/NRBBEARING",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 38.79
+  },
+  {
+    "ticker": "ANTHEM",
+    "mcap_cr": 60196.0,
+    "stage": "S2",
+    "rs": 92.0,
+    "ret_1y": 59.9,
+    "sales_g": "no comparable year-ago figure",
+    "profit_g": "no comparable year-ago figure",
+    "in_s2_since": "2026-11-23",
+    "thewrap_url": "https://thewrap.in/india-data/company/ANTHEM",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 32,
+    "composite_score": 38.39
+  },
+  {
+    "ticker": "SPORTKING",
+    "mcap_cr": 3011.0,
+    "stage": "S2",
+    "rs": 81.0,
+    "ret_1y": 151.6,
+    "sales_g": "+12.9%",
+    "profit_g": "+98.3%",
+    "in_s2_since": "2026-12-14",
+    "thewrap_url": "https://thewrap.in/india-data/company/SPORTKING",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 38.33
+  },
+  {
+    "ticker": "MANKIND",
+    "mcap_cr": 116066.0,
+    "stage": "S2",
+    "rs": 90.0,
+    "ret_1y": 28.1,
+    "sales_g": "+13.3%",
+    "profit_g": "+28.4%",
+    "in_s2_since": "2026-11-23",
+    "thewrap_url": "https://thewrap.in/india-data/company/MANKIND",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 38.25
+  },
+  {
+    "ticker": "VIJAYA",
+    "mcap_cr": 16563.0,
+    "stage": "S2",
+    "rs": 86.0,
+    "ret_1y": 56.1,
+    "sales_g": "+24.5%",
+    "profit_g": "+34.5%",
+    "in_s2_since": "2026-12-22",
+    "thewrap_url": "https://thewrap.in/india-data/company/VIJAYA",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 38.19
+  },
+  {
+    "ticker": "SAMBHV",
+    "mcap_cr": 5402.0,
+    "stage": "S2",
+    "rs": 93.0,
+    "ret_1y": 82.3,
+    "sales_g": "no comparable year-ago figure",
+    "profit_g": "no comparable year-ago figure",
+    "in_s2_since": "2026-12-07",
+    "thewrap_url": "https://thewrap.in/india-data/company/SAMBHV",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 38.18
+  },
+  {
+    "ticker": "BHEL",
+    "mcap_cr": 157250.0,
+    "stage": "S2",
+    "rs": 83.0,
+    "ret_1y": 62.3,
+    "sales_g": "+29.1%",
+    "profit_g": "+415.4%",
+    "in_s2_since": "2026-12-16",
+    "thewrap_url": "https://thewrap.in/india-data/company/BHEL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 38.08
+  },
+  {
+    "ticker": "KODYTECH",
+    "mcap_cr": 2651.0,
+    "stage": "S2",
+    "rs": 93.0,
+    "ret_1y": 103.8,
+    "sales_g": "\u2014",
+    "profit_g": "\u2014",
+    "in_s2_since": "2026-11-16",
+    "thewrap_url": "https://thewrap.in/india-data/company/KODYTECH",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 37.9
+  },
+  {
+    "ticker": "SPAL",
+    "mcap_cr": 2893.0,
+    "stage": "S2",
+    "rs": 94.0,
+    "ret_1y": 62.1,
+    "sales_g": "+0.7%",
+    "profit_g": "-2.7%",
+    "in_s2_since": "2026-12-21",
+    "thewrap_url": "https://thewrap.in/india-data/company/SPAL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 37.77
+  },
+  {
+    "ticker": "ABDL",
+    "mcap_cr": 23722.0,
+    "stage": "S2",
+    "rs": 94.0,
+    "ret_1y": 36.5,
+    "sales_g": "+8.6%",
+    "profit_g": "-11.2%",
+    "in_s2_since": "2026-11-12",
+    "thewrap_url": "https://thewrap.in/india-data/company/ABDL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 37.72
+  },
+  {
+    "ticker": "ARFIN",
+    "mcap_cr": 1968.0,
+    "stage": "S2",
+    "rs": 95.0,
+    "ret_1y": 69.7,
+    "sales_g": "no comparable year-ago figure",
+    "profit_g": "no comparable year-ago figure",
+    "in_s2_since": "2026-12-03",
+    "thewrap_url": "https://thewrap.in/india-data/company/ARFIN",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 37.58
+  },
+  {
+    "ticker": "PROV",
+    "mcap_cr": 729.0,
+    "stage": "S2",
+    "rs": 84.0,
+    "ret_1y": 59.6,
+    "sales_g": "+72.4%",
+    "profit_g": "+109.8%",
+    "in_s2_since": "2026-12-21",
+    "thewrap_url": "https://thewrap.in/india-data/company/PROV",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 37.57
+  },
+  {
+    "ticker": "APOLLOHOSP",
+    "mcap_cr": 135984.0,
+    "stage": "S2",
+    "rs": 87.0,
+    "ret_1y": 31.9,
+    "sales_g": "+19.2%",
+    "profit_g": "+34.1%",
+    "in_s2_since": "2026-12-03",
+    "thewrap_url": "https://thewrap.in/india-data/company/APOLLOHOSP",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 37.45
+  },
+  {
+    "ticker": "PNB",
+    "mcap_cr": 163763.0,
+    "stage": "S2",
+    "rs": 90.0,
+    "ret_1y": 17.8,
+    "sales_g": "+3.9%",
+    "profit_g": "+34.2%",
+    "in_s2_since": "2026-11-23",
+    "thewrap_url": "https://thewrap.in/india-data/company/PNB",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 37.42
+  },
+  {
+    "ticker": "ZYDUSLIFE",
+    "mcap_cr": 130693.0,
+    "stage": "S2",
+    "rs": 89.0,
+    "ret_1y": 42.8,
+    "sales_g": "+24.0%",
+    "profit_g": "+9.4%",
+    "in_s2_since": "2026-12-21",
+    "thewrap_url": "https://thewrap.in/india-data/company/ZYDUSLIFE",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 37.22
+  },
+  {
+    "ticker": "BEML",
+    "mcap_cr": 19852.0,
+    "stage": "S2",
+    "rs": 92.0,
+    "ret_1y": 27.6,
+    "sales_g": "+22.2%",
+    "profit_g": "-44.7%",
+    "in_s2_since": "2026-11-27",
+    "thewrap_url": "https://thewrap.in/india-data/company/BEML",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 33,
+    "composite_score": 37.11
+  },
+  {
+    "ticker": "GFLLIMITED",
+    "mcap_cr": 730.0,
+    "stage": "S2",
+    "rs": 91.0,
+    "ret_1y": 9.9,
+    "sales_g": "+12.9%",
+    "profit_g": "turned to profit",
+    "in_s2_since": "2026-12-07",
+    "thewrap_url": "https://thewrap.in/india-data/company/GFLLIMITED",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 36.99
+  },
+  {
+    "ticker": "TIMETECHNO",
+    "mcap_cr": 10084.0,
+    "stage": "S2",
+    "rs": 88.0,
+    "ret_1y": 10.2,
+    "sales_g": "+21.1%",
+    "profit_g": "+23.7%",
+    "in_s2_since": "2026-12-18",
+    "thewrap_url": "https://thewrap.in/india-data/company/TIMETECHNO",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 36.92
+  },
+  {
+    "ticker": "CYIENT",
+    "mcap_cr": 15443.0,
+    "stage": "S2",
+    "rs": 97.0,
+    "ret_1y": 31.4,
+    "sales_g": "+10.3%",
+    "profit_g": "-35.2%",
+    "in_s2_since": "2026-12-03",
+    "thewrap_url": "https://thewrap.in/india-data/company/CYIENT",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 36.91
+  },
+  {
+    "ticker": "ZELIO",
+    "mcap_cr": 2700.0,
+    "stage": "S2",
+    "rs": 94.0,
+    "ret_1y": 174.1,
+    "sales_g": "\u2014",
+    "profit_g": "\u2014",
+    "in_s2_since": "2026-11-13",
+    "thewrap_url": "https://thewrap.in/india-data/company/544563",
+    "bse_code": "544563",
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 36.73
+  },
+  {
+    "ticker": "PDSL",
+    "mcap_cr": 6275.0,
+    "stage": "S2",
+    "rs": 92.0,
+    "ret_1y": 20.8,
+    "sales_g": "+11.5%",
+    "profit_g": "+3.3%",
+    "in_s2_since": "2026-11-30",
+    "thewrap_url": "https://thewrap.in/india-data/company/PDSL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 36.56
+  },
+  {
+    "ticker": "TALBROAUTO",
+    "mcap_cr": 2656.0,
+    "stage": "S2",
+    "rs": 84.0,
+    "ret_1y": 51.9,
+    "sales_g": "+15.1%",
+    "profit_g": "+76.2%",
+    "in_s2_since": "2026-12-22",
+    "thewrap_url": "https://thewrap.in/india-data/company/TALBROAUTO",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 36.45
+  },
+  {
+    "ticker": "GESHIP",
+    "mcap_cr": 22213.0,
+    "stage": "S2",
+    "rs": 81.0,
+    "ret_1y": 40.2,
+    "sales_g": "+38.6%",
+    "profit_g": "+117.1%",
+    "in_s2_since": "2026-12-21",
+    "thewrap_url": "https://thewrap.in/india-data/company/GESHIP",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 36.42
+  },
+  {
+    "ticker": "AUROPHARMA",
+    "mcap_cr": 110962.0,
+    "stage": "S2",
+    "rs": 89.0,
+    "ret_1y": 59.2,
+    "sales_g": "+13.5%",
+    "profit_g": "+16.6%",
+    "in_s2_since": "2026-11-09",
+    "thewrap_url": "https://thewrap.in/india-data/company/AUROPHARMA",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 36.04
+  },
+  {
+    "ticker": "YATHARTH",
+    "mcap_cr": 10378.0,
+    "stage": "S2",
+    "rs": 82.0,
+    "ret_1y": 56.3,
+    "sales_g": "+50.4%",
+    "profit_g": "+23.1%",
+    "in_s2_since": "2026-11-30",
+    "thewrap_url": "https://thewrap.in/india-data/company/YATHARTH",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 35.9
+  },
+  {
+    "ticker": "ORCHPHARMA",
+    "mcap_cr": 6483.0,
+    "stage": "S2",
+    "rs": 88.0,
+    "ret_1y": 40.2,
+    "sales_g": "+48.7%",
+    "profit_g": "-13.8%",
+    "in_s2_since": "2026-12-07",
+    "thewrap_url": "https://thewrap.in/india-data/company/ORCHPHARMA",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 35.82
+  },
+  {
+    "ticker": "MEESHO",
+    "mcap_cr": 123289.0,
+    "stage": "S2",
+    "rs": 92.0,
+    "ret_1y": 35.2,
+    "sales_g": "\u2014",
+    "profit_g": "\u2014",
+    "in_s2_since": "2026-12-14",
+    "thewrap_url": "https://thewrap.in/india-data/company/MEESHO",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 31,
+    "composite_score": 35.62
+  },
+  {
+    "ticker": "PARAGMILK",
+    "mcap_cr": 4457.0,
+    "stage": "S2",
+    "rs": 95.0,
+    "ret_1y": 19.3,
+    "sales_g": "+13.1%",
+    "profit_g": "-7.1%",
+    "in_s2_since": "2026-11-30",
+    "thewrap_url": "https://thewrap.in/india-data/company/PARAGMILK",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 35.54
+  },
+  {
+    "ticker": "SUNPHARMA",
+    "mcap_cr": 511178.0,
+    "stage": "S2",
+    "rs": 91.0,
+    "ret_1y": 22.6,
+    "sales_g": "+12.1%",
+    "profit_g": "+4.9%",
+    "in_s2_since": "2026-12-14",
+    "thewrap_url": "https://thewrap.in/india-data/company/SUNPHARMA",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 35.51
+  },
+  {
+    "ticker": "HILINFRA",
+    "mcap_cr": 561.0,
+    "stage": "S2",
+    "rs": 97.0,
+    "ret_1y": 35.4,
+    "sales_g": "no comparable year-ago figure",
+    "profit_g": "no comparable year-ago figure",
+    "in_s2_since": "2026-11-30",
+    "thewrap_url": "https://thewrap.in/india-data/company/HILINFRA",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 35.23
+  },
+  {
+    "ticker": "GOELCONS",
+    "mcap_cr": 968.0,
+    "stage": "S2",
+    "rs": 98.0,
+    "ret_1y": 120.3,
+    "sales_g": "\u2014",
+    "profit_g": "\u2014",
+    "in_s2_since": "2026-12-07",
+    "thewrap_url": "https://thewrap.in/india-data/company/544504",
+    "bse_code": "544504",
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 35.22
+  },
+  {
+    "ticker": "TEAMTECH",
+    "mcap_cr": 566.0,
+    "stage": "S2",
+    "rs": 96.0,
+    "ret_1y": null,
+    "sales_g": "\u2014",
+    "profit_g": "\u2014",
+    "in_s2_since": "2026-12-14",
+    "thewrap_url": "https://thewrap.in/india-data/company/TEAMTECH",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 35.2
+  },
+  {
+    "ticker": "LMW",
+    "mcap_cr": 19901.0,
+    "stage": "S2",
+    "rs": 83.0,
+    "ret_1y": 25.3,
+    "sales_g": "+19.4%",
+    "profit_g": "+71.6%",
+    "in_s2_since": "2026-12-23",
+    "thewrap_url": "https://thewrap.in/india-data/company/LMW",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 35.12
+  },
+  {
+    "ticker": "MEDANTA",
+    "mcap_cr": 42043.0,
+    "stage": "S2",
+    "rs": 88.0,
+    "ret_1y": 31.3,
+    "sales_g": "+26.2%",
+    "profit_g": "+9.8%",
+    "in_s2_since": "2026-12-14",
+    "thewrap_url": "https://thewrap.in/india-data/company/MEDANTA",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 35.1
+  },
+  {
+    "ticker": "JYOTICNC",
+    "mcap_cr": 26431.0,
+    "stage": "S2",
+    "rs": 91.0,
+    "ret_1y": 17.3,
+    "sales_g": "+17.6%",
+    "profit_g": "-10.8%",
+    "in_s2_since": "2026-11-27",
+    "thewrap_url": "https://thewrap.in/india-data/company/JYOTICNC",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 35.08
+  },
+  {
+    "ticker": "BANKBARODA",
+    "mcap_cr": 152297.0,
+    "stage": "S2",
+    "rs": 92.0,
+    "ret_1y": 1.4,
+    "sales_g": "+7.0%",
+    "profit_g": "+2.0%",
+    "in_s2_since": "2026-12-11",
+    "thewrap_url": "https://thewrap.in/india-data/company/BANKBARODA",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 35.01
+  },
+  {
+    "ticker": "BANKINDIA",
+    "mcap_cr": 73844.0,
+    "stage": "S2",
+    "rs": 88.0,
+    "ret_1y": 16.0,
+    "sales_g": "+8.5%",
+    "profit_g": "+29.7%",
+    "in_s2_since": "2026-11-23",
+    "thewrap_url": "https://thewrap.in/india-data/company/BANKINDIA",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 34.88
+  },
+  {
+    "ticker": "PAJSON",
+    "mcap_cr": 868.0,
+    "stage": "S2",
+    "rs": 97.0,
+    "ret_1y": 130.6,
+    "sales_g": "\u2014",
+    "profit_g": "\u2014",
+    "in_s2_since": "2026-12-14",
+    "thewrap_url": "https://thewrap.in/india-data/company/544657",
+    "bse_code": "544657",
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 34.85
+  },
+  {
+    "ticker": "PRABHATAM",
+    "mcap_cr": 856.0,
+    "stage": "S2",
+    "rs": 99.0,
+    "ret_1y": 96.0,
+    "sales_g": "\u2014",
+    "profit_g": "\u2014",
+    "in_s2_since": "2026-12-16",
+    "thewrap_url": "https://thewrap.in/india-data/company/531647",
+    "bse_code": "531647",
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 34.48
+  },
+  {
+    "ticker": "GROWW",
+    "mcap_cr": 150453.0,
+    "stage": "S2",
+    "rs": 92.0,
+    "ret_1y": 46.6,
+    "sales_g": "\u2014",
+    "profit_g": "\u2014",
+    "in_s2_since": "2026-12-07",
+    "thewrap_url": "https://thewrap.in/india-data/company/GROWW",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 34.13
+  },
+  {
+    "ticker": "JUBLPHARMA",
+    "mcap_cr": 18689.0,
+    "stage": "S2",
+    "rs": 94.0,
+    "ret_1y": 10.0,
+    "sales_g": "+18.3%",
+    "profit_g": "-44.9%",
+    "in_s2_since": "2026-12-21",
+    "thewrap_url": "https://thewrap.in/india-data/company/JUBLPHARMA",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 34.1
+  },
+  {
+    "ticker": "KOTAKBANK",
+    "mcap_cr": 507330.0,
+    "stage": "S2",
+    "rs": 90.0,
+    "ret_1y": 17.9,
+    "sales_g": "+8.4%",
+    "profit_g": "+15.6%",
+    "in_s2_since": "\u2014",
+    "thewrap_url": "https://thewrap.in/india-data/company/KOTAKBANK",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 33.93
+  },
+  {
+    "ticker": "INDUSINDBK",
+    "mcap_cr": 79098.0,
+    "stage": "S2",
+    "rs": 86.0,
+    "ret_1y": 19.7,
+    "sales_g": "-3.9%",
+    "profit_g": "turned to profit",
+    "in_s2_since": "2026-12-21",
+    "thewrap_url": "https://thewrap.in/india-data/company/INDUSINDBK",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 33.78
+  },
+  {
+    "ticker": "KPRMILL",
+    "mcap_cr": 42105.0,
+    "stage": "S2",
+    "rs": 86.0,
+    "ret_1y": 30.9,
+    "sales_g": "+6.4%",
+    "profit_g": "+24.1%",
+    "in_s2_since": "2026-11-23",
+    "thewrap_url": "https://thewrap.in/india-data/company/KPRMILL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 33.67
+  },
+  {
+    "ticker": "WOCKPHARMA",
+    "mcap_cr": 37126.0,
+    "stage": "S2",
+    "rs": 87.0,
+    "ret_1y": 59.0,
+    "sales_g": "+25.7%",
+    "profit_g": "\u2014",
+    "in_s2_since": "2026-12-07",
+    "thewrap_url": "https://thewrap.in/india-data/company/WOCKPHARMA",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 33.62
+  },
+  {
+    "ticker": "AEROPLANE",
+    "mcap_cr": 2722.0,
+    "stage": "S2",
+    "rs": 93.0,
+    "ret_1y": null,
+    "sales_g": "\u2014",
+    "profit_g": "\u2014",
+    "in_s2_since": "2026-12-14",
+    "thewrap_url": "https://thewrap.in/india-data/company/AEROPLANE",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 33.6
+  },
+  {
+    "ticker": "HLEGLAS",
+    "mcap_cr": 3584.0,
+    "stage": "S2",
+    "rs": 97.0,
+    "ret_1y": 14.5,
+    "sales_g": "+13.9%",
+    "profit_g": "-31.5%",
+    "in_s2_since": "2026-12-21",
+    "thewrap_url": "https://thewrap.in/india-data/company/HLEGLAS",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 33.56
+  },
+  {
+    "ticker": "ENDURANCE",
+    "mcap_cr": 40183.0,
+    "stage": "S2",
+    "rs": 86.0,
+    "ret_1y": 10.6,
+    "sales_g": "+32.0%",
+    "profit_g": "+15.1%",
+    "in_s2_since": "2026-12-21",
+    "thewrap_url": "https://thewrap.in/india-data/company/ENDURANCE",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 33.55
+  },
+  {
+    "ticker": "SUNRAKSHAK",
+    "mcap_cr": 1302.0,
+    "stage": "S2",
+    "rs": 91.0,
+    "ret_1y": 103.2,
+    "sales_g": "no comparable year-ago figure",
+    "profit_g": "no comparable year-ago figure",
+    "in_s2_since": "2026-12-21",
+    "thewrap_url": "https://thewrap.in/india-data/company/SUNRAKSHAK",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 33.46
+  },
+  {
+    "ticker": "SGRL",
+    "mcap_cr": 1096.0,
+    "stage": "S2",
+    "rs": 97.0,
+    "ret_1y": 100.2,
+    "sales_g": "-13.6%",
+    "profit_g": "-40.7%",
+    "in_s2_since": "2026-12-14",
+    "thewrap_url": "https://thewrap.in/india-data/company/SGRL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 33.42
+  },
+  {
+    "ticker": "SEDEMAC",
+    "mcap_cr": 16192.0,
+    "stage": "S2",
+    "rs": 91.0,
+    "ret_1y": null,
+    "sales_g": "\u2014",
+    "profit_g": "\u2014",
+    "in_s2_since": "2026-12-21",
+    "thewrap_url": "https://thewrap.in/india-data/company/SEDEMAC",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 33.2
+  },
+  {
+    "ticker": "KARNIKA",
+    "mcap_cr": 1010.0,
+    "stage": "S2",
+    "rs": 95.0,
+    "ret_1y": 37.6,
+    "sales_g": "\u2014",
+    "profit_g": "\u2014",
+    "in_s2_since": "2026-11-23",
+    "thewrap_url": "https://thewrap.in/india-data/company/KARNIKA",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 33.01
+  },
+  {
+    "ticker": "ORBTEXP",
+    "mcap_cr": 684.0,
+    "stage": "S2",
+    "rs": 86.0,
+    "ret_1y": 40.6,
+    "sales_g": "+16.7%",
+    "profit_g": "+29.4%",
+    "in_s2_since": "2026-12-21",
+    "thewrap_url": "https://thewrap.in/india-data/company/ORBTEXP",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 32.95
+  },
+  {
+    "ticker": "ICICIBANK",
+    "mcap_cr": 1170089.0,
+    "stage": "S2",
+    "rs": 89.0,
+    "ret_1y": 19.9,
+    "sales_g": "+7.0%",
+    "profit_g": "+10.8%",
+    "in_s2_since": "2026-11-05",
+    "thewrap_url": "https://thewrap.in/india-data/company/ICICIBANK",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 32.89
+  },
+  {
+    "ticker": "PPEL",
+    "mcap_cr": 2451.0,
+    "stage": "S2",
+    "rs": 99.0,
+    "ret_1y": null,
+    "sales_g": "\u2014",
+    "profit_g": "\u2014",
+    "in_s2_since": "2026-12-14",
+    "thewrap_url": "https://thewrap.in/india-data/company/544844",
+    "bse_code": "544844",
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 32.8
+  },
+  {
+    "ticker": "EICHERMOT",
+    "mcap_cr": 228814.0,
+    "stage": "S2",
+    "rs": 87.0,
+    "ret_1y": 14.0,
+    "sales_g": "+22.5%",
+    "profit_g": "+17.0%",
+    "in_s2_since": "2026-12-08",
+    "thewrap_url": "https://thewrap.in/india-data/company/EICHERMOT",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 32.52
+  },
+  {
+    "ticker": "RBLBANK",
+    "mcap_cr": 64471.0,
+    "stage": "S2",
+    "rs": 82.0,
+    "ret_1y": 35.8,
+    "sales_g": "+11.4%",
+    "profit_g": "+122.7%",
+    "in_s2_since": "2026-12-24",
+    "thewrap_url": "https://thewrap.in/india-data/company/RBLBANK",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 32.26
+  },
+  {
+    "ticker": "MANIPALHOS",
+    "mcap_cr": 105072.0,
+    "stage": "S2",
+    "rs": 90.0,
+    "ret_1y": null,
+    "sales_g": "\u2014",
+    "profit_g": "\u2014",
+    "in_s2_since": "2026-12-14",
+    "thewrap_url": "https://thewrap.in/india-data/company/MANIPALHOS",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 32.0
+  },
+  {
+    "ticker": "AZAD",
+    "mcap_cr": 17985.0,
+    "stage": "S2",
+    "rs": 80.0,
+    "ret_1y": 68.2,
+    "sales_g": "+29.0%",
+    "profit_g": "+23.1%",
+    "in_s2_since": "2026-12-21",
+    "thewrap_url": "https://thewrap.in/india-data/company/AZAD",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 31.96
+  },
+  {
+    "ticker": "TRITONV",
+    "mcap_cr": 589.0,
+    "stage": "S2",
+    "rs": 80.0,
+    "ret_1y": 47.1,
+    "sales_g": "+31.7%",
+    "profit_g": "+339.4%",
+    "in_s2_since": "2026-12-24",
+    "thewrap_url": "https://thewrap.in/india-data/company/TRITONV",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 31.77
+  },
+  {
+    "ticker": "360ONE",
+    "mcap_cr": 52911.0,
+    "stage": "S2",
+    "rs": 87.0,
+    "ret_1y": 3.1,
+    "sales_g": "+29.4%",
+    "profit_g": "+10.7%",
+    "in_s2_since": "2026-11-26",
+    "thewrap_url": "https://thewrap.in/india-data/company/360ONE",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 31.65
+  },
+  {
+    "ticker": "LTTS",
+    "mcap_cr": 48203.0,
+    "stage": "S2",
+    "rs": 93.0,
+    "ret_1y": -1.4,
+    "sales_g": "+2.4%",
+    "profit_g": "+20.5%",
+    "in_s2_since": "2026-12-21",
+    "thewrap_url": "https://thewrap.in/india-data/company/LTTS",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 31.6
+  },
+  {
+    "ticker": "PRESTIGE",
+    "mcap_cr": 71316.0,
+    "stage": "S2",
+    "rs": 82.0,
+    "ret_1y": 2.3,
+    "sales_g": "+60.1%",
+    "profit_g": "+21.8%",
+    "in_s2_since": "2026-12-22",
+    "thewrap_url": "https://thewrap.in/india-data/company/PRESTIGE",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 31.58
+  },
+  {
+    "ticker": "PETRONET",
+    "mcap_cr": 50985.0,
+    "stage": "S2",
+    "rs": 89.0,
+    "ret_1y": 20.9,
+    "sales_g": "-29.7%",
+    "profit_g": "+26.3%",
+    "in_s2_since": "2026-12-07",
+    "thewrap_url": "https://thewrap.in/india-data/company/PETRONET",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 31.47
+  },
+  {
+    "ticker": "ARYAMAN",
+    "mcap_cr": 1020.0,
+    "stage": "S2",
+    "rs": 95.0,
+    "ret_1y": 23.5,
+    "sales_g": "-31.5%",
+    "profit_g": "+3.0%",
+    "in_s2_since": "2026-11-09",
+    "thewrap_url": "https://thewrap.in/india-data/company/ARYAMAN",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 31.38
+  },
+  {
+    "ticker": "TRENT",
+    "mcap_cr": 171227.0,
+    "stage": "S2",
+    "rs": 86.0,
+    "ret_1y": 12.3,
+    "sales_g": "+18.4%",
+    "profit_g": "+16.9%",
+    "in_s2_since": "2026-12-21",
+    "thewrap_url": "https://thewrap.in/india-data/company/TRENT",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 31.18
+  },
+  {
+    "ticker": "DELHIVERY",
+    "mcap_cr": 34404.0,
+    "stage": "S2",
+    "rs": 83.0,
+    "ret_1y": 13.1,
+    "sales_g": "+23.7%",
+    "profit_g": "+35.5%",
+    "in_s2_since": "2026-12-11",
+    "thewrap_url": "https://thewrap.in/india-data/company/DELHIVERY",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 31.15
+  },
+  {
+    "ticker": "JAYNECOIND",
+    "mcap_cr": 9312.0,
+    "stage": "S2",
+    "rs": 80.0,
+    "ret_1y": 18.8,
+    "sales_g": "+18.3%",
+    "profit_g": "+82.8%",
+    "in_s2_since": "2026-12-24",
+    "thewrap_url": "https://thewrap.in/india-data/company/JAYNECOIND",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 31.0
+  },
+  {
+    "ticker": "TIPCO",
+    "mcap_cr": 942.0,
+    "stage": "S2",
+    "rs": 99.0,
+    "ret_1y": null,
+    "sales_g": "\u2014",
+    "profit_g": "\u2014",
+    "in_s2_since": "2026-12-14",
+    "thewrap_url": "https://thewrap.in/india-data/company/544740",
+    "bse_code": "544740",
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 30.8
+  },
+  {
+    "ticker": "SHADOWFAX",
+    "mcap_cr": 18437.0,
+    "stage": "S2",
+    "rs": 89.0,
+    "ret_1y": null,
+    "sales_g": "\u2014",
+    "profit_g": "\u2014",
+    "in_s2_since": "2026-12-14",
+    "thewrap_url": "https://thewrap.in/india-data/company/SHADOWFAX",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 30.8
+  },
+  {
+    "ticker": "ROBU",
+    "mcap_cr": 1212.0,
+    "stage": "S2",
+    "rs": 85.0,
+    "ret_1y": 58.4,
+    "sales_g": "+52.9%",
+    "profit_g": "+61.2%",
+    "in_s2_since": "2026-12-21",
+    "thewrap_url": "https://thewrap.in/india-data/company/543787",
+    "bse_code": "543787",
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 30.67
+  },
+  {
+    "ticker": "DALMIASUG",
+    "mcap_cr": 4120.0,
+    "stage": "S2",
+    "rs": 89.0,
+    "ret_1y": 70.4,
+    "sales_g": "no comparable year-ago figure",
+    "profit_g": "no comparable year-ago figure",
+    "in_s2_since": "2026-12-04",
+    "thewrap_url": "https://thewrap.in/india-data/company/DALMIASUG",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 30.43
+  },
+  {
+    "ticker": "AEGISVOPAK",
+    "mcap_cr": 35334.0,
+    "stage": "S2",
+    "rs": 90.0,
+    "ret_1y": 29.0,
+    "sales_g": "no comparable year-ago figure",
+    "profit_g": "no comparable year-ago figure",
+    "in_s2_since": "2026-12-01",
+    "thewrap_url": "https://thewrap.in/india-data/company/AEGISVOPAK",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 30.32
+  },
+  {
+    "ticker": "RAJSEC",
+    "mcap_cr": 574.0,
+    "stage": "S2",
+    "rs": 94.0,
+    "ret_1y": 86.8,
+    "sales_g": "too small a year-ago figure to compare",
+    "profit_g": "+14.9%",
+    "in_s2_since": "2026-11-16",
+    "thewrap_url": "https://thewrap.in/india-data/company/526873",
+    "bse_code": "526873",
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 30.24
+  },
+  {
+    "ticker": "REGAAL",
+    "mcap_cr": 1088.0,
+    "stage": "S2",
+    "rs": 92.0,
+    "ret_1y": 44.7,
+    "sales_g": "no comparable year-ago figure",
+    "profit_g": "no comparable year-ago figure",
+    "in_s2_since": "2026-12-24",
+    "thewrap_url": "https://thewrap.in/india-data/company/REGAAL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 29.98
+  },
+  {
+    "ticker": "PROZONER",
+    "mcap_cr": 903.0,
+    "stage": "S2",
+    "rs": 89.0,
+    "ret_1y": 14.6,
+    "sales_g": "-21.6%",
+    "profit_g": "turned to profit",
+    "in_s2_since": "2026-12-01",
+    "thewrap_url": "https://thewrap.in/india-data/company/PROZONER",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 29.97
+  },
+  {
+    "ticker": "VPAL",
+    "mcap_cr": 600.0,
+    "stage": "S2",
+    "rs": 98.0,
+    "ret_1y": null,
+    "sales_g": "\u2014",
+    "profit_g": "\u2014",
+    "in_s2_since": "2026-12-14",
+    "thewrap_url": "https://thewrap.in/india-data/company/544765",
+    "bse_code": "544765",
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 29.6
+  },
+  {
+    "ticker": "FILATEX",
+    "mcap_cr": 4572.0,
+    "stage": "S2",
+    "rs": 82.0,
+    "ret_1y": 106.3,
+    "sales_g": "+4.9%",
+    "profit_g": "+11.0%",
+    "in_s2_since": "2026-12-24",
+    "thewrap_url": "https://thewrap.in/india-data/company/FILATEX",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 29.4
+  },
+  {
+    "ticker": "ZENTEC",
+    "mcap_cr": 17117.0,
+    "stage": "S2",
+    "rs": 87.0,
+    "ret_1y": 36.2,
+    "sales_g": "+4.2%",
+    "profit_g": "-15.0%",
+    "in_s2_since": "2026-12-07",
+    "thewrap_url": "https://thewrap.in/india-data/company/ZENTEC",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 29.3
+  },
+  {
+    "ticker": "TORNTPHARM",
+    "mcap_cr": 194558.0,
+    "stage": "S2",
+    "rs": 83.0,
+    "ret_1y": 33.4,
+    "sales_g": "+42.1%",
+    "profit_g": "-0.7%",
+    "in_s2_since": "2026-12-16",
+    "thewrap_url": "https://thewrap.in/india-data/company/TORNTPHARM",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 29.27
+  },
+  {
+    "ticker": "SHALPAINTS",
+    "mcap_cr": 879.0,
+    "stage": "S2",
+    "rs": 91.0,
+    "ret_1y": 88.1,
+    "sales_g": "-11.8%",
+    "profit_g": "\u2014",
+    "in_s2_since": "2026-11-16",
+    "thewrap_url": "https://thewrap.in/india-data/company/SHALPAINTS",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 29.25
+  },
+  {
+    "ticker": "ITCHOTELS",
+    "mcap_cr": 40787.0,
+    "stage": "S2",
+    "rs": 91.0,
+    "ret_1y": 0.2,
+    "sales_g": "no comparable year-ago figure",
+    "profit_g": "no comparable year-ago figure",
+    "in_s2_since": "2026-12-11",
+    "thewrap_url": "https://thewrap.in/india-data/company/ITCHOTELS",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 29.22
+  },
+  {
+    "ticker": "ANURAS",
+    "mcap_cr": 15157.0,
+    "stage": "S2",
+    "rs": 85.0,
+    "ret_1y": 0.8,
+    "sales_g": "+23.8%",
+    "profit_g": "+19.3%",
+    "in_s2_since": "2026-11-30",
+    "thewrap_url": "https://thewrap.in/india-data/company/ANURAS",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 29.06
+  },
+  {
+    "ticker": "APSISAERO",
+    "mcap_cr": 730.0,
+    "stage": "S2",
+    "rs": 88.0,
+    "ret_1y": null,
+    "sales_g": "\u2014",
+    "profit_g": "\u2014",
+    "in_s2_since": "2026-12-17",
+    "thewrap_url": "https://thewrap.in/india-data/company/APSISAERO",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 32,
+    "composite_score": 28.8
+  },
+  {
+    "ticker": "MIIL",
+    "mcap_cr": 1703.0,
+    "stage": "S2",
+    "rs": 90.0,
+    "ret_1y": 27.4,
+    "sales_g": "+22.6%",
+    "profit_g": "-51.1%",
+    "in_s2_since": "2026-12-14",
+    "thewrap_url": "https://thewrap.in/india-data/company/MIIL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 28.69
+  },
+  {
+    "ticker": "JLHL",
+    "mcap_cr": 10197.0,
+    "stage": "S2",
+    "rs": 86.0,
+    "ret_1y": 11.1,
+    "sales_g": "+16.7%",
+    "profit_g": "-6.9%",
+    "in_s2_since": "2026-12-21",
+    "thewrap_url": "https://thewrap.in/india-data/company/JLHL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 28.59
+  },
+  {
+    "ticker": "NH",
+    "mcap_cr": 40202.0,
+    "stage": "S2",
+    "rs": 82.0,
+    "ret_1y": 4.8,
+    "sales_g": "+71.4%",
+    "profit_g": "+1.6%",
+    "in_s2_since": "2026-11-30",
+    "thewrap_url": "https://thewrap.in/india-data/company/NH",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 28.28
+  },
+  {
+    "ticker": "AXISBANK",
+    "mcap_cr": 433814.0,
+    "stage": "S2",
+    "rs": 85.0,
+    "ret_1y": 13.6,
+    "sales_g": "+9.5%",
+    "profit_g": "+15.2%",
+    "in_s2_since": "2026-12-11",
+    "thewrap_url": "https://thewrap.in/india-data/company/AXISBANK",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 27.59
+  },
+  {
+    "ticker": "AKCAPIT",
+    "mcap_cr": 1278.0,
+    "stage": "S2",
+    "rs": 84.0,
+    "ret_1y": 33.9,
+    "sales_g": "+4.0%",
+    "profit_g": "+21.5%",
+    "in_s2_since": "2026-11-16",
+    "thewrap_url": "https://thewrap.in/india-data/company/AKCAPIT",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 27.51
+  },
+  {
+    "ticker": "HALEOSLABS",
+    "mcap_cr": 559.0,
+    "stage": "S2",
+    "rs": 93.0,
+    "ret_1y": 40.9,
+    "sales_g": "-1.0%",
+    "profit_g": "-30.7%",
+    "in_s2_since": "2026-11-27",
+    "thewrap_url": "https://thewrap.in/india-data/company/HALEOSLABS",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 26.87
+  },
+  {
+    "ticker": "DCMSRIND",
+    "mcap_cr": 569.0,
+    "stage": "S2",
+    "rs": 96.0,
+    "ret_1y": 28.2,
+    "sales_g": "-42.9%",
+    "profit_g": "-38.0%",
+    "in_s2_since": "2026-11-06",
+    "thewrap_url": "https://thewrap.in/india-data/company/DCMSRIND",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 26.46
+  },
+  {
+    "ticker": "GSPCROP",
+    "mcap_cr": 2517.0,
+    "stage": "S2",
+    "rs": 87.0,
+    "ret_1y": null,
+    "sales_g": "\u2014",
+    "profit_g": "\u2014",
+    "in_s2_since": "2026-12-21",
+    "thewrap_url": "https://thewrap.in/india-data/company/GSPCROP",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 26.4
+  },
+  {
+    "ticker": "DLF",
+    "mcap_cr": 192877.0,
+    "stage": "S2",
+    "rs": 88.0,
+    "ret_1y": 12.1,
+    "sales_g": "-29.3%",
+    "profit_g": "+6.6%",
+    "in_s2_since": "2026-11-23",
+    "thewrap_url": "https://thewrap.in/india-data/company/DLF",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 26.07
+  },
+  {
+    "ticker": "M&M",
+    "mcap_cr": 428023.0,
+    "stage": "S2",
+    "rs": 86.0,
+    "ret_1y": -5.3,
+    "sales_g": "+26.8%",
+    "profit_g": "+36.2%",
+    "in_s2_since": "2026-12-11",
+    "thewrap_url": "https://thewrap.in/india-data/company/M%26M",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 25.7
+  },
+  {
+    "ticker": "LT",
+    "mcap_cr": 580628.0,
+    "stage": "S2",
+    "rs": 84.0,
+    "ret_1y": 4.1,
+    "sales_g": "+11.1%",
+    "profit_g": "+8.9%",
+    "in_s2_since": "2026-12-15",
+    "thewrap_url": "https://thewrap.in/india-data/company/LT",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 25.63
+  },
+  {
+    "ticker": "PWL",
+    "mcap_cr": 41582.0,
+    "stage": "S2",
+    "rs": 87.0,
+    "ret_1y": 8.1,
+    "sales_g": "\u2014",
+    "profit_g": "\u2014",
+    "in_s2_since": "2026-12-17",
+    "thewrap_url": "https://thewrap.in/india-data/company/PWL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 25.05
+  },
+  {
+    "ticker": "ABB",
+    "mcap_cr": 160415.0,
+    "stage": "S2",
+    "rs": 84.0,
+    "ret_1y": 45.2,
+    "sales_g": "no comparable year-ago figure",
+    "profit_g": "no comparable year-ago figure",
+    "in_s2_since": "2026-12-17",
+    "thewrap_url": "https://thewrap.in/india-data/company/ABB",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 24.42
+  },
+  {
+    "ticker": "CHALET",
+    "mcap_cr": 20293.0,
+    "stage": "S2",
+    "rs": 87.0,
+    "ret_1y": 6.1,
+    "sales_g": "-17.5%",
+    "profit_g": "+1.9%",
+    "in_s2_since": "2026-12-17",
+    "thewrap_url": "https://thewrap.in/india-data/company/CHALET",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 24.39
+  },
+  {
+    "ticker": "ALEMBICLTD",
+    "mcap_cr": 2802.0,
+    "stage": "S2",
+    "rs": 86.0,
+    "ret_1y": 7.9,
+    "sales_g": "-4.7%",
+    "profit_g": "+9.6%",
+    "in_s2_since": "2026-12-17",
+    "thewrap_url": "https://thewrap.in/india-data/company/ALEMBICLTD",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 24.33
+  },
+  {
+    "ticker": "HINDOILEXP",
+    "mcap_cr": 2778.0,
+    "stage": "S2",
+    "rs": 92.0,
+    "ret_1y": 36.1,
+    "sales_g": "-81.5%",
+    "profit_g": "-70.9%",
+    "in_s2_since": "2026-12-11",
+    "thewrap_url": "https://thewrap.in/india-data/company/HINDOILEXP",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 24.29
+  },
+  {
+    "ticker": "SBIN",
+    "mcap_cr": 1008000.0,
+    "stage": "S2",
+    "rs": 82.0,
+    "ret_1y": 12.7,
+    "sales_g": "+6.6%",
+    "profit_g": "+11.9%",
+    "in_s2_since": "2026-12-22",
+    "thewrap_url": "https://thewrap.in/india-data/company/SBIN",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 23.92
+  },
+  {
+    "ticker": "EIHOTEL",
+    "mcap_cr": 21744.0,
+    "stage": "S2",
+    "rs": 89.0,
+    "ret_1y": -4.4,
+    "sales_g": "+11.4%",
+    "profit_g": "+10.4%",
+    "in_s2_since": "2026-12-21",
+    "thewrap_url": "https://thewrap.in/india-data/company/EIHOTEL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 23.3
+  },
+  {
+    "ticker": "ZOTA",
+    "mcap_cr": 4779.0,
+    "stage": "S2",
+    "rs": 88.0,
+    "ret_1y": -11.3,
+    "sales_g": "+69.0%",
+    "profit_g": "loss widened",
+    "in_s2_since": "2026-12-21",
+    "thewrap_url": "https://thewrap.in/india-data/company/ZOTA",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 22.6
+  },
+  {
+    "ticker": "MBECL",
+    "mcap_cr": 1124.0,
+    "stage": "S2",
+    "rs": 88.0,
+    "ret_1y": null,
+    "sales_g": "-12.3%",
+    "profit_g": "turned to loss",
+    "in_s2_since": "2026-12-21",
+    "thewrap_url": "https://thewrap.in/india-data/company/MBECL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 22.6
+  },
+  {
+    "ticker": "TSFINV",
+    "mcap_cr": 9997.0,
+    "stage": "S2",
+    "rs": 84.0,
+    "ret_1y": -4.2,
+    "sales_g": "+130.8%",
+    "profit_g": "+14.0%",
+    "in_s2_since": "2026-12-21",
+    "thewrap_url": "https://thewrap.in/india-data/company/TSFINV",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 22.3
+  },
+  {
+    "ticker": "MAXESTATES",
+    "mcap_cr": 9604.0,
+    "stage": "S2",
+    "rs": 84.0,
+    "ret_1y": 30.3,
+    "sales_g": "+13.2%",
+    "profit_g": "-82.0%",
+    "in_s2_since": "2026-12-07",
+    "thewrap_url": "https://thewrap.in/india-data/company/MAXESTATES",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 21.22
+  },
+  {
+    "ticker": "ENRIN",
+    "mcap_cr": 118239.0,
+    "stage": "S2",
+    "rs": 82.0,
+    "ret_1y": 27.9,
+    "sales_g": "no comparable year-ago figure",
+    "profit_g": "no comparable year-ago figure",
+    "in_s2_since": "2026-12-21",
+    "thewrap_url": "https://thewrap.in/india-data/company/ENRIN",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 20.63
+  },
+  {
+    "ticker": "CIPLA",
+    "mcap_cr": 124136.0,
+    "stage": "S2",
+    "rs": 87.0,
+    "ret_1y": 2.7,
+    "sales_g": "-0.7%",
+    "profit_g": "-46.8%",
+    "in_s2_since": "2026-12-17",
+    "thewrap_url": "https://thewrap.in/india-data/company/CIPLA",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 20.62
+  },
+  {
+    "ticker": "LICHSGFIN",
+    "mcap_cr": 31464.0,
+    "stage": "S2",
+    "rs": 81.0,
+    "ret_1y": 6.0,
+    "sales_g": "-0.4%",
+    "profit_g": "+6.8%",
+    "in_s2_since": "2026-12-24",
+    "thewrap_url": "https://thewrap.in/india-data/company/LICHSGFIN",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 20.18
+  },
+  {
+    "ticker": "MAGNAELQ",
+    "mcap_cr": 651.0,
+    "stage": "S2",
+    "rs": 90.0,
+    "ret_1y": 73.1,
+    "sales_g": "+9.7%",
+    "profit_g": "-24.4%",
+    "in_s2_since": "2026-12-14",
+    "thewrap_url": "https://thewrap.in/india-data/company/517449",
+    "bse_code": "517449",
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 19.85
+  },
+  {
+    "ticker": "KNAGRI",
+    "mcap_cr": 593.0,
+    "stage": "S2",
+    "rs": 90.0,
+    "ret_1y": 19.8,
+    "sales_g": "-25.5%",
+    "profit_g": "-31.4%",
+    "in_s2_since": "2026-11-23",
+    "thewrap_url": "https://thewrap.in/india-data/company/KNAGRI",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 18.58
+  },
+  {
+    "ticker": "HIKAL",
+    "mcap_cr": 2905.0,
+    "stage": "S2",
+    "rs": 84.0,
+    "ret_1y": -1.1,
+    "sales_g": "+8.9%",
+    "profit_g": "turned to loss",
+    "in_s2_since": "2026-12-23",
+    "thewrap_url": "https://thewrap.in/india-data/company/HIKAL",
+    "bse_code": null,
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": 12.8
+  },
+  {
+    "ticker": "GHVINFRA",
+    "mcap_cr": 2050.0,
+    "stage": "S2",
+    "rs": 81.0,
+    "ret_1y": -4.6,
+    "sales_g": "\u2014",
+    "profit_g": "\u2014",
+    "in_s2_since": "2026-12-23",
+    "thewrap_url": "https://thewrap.in/india-data/company/505504",
+    "bse_code": "505504",
+    "scans": [
+      "Stage 2 leaders"
+    ],
+    "most_scans_count": 0,
+    "composite_score": -0.8
+  }
+]
