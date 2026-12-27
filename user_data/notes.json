@@ -1,6 +1,47 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T00:00:00Z",
-  "notes": {},
+  "updated_at": "2026-12-27T16:00:45.501Z",
+  "notes": {
+    "US:149:GRAL:2026-09-21": {
+      "text": "The stock was strong from the opening, solid uptick 5 min candle",
+      "rating": 0,
+      "tags": [],
+      "images": [
+        {
+          "id": "img_1798375201424_sjg9h",
+          "name": "image.png",
+          "caption": "",
+          "dataUrl": "",
+          "repoPath": "user_data/uploads/US_149_GRAL_2026-09-21/img_1798375201424_sjg9h_image.png",
+          "createdAt": "2026-12-27T12:40:01.424Z"
+        },
+        {
+          "id": "img_1798375255842_nn996",
+          "name": "image.png",
+          "caption": "",
+          "dataUrl": "",
+          "repoPath": "user_data/uploads/US_149_GRAL_2026-09-21/img_1798375255842_nn996_image.png",
+          "createdAt": "2026-12-27T12:40:55.842Z"
+        }
+      ],
+      "updatedAt": "2026-12-27T12:41:36.239Z"
+    },
+    "US:150:KOD:2026-09-28": {
+      "text": "gapped up and stop at LOD would have worked for 5 min candle, but the SL might be wide\n",
+      "rating": 0,
+      "tags": [],
+      "images": [
+        {
+          "id": "img_1798375454041_i9vor",
+          "name": "image.png",
+          "caption": "",
+          "dataUrl": "",
+          "repoPath": "user_data/uploads/US_150_KOD_2026-09-28/img_1798375454041_i9vor_image.png",
+          "createdAt": "2026-12-27T12:44:14.041Z"
+        }
+      ],
+      "updatedAt": "2026-12-27T12:44:51.988Z"
+    }
+  },
   "custom_stocks": []
 }
